@@ -402,7 +402,7 @@ RetroChessSettingsDialog::RetroChessSettingsDialog(QWidget *parent, bool identit
 	QListWidget *navigation = new QListWidget(this);
 	navigation->setFixedWidth(145);
 	navigation->addItem(tr("General"));
-	navigation->addItem(tr("Chess profile"));
+	navigation->addItem(tr("Profile"));
 	navigation->addItem(tr("Boards"));
 	navigation->addItem(tr("Pieces"));
 	navigation->addItem(tr("Sounds"));
@@ -494,11 +494,11 @@ RetroChessSettingsDialog::RetroChessSettingsDialog(QWidget *parent, bool identit
 	// --- Chess Profile Page ---
 	QWidget *identityPage = new QWidget(pages);
 	QVBoxLayout *identityRoot = new QVBoxLayout(identityPage);
-	QLabel *identityTitle = new QLabel(tr("Chess profile"), identityPage);
+	QLabel *identityTitle = new QLabel(tr("Profile"), identityPage);
 	identityTitle->setFont(titleFont);
 	identityRoot->addWidget(identityTitle);
 
-	QLabel *identityHelp = new QLabel(tr("Enable the identities that can receive chess requests. Choose the identity used for new connections."), identityPage);
+	QLabel *identityHelp = new QLabel(tr("Enable the identities that can receive game requests. Choose the identity used for new connections."), identityPage);
 	identityHelp->setWordWrap(true);
 	identityRoot->addWidget(identityHelp);
 	QListWidget *identityList = new QListWidget(identityPage);

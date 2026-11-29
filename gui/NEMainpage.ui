@@ -224,7 +224,7 @@
      </widget>
      <widget class="QWidget" name="availablePlayersTab">
       <attribute name="title">
-       <string>Chess Players</string>
+       <string>Players</string>
       </attribute>
       <layout class="QVBoxLayout" name="availablePlayersTabLayout">
        <property name="spacing">
@@ -246,7 +246,7 @@
          </property>
          <widget class="QGroupBox" name="savedContactsGroup">
           <property name="title">
-           <string>Chess contacts</string>
+           <string>Contacts</string>
           </property>
           <layout class="QVBoxLayout" name="savedContactsLayout">
            <item>
@@ -409,7 +409,7 @@
              <item>
               <widget class="QPushButton" name="identitiesButton">
                <property name="text">
-                <string>Chess profile</string>
+                <string>Profile</string>
                </property>
                <property name="icon">
                 <iconset resource="RetroChess_images.qrc">
