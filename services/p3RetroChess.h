@@ -135,6 +135,7 @@ public:
 	void setChessIdentities(const std::list<RsGxsId> &ids, const RsGxsId &preferred) override;
 	bool chessBusy() override;
 	void setChessBusy(bool busy) override;
+	void setOtherGamePlaying(bool playing) override;
 	virtual void requestGxsTunnel(const RsGxsId &gxsId) override;
 
 	// Send invite via existing distant chat tunnel (correct approach)
@@ -265,6 +266,7 @@ private:
 	RsGxsId mPreferredChessIdentity;
 	bool mChessIdentitiesConfigured = false;
 	bool mChessBusy = false;
+	bool mOtherGamePlaying = false;   // a Backgammon match is running (not saved)
 	bool mLobbySeekActive = false;
 	ChessTimeControl mLobbySeek;
 	int mLobbySide = 2;

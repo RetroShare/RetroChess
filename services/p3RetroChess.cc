@@ -795,6 +795,12 @@ void p3RetroChess::setChessBusy(bool busy)
     IndicateConfigChanged();
 }
 
+void p3RetroChess::setOtherGamePlaying(bool playing)
+{
+    RsStackMutex stack(mRetroChessMtx);
+    mOtherGamePlaying = playing;
+}
+
 void p3RetroChess::retireProbe(ChessContact &contact, time_t now)
 {
     auto &stale = contact.staleProbes;
@@ -1023,6 +1029,10 @@ bool p3RetroChess::handleChessPresence(const RsGxsId &sender, const RsGxsTunnelI
                     break;
                 }
             }
+            // A Backgammon match counts as playing too, like a chess game (which
+            // also wins over busy). No opponent or game id: there is no chess
+            // game to watch, and the receiver lists none.
+            if (state != "playing" && mOtherGamePlaying) state = "playing";
             // A saved contact reaching us has a working tunnel already. Probe
             // back on it now instead of waiting through an offline retry delay.
             // Still require a nonce-matched reply before displaying availability.

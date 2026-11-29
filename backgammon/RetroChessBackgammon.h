@@ -81,4 +81,8 @@ void declineInvitation(const RsGxsId &peer);
 // Calls `changed` (in the GUI thread, coalesced) when invitations or matches
 // change, as long as `context` exists.
 void onChanged(QObject *context, const std::function<void()> &changed);
+// A match against `peer` is being played (accepted and not over).
+bool isPlaying(const RsGxsId &peer);
+// Any match is being played.
+bool anyMatchPlaying();
 }

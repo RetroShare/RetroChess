@@ -96,6 +96,7 @@ private:
     // Board geometry in board units: 16.5 x 12.5 with the frame.
     QRectF boardRect() const;           // widget pixels
     qreal unit() const;
+    qreal stretch() const;              // extra height of a stretched board, in pixels
     QPointF toPixels(qreal x, qreal y) const;
     QRectF pointRect(int slot) const;   // slot = local player's point 1..24
     QRectF barRect(bool top) const;

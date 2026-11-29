@@ -1,4 +1,5 @@
-<?xml version="1.0" ?><ui version="4.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
  <class>BackgammonGameWindow</class>
  <widget class="QWidget" name="BackgammonGameWindow">
   <property name="geometry">
@@ -12,55 +13,14 @@
   <property name="windowTitle">
    <string>Backgammon</string>
   </property>
-  <layout class="QVBoxLayout" name="mainLayout" stretch="0,1">
-   <item>
-    <widget class="QFrame" name="cubeOfferFrame">
-     <layout class="QHBoxLayout" name="cubeOfferLayout">
-      <item>
-       <widget class="QLabel" name="cubeOfferLabel">
-        <property name="font">
-         <font>
-          <bold>true</bold>
-         </font>
-        </property>
-        <property name="text">
-         <string notr="true">Your opponent doubles to 2.</string>
-        </property>
-        <property name="wordWrap">
-         <bool>true</bool>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="takeButton">
-        <property name="toolTip">
-         <string>Accept: the game goes on at twice the stakes and the cube is yours</string>
-        </property>
-        <property name="text">
-         <string>Take</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="dropButton">
-        <property name="toolTip">
-         <string>Refuse: you lose this game at the current cube value</string>
-        </property>
-        <property name="text">
-         <string>Drop</string>
-        </property>
-       </widget>
-      </item>
-     </layout>
-    </widget>
-   </item>
+  <layout class="QVBoxLayout" name="mainLayout" stretch="1">
    <item>
     <layout class="QHBoxLayout" name="playLayout" stretch="1,0">
      <property name="spacing">
       <number>10</number>
      </property>
      <item>
-      <layout class="QVBoxLayout" name="boardColumn" stretch="0,1">
+      <layout class="QVBoxLayout" name="boardColumn" stretch="0,1,0">
        <property name="spacing">
         <number>6</number>
        </property>
@@ -274,6 +234,59 @@
        <item>
         <widget class="BoardWidget" name="board" native="true"/>
        </item>
+       <item>
+        <widget class="QFrame" name="cubeOfferFrame">
+         <layout class="QHBoxLayout" name="cubeOfferLayout">
+          <item>
+           <widget class="QLabel" name="cubeOfferLabel">
+            <property name="font">
+             <font>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="text">
+             <string notr="true">Your opponent doubles to 2.</string>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="takeButton">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="toolTip">
+             <string>Accept: the game goes on at twice the stakes and the cube is yours</string>
+            </property>
+            <property name="text">
+             <string>Take</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="dropButton">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="toolTip">
+             <string>Refuse: you lose this game at the current cube value</string>
+            </property>
+            <property name="text">
+             <string>Drop</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
       </layout>
      </item>
      <item>
@@ -412,10 +425,23 @@
             <property name="toolTip">
              <string>End turn: play the moves you made</string>
             </property>
-            <property name="text">
-             <string></string>
+            <property name="accessibleName">
+             <string>End turn</string>
             </property>
-           <property name="icon"><iconset resource="Backgammon_images.qrc"><normaloff>:/images/confirm.png</normaloff>:/images/confirm.png</iconset></property><property name="iconSize"><size><width>28</width><height>28</height></size></property><property name="accessibleName"><string>End turn</string></property></widget>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset resource="Backgammon_images.qrc">
+              <normaloff>:/images/confirm.png</normaloff>:/images/confirm.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>28</width>
+              <height>28</height>
+             </size>
+            </property>
+           </widget>
           </item>
           <item row="1" column="0">
            <widget class="QPushButton" name="undoButton">
@@ -428,10 +454,23 @@
             <property name="toolTip">
              <string>Undo: take back the last checker you moved</string>
             </property>
-            <property name="text">
-             <string></string>
+            <property name="accessibleName">
+             <string>Undo</string>
             </property>
-           <property name="icon"><iconset resource="Backgammon_images.qrc"><normaloff>:/images/undo.png</normaloff>:/images/undo.png</iconset></property><property name="iconSize"><size><width>28</width><height>28</height></size></property><property name="accessibleName"><string>Undo</string></property></widget>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset resource="Backgammon_images.qrc">
+              <normaloff>:/images/undo.png</normaloff>:/images/undo.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>28</width>
+              <height>28</height>
+             </size>
+            </property>
+           </widget>
           </item>
           <item row="1" column="1">
            <widget class="QPushButton" name="rollButton">
@@ -444,10 +483,23 @@
             <property name="toolTip">
              <string>Roll the dice</string>
             </property>
-            <property name="text">
-             <string></string>
+            <property name="accessibleName">
+             <string>Roll the dice</string>
             </property>
-           <property name="icon"><iconset resource="Backgammon_images.qrc"><normaloff>:/images/roll.png</normaloff>:/images/roll.png</iconset></property><property name="iconSize"><size><width>28</width><height>28</height></size></property><property name="accessibleName"><string>Roll the dice</string></property></widget>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset resource="Backgammon_images.qrc">
+              <normaloff>:/images/roll.png</normaloff>:/images/roll.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>28</width>
+              <height>28</height>
+             </size>
+            </property>
+           </widget>
           </item>
          </layout>
         </item>
@@ -455,11 +507,14 @@
          <layout class="QHBoxLayout" name="gameButtonsLayout">
           <item>
            <widget class="QToolButton" name="settingsButton">
+            <property name="focusPolicy">
+             <enum>Qt::FocusPolicy::NoFocus</enum>
+            </property>
             <property name="toolTip">
              <string>Backgammon settings</string>
             </property>
             <property name="icon">
-             <iconset resource="Backgammon_images.qrc">
+             <iconset>
               <normaloff>:/images/settings.png</normaloff>:/images/settings.png</iconset>
             </property>
             <property name="iconSize">
@@ -470,9 +525,6 @@
             </property>
             <property name="autoRaise">
              <bool>true</bool>
-            </property>
-            <property name="focusPolicy">
-             <enum>Qt::FocusPolicy::NoFocus</enum>
             </property>
            </widget>
           </item>
@@ -525,6 +577,8 @@
    <container>1</container>
   </customwidget>
  </customwidgets>
- <resources><include location="Backgammon_images.qrc"/></resources>
+ <resources>
+  <include location="Backgammon_images.qrc"/>
+ </resources>
  <connections/>
 </ui>

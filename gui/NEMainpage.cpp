@@ -311,8 +311,12 @@ NEMainpage::NEMainpage(QWidget *parent, RetroChessNotify *notify) :
 	});
 
 	connect(mNotify, SIGNAL(NeMsgArrived(RsPeerId,QString)), this, SLOT(NeMsgArrived(RsPeerId,QString)));
-	// Backgammon invitations are listed in "Available players" too.
-	RetroChessBackgammon::onChanged(this, [this] { scheduleRefreshAvailablePlayers(); });
+	// Backgammon invitations are listed in "Available players" too, and a
+	// running match makes us "playing" for others, like a chess game.
+	RetroChessBackgammon::onChanged(this, [this] {
+		rsRetroChess->setOtherGamePlaying(RetroChessBackgammon::anyMatchPlaying());
+		scheduleRefreshAvailablePlayers();
+	});
 	connect(mNotify, SIGNAL(chessStart(RsPeerId)), this, SLOT(chessStart(RsPeerId)));
 	connect(mNotify, SIGNAL(chessInvitedGxs(RsGxsId)), this, SLOT(chessInviteReceivedGxs(RsGxsId)));
 	connect(mNotify, SIGNAL(gxsTunnelClosed(RsGxsId)), this, SLOT(chessTunnelClosed(RsGxsId)));
@@ -560,7 +564,8 @@ void NEMainpage::refreshAvailablePlayers()
             const QString bgGame = bgInvite != bgInvites.constEnd() ? bgInvite->game : QString();
             QString status = peer.status;
             const RetroChessWindow *game = mGameSessions->game(peer.endpointId);
-            if (game && game->m_flag_finished == 0
+            // A chess game or a Backgammon match with this player.
+            if (((game && game->m_flag_finished == 0) || RetroChessBackgammon::isPlaying(id))
                     && (status == "available" || status == "busy" || status == "playing")) status = "playing";
             if (isSavedContacts ? !peer.savedContact
                     : (status != "available" && !outgoing && !incoming && !bgIncoming && !bgOutgoing)) continue;

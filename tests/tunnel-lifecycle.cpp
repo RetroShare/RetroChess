@@ -127,7 +127,7 @@ struct p3RetroChess {
     std::map<Id, DeferredClose> mDeferredCloses;
     time_t mLastOrphanSweep = 0, mLastTunnelDump = 0;
     int mRetroChessMtx = 0;
-    bool mChessBusy = false, mLobbySeekActive = false;
+    bool mChessBusy = false, mLobbySeekActive = false, mOtherGamePlaying = false;
     ChessTimeControl mLobbySeek;
     RsGxsTunnelService transport;
     Notify notify;

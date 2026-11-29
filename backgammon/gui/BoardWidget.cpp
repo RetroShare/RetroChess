@@ -45,6 +45,12 @@ constexpr qreal Width = 16.0 + 2 * Frame;
 constexpr qreal Height = 12.0 + 2 * Frame;
 constexpr qreal SideBar = 1.5;
 constexpr qreal PointHeight = 5.0;
+// In a widget taller than the board, the board grows in height by up to this
+// many units: the middle, between the two rows of points, gets longer.
+constexpr qreal MaxStretch = 3.0;
+// Things centred on the middle line (dice, Roll and Double, undo, the cube
+// nobody owns) start less than this above it and move down half the stretch.
+constexpr qreal MiddleBand = 0.6;
 constexpr int VisibleStack = 5;
 
 // Left edge of the left half, the bar, the right half and the tray.
@@ -239,9 +245,18 @@ void BoardWidget::select(int point)
 QRectF BoardWidget::boardRect() const
 {
     const qreal scale = qMin(width() / Width, height() / Height);
-    const qreal w = Width * scale, h = Height * scale;
+    const qreal w = Width * scale;
+    // Taller than its width needs when there is room (see MaxStretch), so the
+    // board fills its column instead of leaving a gap under it.
+    const qreal h = qMin(qreal(height()), (Height + MaxStretch) * scale);
     // Centred across, at the top: the players' row sits right above it.
     return QRectF((width() - w) / 2, 0, w, h);
+}
+
+qreal BoardWidget::stretch() const
+{
+    const QRectF board = boardRect();
+    return qMax<qreal>(0.0, board.height() - Height * board.width() / Width);
 }
 
 qreal BoardWidget::unit() const
@@ -252,7 +267,11 @@ qreal BoardWidget::unit() const
 QPointF BoardWidget::toPixels(qreal x, qreal y) const
 {
     const QRectF board = boardRect();
-    return QPointF(board.left() + x * unit(), board.top() + y * unit());
+    // The bottom half moves down by the stretch, what sits on the middle line
+    // by half of it; the top half stays.
+    const qreal middle = Frame + 6;
+    const qreal shift = y >= middle ? stretch() : y >= middle - MiddleBand ? stretch() / 2 : 0.0;
+    return QPointF(board.left() + x * unit(), board.top() + y * unit() + shift);
 }
 
 QRectF BoardWidget::pointRect(int slot) const
@@ -476,13 +495,14 @@ void BoardWidget::drawFrame(QPainter &p) const
 
     p.setPen(Qt::NoPen);
     p.setBrush(theme.felt);
-    p.drawRect(QRectF(toPixels(LeftHalf, Frame), QSizeF(6 * u, 12 * u)));
-    p.drawRect(QRectF(toPixels(RightHalf, Frame), QSizeF(6 * u, 12 * u)));
+    const qreal feltHeight = 12 * u + stretch();
+    p.drawRect(QRectF(toPixels(LeftHalf, Frame), QSizeF(6 * u, feltHeight)));
+    p.drawRect(QRectF(toPixels(RightHalf, Frame), QSizeF(6 * u, feltHeight)));
 
     // Bar and side bars: frame colour with a thin edge.
     p.setPen(QPen(theme.frameLine, 0.03 * u));
     p.setBrush(theme.frame);
-    p.drawRect(QRectF(toPixels(BarX, Frame), QSizeF(u, 12 * u)));
+    p.drawRect(QRectF(toPixels(BarX, Frame), QSizeF(u, feltHeight)));
 }
 
 void BoardWidget::drawPoints(QPainter &p) const

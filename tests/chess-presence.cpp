@@ -93,7 +93,7 @@ struct p3RetroChess {
     std::set<Id> mInvitesToGxs, mInvitesFromGxs;
     std::map<Id, QString> mGameIdByPeer, mPendingWatchRequests, mOwnFlair, mPeerFlair;
     int mRetroChessMtx = 0;
-    bool mChessBusy = false, mLobbySeekActive = false;
+    bool mChessBusy = false, mLobbySeekActive = false, mOtherGamePlaying = false;
     ChessTimeControl mLobbySeek;
     bool enabled = true;
     unsigned int saves = 0;
@@ -225,6 +225,11 @@ int main()
     responder.mChessBusy = true;
     responder.handleChessPresence(2, 102, request);
     assert(responder.transport.sends.back().second["status"] == "busy");
+    responder.mOtherGamePlaying = true;   // a Backgammon match: playing, over busy too
+    responder.handleChessPresence(2, 102, request);
+    assert(responder.transport.sends.back().second["status"] == "playing");
+    assert(!responder.transport.sends.back().second.contains("opponent_id")); // nothing to watch
+    responder.mOtherGamePlaying = false;
     responder.mGameSessions["2"] = {};
     responder.handleChessPresence(2, 102, request);
     assert(responder.transport.sends.back().second["status"] == "playing");
@@ -232,7 +237,7 @@ int main()
     responder.handleChessPresence(2, 102, request);
     responder.mChessContacts[3];
     responder.tickChessPresence();
-    assert(responder.transport.sends.size() == 3 && responder.mPendingTunnels.empty());
+    assert(responder.transport.sends.size() == 4 && responder.mPendingTunnels.empty());
 
     p3RetroChess contacts;
     assert(!contacts.addChessContact(1) && !contacts.addChessContact(0));

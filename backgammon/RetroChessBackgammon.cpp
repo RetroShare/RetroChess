@@ -211,3 +211,26 @@ void RetroChessBackgammon::onChanged(QObject *context, const std::function<void(
     QObject::connect(&BackgammonService::instance(), &BackgammonService::gamesChanged, context,
                      [changed] { changed(); });
 }
+
+namespace {
+bool playing(const BackgammonGameWindow *window)
+{
+    return window && window->phase() == BackgammonGameWindow::Playing;
+}
+} // namespace
+
+bool RetroChessBackgammon::isPlaying(const RsGxsId &peer)
+{
+    for (BackgammonGameWindow *window : BackgammonService::instance().games())
+        if (playing(window) && window->peerId() == peer)
+            return true;
+    return false;
+}
+
+bool RetroChessBackgammon::anyMatchPlaying()
+{
+    for (BackgammonGameWindow *window : BackgammonService::instance().games())
+        if (playing(window))
+            return true;
+    return false;
+}
