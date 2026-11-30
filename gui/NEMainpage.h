@@ -116,6 +116,7 @@ private slots:
 	void onSpectatorClosed(const RsGxsId &hostId, const QString &gameKey);
 private:
 	RetroChessLeaderboard *mLeaderboard;
+	RetroChessLeaderboard *mBackgammonLeaderboard = nullptr;   // separate, FIBS (Kind::Backgammon)
 	QTableWidget *mLeaderboardTable;
 	QLabel *mLeaderboardInfo;
 	Ui::NEMainpage *ui;

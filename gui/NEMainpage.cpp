@@ -189,10 +189,28 @@ NEMainpage::NEMainpage(QWidget *parent, RetroChessNotify *notify) :
 	mLeaderboardTable = ui->leaderboardTable;
 	mLeaderboardInfo = ui->leaderboardInfo;
 	connect(mLeaderboard, SIGNAL(changed()), this, SLOT(refreshLeaderboard()));
+	// Backgammon has a leaderboard of its own: own results, file, messages and FIBS rating.
+	mBackgammonLeaderboard = new RetroChessLeaderboard(this, RetroChessLeaderboard::Kind::Backgammon);
+	connect(mBackgammonLeaderboard, SIGNAL(changed()), this, SLOT(refreshLeaderboard()));
+	RetroChessBackgammon::onMatchFinished(this, [this](const RetroChessBackgammon::MatchResult &match) {
+		mBackgammonLeaderboard->submitMatchResult(match.matchId, match.white, match.black,
+		                                          match.result, match.length);
+	});
 	if (mNotify) {
-		connect(mNotify, &RetroChessNotify::gxsTunnelReady, mLeaderboard, &RetroChessLeaderboard::handleTunnelReady);
-		connect(mNotify, &RetroChessNotify::leaderboardDataGxs, mLeaderboard, &RetroChessLeaderboard::handleTunnelData);
+		for (RetroChessLeaderboard *board : {mLeaderboard, mBackgammonLeaderboard}) {
+			connect(mNotify, &RetroChessNotify::gxsTunnelReady, board, &RetroChessLeaderboard::handleTunnelReady);
+			connect(mNotify, &RetroChessNotify::leaderboardDataGxs, board, &RetroChessLeaderboard::handleTunnelData);
+		}
 	}
+	// Chess or Backgammon, remembered between sessions.
+	ui->leaderboardGameCombo->setCurrentIndex(
+	        qBound(0, Settings->valueFromGroup("RetroChess", "LeaderboardGame", 0).toInt(), 1));
+	ui->leaderboardStack->setCurrentIndex(ui->leaderboardGameCombo->currentIndex());
+	connect(ui->leaderboardGameCombo, QOverload<int>::of(&QComboBox::currentIndexChanged), this, [this](int index) {
+		ui->leaderboardStack->setCurrentIndex(index);
+		Settings->setValueToGroup("RetroChess", "LeaderboardGame", index);
+		refreshLeaderboard();
+	});
 	refreshLeaderboard();
 
     const QStringList savedContacts = Settings->valueFromGroup("RetroChess", "SavedChessContacts", QStringList()).toStringList();
@@ -1188,8 +1206,15 @@ void NEMainpage::officialLobbyNewMessage(ChatWidget *)
 void NEMainpage::refreshLeaderboard()
 {
 	mLeaderboard->populate(mLeaderboardTable);
-	mLeaderboardInfo->setText(
-	        tr("Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts."));
+	if (mBackgammonLeaderboard)
+		mBackgammonLeaderboard->populate(ui->backgammonLeaderboardTable);
+	if (ui->leaderboardGameCombo->currentIndex() == 1)
+		mLeaderboardInfo->setText(
+		        tr("FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. "
+		           "Longer matches count more. A match counts after both players exchange matching signed receipts."));
+	else
+		mLeaderboardInfo->setText(
+		        tr("Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts."));
 	refreshAvailablePlayers();
 }
 

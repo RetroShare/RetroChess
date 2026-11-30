@@ -85,4 +85,15 @@ void onChanged(QObject *context, const std::function<void()> &changed);
 bool isPlaying(const RsGxsId &peer);
 // Any match is being played.
 bool anyMatchPlaying();
+
+// A started match ended with a winner, for the Backgammon leaderboard. Both
+// players report it; the leaderboard counts it once both reports agree.
+struct MatchResult {
+    QString matchId;   // the same on both sides
+    RsGxsId white, black;
+    QString result;    // "1-0": white won, "0-1": black won
+    int length = 0;    // points to win the match
+};
+// Calls `finished` for each such match, as long as `context` exists.
+void onMatchFinished(QObject *context, const std::function<void(const MatchResult &)> &finished);
 }

@@ -48,7 +48,8 @@ fixture = (root / 'tests/leaderboard-sync.cpp').read_text()
 fixture = fixture.replace('// CONSTANTS', constants)
 fixture = fixture.replace('// PRODUCTION_METHODS', '\n\n'.join(
     extract(source, 'RetroChessLeaderboard::' + name) for name in [
-        'validResult(', 'canonicalKey(', 'consumeReceipt(', 'storeReceipt(',
+        'validResult(', 'validLength(', 'canonicalKey(', 'messageType(', 'receiptJson(',
+        'receiptFromJson(', 'consumeReceipt(', 'storeReceipt(',
         'broadcastReceipt(', 'sendSyncToPeer(', 'sendSyncRequest(',
         'handleTunnelData(', 'synchronizeTunnels()']))
 temporary = root / 'temp'

@@ -839,6 +839,9 @@ BackgammonGameWindow *BackgammonService::makeWindow(const RsGxsTunnelId &id, con
             reconnect(id);
     });
     connect(window, &BackgammonGameWindow::summaryChanged, this, &BackgammonService::notifyGamesChanged);
+    connect(window, &BackgammonGameWindow::matchResult, this, [this, window](bool won) {
+        emit matchFinished(window, won);
+    });
     connect(window, &BackgammonGameWindow::closed, this, [this, id, token, window, stillCurrent] {
         if (!stillCurrent())
             return;

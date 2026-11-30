@@ -39,6 +39,12 @@ class RetroChessLeaderboard : public QObject
 {
 	Q_OBJECT
 public:
+	// Chess: Glicko-2 per game. Backgammon: the FIBS formula per match, by
+	// match length (Backgammon and Long Nardy share it). Each kind has its own
+	// file and its own message types, so the two never mix, and versions
+	// without Backgammon drop its messages.
+	enum class Kind { Chess, Backgammon };
+
 	struct Player {
 		RsGxsId id;
 		QString name;
@@ -47,14 +53,22 @@ public:
 		double volatility = 0.06;
 		int wins = 0, draws = 0, losses = 0;
 		QDateTime lastPlayed;
+		// Backgammon (FIBS): the sum of the lengths of all rated matches.
+		// New players' ratings move faster until it reaches 400.
+		int experience = 0;
+		bool fibs = false;
 		int games() const { return wins + draws + losses; }
-		bool provisional() const { return games() < 10 || rd > 110.0; }
+		bool provisional() const { return fibs ? experience < 400 : (games() < 10 || rd > 110.0); }
 	};
 
-	explicit RetroChessLeaderboard(QObject *parent = nullptr);
+	explicit RetroChessLeaderboard(QObject *parent = nullptr, Kind kind = Kind::Chess);
+	Kind kind() const { return mKind; }
 	~RetroChessLeaderboard() override;
 	void submitResult(const QString &gameId, const RsGxsId &white,
 	                  const RsGxsId &black, const QString &result);
+	// Backgammon: a match to `length` points, result "1-0" (white won) or "0-1".
+	void submitMatchResult(const QString &gameId, const RsGxsId &white,
+	                       const RsGxsId &black, const QString &result, int length);
 	void receiveResult(const RsGxsId &signer, const QString &gameId,
 	                   const RsGxsId &white, const RsGxsId &black,
 	                   const QString &result, qint64 finishedAt);
@@ -78,6 +92,9 @@ private:
 	struct Receipt {
 		QString gameId, white, black, result, signer;
 		qint64 finishedAt = 0;
+		// Backgammon only: the match length (part of the receipt, sent and
+		// saved). 0 for chess.
+		int length = 0;
 		// Local insertion order (saved in the leaderboard file, not sent as
 		// receipt data). Used for incremental sync: a peer only asks for
 		// receipts with a sequence number above the last one it got from us.
@@ -97,6 +114,14 @@ private:
 	// Inserts into mReceipts and assigns the next sync sequence number.
 	void storeReceipt(const QString &key, Receipt receipt, const RsGxsId &from = RsGxsId());
 	void recompute();
+	void recomputeFibs(const QList<Receipt> &confirmed);
+	// This kind's message type, e.g. "leaderboard_receipt" or
+	// "backgammon_leaderboard_receipt" for suffix "receipt".
+	QString messageType(const char *suffix) const;
+	QString filePath() const;
+	// The receipt as sent and saved (without the local sync fields).
+	QJsonObject receiptJson(const Receipt &r) const;
+	Receipt receiptFromJson(const QJsonObject &o) const;
 	// Receipts often arrive in bursts (a sync answer is many packets of 10
 	// receipts, and every accepted receipt is gossiped on). Saving the whole
 	// file and recomputing every rating for each one froze the GUI for
@@ -110,9 +135,11 @@ private:
 	// request: the peer's leaderboard_sync_req ("epoch"/"since" select an incremental answer).
 	void sendSyncToPeer(const RsGxsId &peerId, const QJsonObject &request);
 	void sendSyncRequest(const RsGxsId &peerId);
-	static QString canonicalKey(const Receipt &r);
-	static bool validResult(const QString &result);
+	QString canonicalKey(const Receipt &r) const;
+	bool validResult(const QString &result) const;
+	bool validLength(int length) const;
 
+	const Kind mKind;
 	QMap<QString, Receipt> mReceipts;
 	// Receipts relayed by peers other than their signer. They only become part
 	// of mReceipts once enough distinct peers reported them.

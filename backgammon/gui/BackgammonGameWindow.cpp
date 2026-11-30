@@ -643,10 +643,20 @@ void BackgammonGameWindow::remoteDoubleAnswer(bool take, int gameIndex, int ply)
 /* End of the match                                                        */
 /* ---------------------------------------------------------------------- */
 
+QString BackgammonGameWindow::matchId() const
+{
+    if (m_seed.isEmpty())
+        return QString();
+    return QStringLiteral("bg-")
+            + QString::fromLatin1(QCryptographicHash::hash(m_seed, QCryptographicHash::Sha256).toHex().left(32));
+}
+
 void BackgammonGameWindow::finish(const QString &message, BackgammonResultDialog::Outcome outcome)
 {
     if (m_phase == Ended)
         return;
+    // RetroChess: rated only when a started match has a winner.
+    const bool rated = m_phase == Playing && m_match && outcome != BackgammonResultDialog::Neutral;
     BG_GAMELOG("match against " << m_opponentName.toStdString() << " ended: " << message.toStdString());
     m_phase = Ended;
     m_linkDown = false;
@@ -659,6 +669,8 @@ void BackgammonGameWindow::finish(const QString &message, BackgammonResultDialog
     refresh();
     updateButtons();
     emit summaryChanged();
+    if (rated)
+        emit matchResult(outcome == BackgammonResultDialog::Won);
     QApplication::alert(this);
 
     if (m_closing || !isVisible())

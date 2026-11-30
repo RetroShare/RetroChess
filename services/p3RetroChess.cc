@@ -2308,7 +2308,10 @@ void p3RetroChess::handleRawData(const RsGxsId& sender_id,
             }
         }
 
-    } else if (type == "leaderboard_receipt" || type == "leaderboard_sync" || type == "leaderboard_sync_req") {
+    } else if (type == "leaderboard_receipt" || type == "leaderboard_sync" || type == "leaderboard_sync_req"
+               // Backgammon leaderboard (gui/RetroChessLeaderboard, Kind::Backgammon).
+               || type == "backgammon_leaderboard_receipt" || type == "backgammon_leaderboard_sync"
+               || type == "backgammon_leaderboard_sync_req") {
         mNotify->notifyLeaderboardDataGxs(sender_id, QByteArray((const char*)data, data_size));
 
     } else {

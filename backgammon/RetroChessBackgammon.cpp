@@ -234,3 +234,20 @@ bool RetroChessBackgammon::anyMatchPlaying()
             return true;
     return false;
 }
+
+void RetroChessBackgammon::onMatchFinished(QObject *context, const std::function<void(const MatchResult &)> &finished)
+{
+    QObject::connect(&BackgammonService::instance(), &BackgammonService::matchFinished, context,
+                     [finished](BackgammonGameWindow *window, bool won) {
+        if (!window || window->matchId().isEmpty())
+            return;
+        MatchResult result;
+        result.matchId = window->matchId();
+        const bool localWhite = window->localPlaysWhite();
+        result.white = localWhite ? window->localId() : window->peerId();
+        result.black = localWhite ? window->peerId() : window->localId();
+        result.result = won == localWhite ? QStringLiteral("1-0") : QStringLiteral("0-1");
+        result.length = window->matchLength();
+        finished(result);
+    });
+}
