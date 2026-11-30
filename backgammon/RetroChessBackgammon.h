@@ -86,6 +86,17 @@ bool isPlaying(const RsGxsId &peer);
 // Any match is being played.
 bool anyMatchPlaying();
 
+// Matches being played, for the "Active games" list.
+struct ActiveMatch {
+    RsGxsId peer;
+    QString whiteName, blackName;
+    QString game;      // "Backgammon, 3 points"
+    QString matchId;
+};
+QList<ActiveMatch> activeMatches();
+// Brings the window of the match against `peer` to the front.
+void showMatch(const RsGxsId &peer);
+
 // A started match ended with a winner, for the Backgammon leaderboard. Both
 // players report it; the leaderboard counts it once both reports agree.
 struct MatchResult {

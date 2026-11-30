@@ -644,6 +644,10 @@ std::vector<RsRetroChessAvailablePeer> p3RetroChess::availableChessPeers()
             peer.opponentId = contact->second.opponentId;
             peer.opponentName = contact->second.opponentName;
             peer.gameId = contact->second.gameId;
+            peer.otherGame = contact->second.otherGame;
+            peer.otherOpponentId = contact->second.otherOpponentId;
+            peer.otherGameId = contact->second.otherGameId;
+            peer.otherGameDescription = contact->second.otherGameDescription;
             peer.timeControl = contact->second.seekTimeControl;
             peer.seeking = contact->second.seeking;
         }
@@ -795,10 +799,14 @@ void p3RetroChess::setChessBusy(bool busy)
     IndicateConfigChanged();
 }
 
-void p3RetroChess::setOtherGamePlaying(bool playing)
+void p3RetroChess::setOtherGame(const QString &game, const QString &opponentId,
+                                const QString &gameId, const QString &description)
 {
     RsStackMutex stack(mRetroChessMtx);
-    mOtherGamePlaying = playing;
+    mOtherGame = game;
+    mOtherOpponentId = game.isEmpty() ? QString() : opponentId;
+    mOtherGameId = game.isEmpty() ? QString() : gameId;
+    mOtherGameDescription = game.isEmpty() ? QString() : description;
 }
 
 void p3RetroChess::retireProbe(ChessContact &contact, time_t now)
@@ -930,6 +938,10 @@ void p3RetroChess::tickChessPresence()
                 contact.opponentId.clear();
                 contact.opponentName.clear();
                 contact.gameId.clear();
+                contact.otherGame.clear();
+                contact.otherOpponentId.clear();
+                contact.otherGameId.clear();
+                contact.otherGameDescription.clear();
                 changed = true;
             }
             const bool needsTunnel = !mActiveTunnels.count(id) && !mPendingTunnels.count(id);
@@ -1011,6 +1023,7 @@ bool p3RetroChess::handleChessPresence(const RsGxsId &sender, const RsGxsTunnelI
         QString opponentId;
         QString opponentName;
         QString gameId;
+        QString otherGame, otherOpponentId, otherGameId, otherGameDescription;
         QByteArray reciprocalProbe;
         {
             RsStackMutex stack(mRetroChessMtx);
@@ -1030,9 +1043,15 @@ bool p3RetroChess::handleChessPresence(const RsGxsId &sender, const RsGxsTunnelI
                 }
             }
             // A Backgammon match counts as playing too, like a chess game (which
-            // also wins over busy). No opponent or game id: there is no chess
-            // game to watch, and the receiver lists none.
-            if (state != "playing" && mOtherGamePlaying) state = "playing";
+            // also wins over busy). It goes in other_* fields, never as the chess
+            // opponent or game id: there is no chess game to watch.
+            if (!mOtherGame.isEmpty()) {
+                state = "playing";
+                otherGame = mOtherGame;
+                otherOpponentId = mOtherOpponentId;
+                otherGameId = mOtherGameId;
+                otherGameDescription = mOtherGameDescription;
+            }
             // A saved contact reaching us has a working tunnel already. Probe
             // back on it now instead of waiting through an offline retry delay.
             // Still require a nonce-matched reply before displaying availability.
@@ -1088,6 +1107,13 @@ bool p3RetroChess::handleChessPresence(const RsGxsId &sender, const RsGxsTunnelI
             if (!opponentName.isEmpty()) reply["opponent_name"] = opponentName;
             if (!gameId.isEmpty()) reply["game_id"] = gameId;
         }
+        // Older versions ignore these and only see "playing".
+        if (!otherGame.isEmpty()) {
+            reply["other_game"] = otherGame;
+            reply["other_opponent_id"] = otherOpponentId;
+            reply["other_game_id"] = otherGameId;
+            reply["other_game_desc"] = otherGameDescription;
+        }
         const QByteArray bytes = QJsonDocument::fromVariant(reply).toJson(QJsonDocument::Compact);
         sendGxsData(tunnel, reinterpret_cast<const uint8_t*>(bytes.constData()), bytes.size());
         if (!reciprocalProbe.isEmpty()) {
@@ -1100,6 +1126,20 @@ bool p3RetroChess::handleChessPresence(const RsGxsId &sender, const RsGxsTunnelI
         const QString opponentId = (state == "playing") ? message.value("opponent_id").toString() : QString();
         QString opponentName = (state == "playing") ? message.value("opponent_name").toString() : QString();
         const QString gameId = (state == "playing") ? message.value("game_id").toString() : QString();
+        // A game of another kind (Backgammon), only from newer versions.
+        QString otherGame, otherOpponentId, otherGameId, otherGameDescription;
+        if (state == "playing") {
+            otherGame = message.value("other_game").toString();
+            otherOpponentId = message.value("other_opponent_id").toString();
+            if (otherGame.isEmpty() || otherGame.size() > 32
+                    || RsGxsId(otherOpponentId.toStdString()).isNull()) {
+                otherGame.clear();
+                otherOpponentId.clear();
+            } else {
+                otherGameId = message.value("other_game_id").toString().left(128);
+                otherGameDescription = message.value("other_game_desc").toString().left(64);
+            }
+        }
         if (opponentName.isEmpty() && !opponentId.isEmpty() && rsIdentity) {
             RsIdentityDetails oppDetails;
             if (rsIdentity->getIdDetails(RsGxsId(opponentId.toStdString()), oppDetails) && !oppDetails.mNickname.empty()) {
@@ -1145,6 +1185,10 @@ bool p3RetroChess::handleChessPresence(const RsGxsId &sender, const RsGxsTunnelI
             contact.opponentId = opponentId;
             contact.opponentName = opponentName;
             contact.gameId = gameId;
+            contact.otherGame = otherGame;
+            contact.otherOpponentId = otherOpponentId;
+            contact.otherGameId = otherGameId;
+            contact.otherGameDescription = otherGameDescription;
             contact.lastSeen = time(nullptr);
             contact.nextProbe = contact.lastSeen + 60;
             contact.deadline = 0;

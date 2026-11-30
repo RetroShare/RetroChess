@@ -140,6 +140,8 @@ private:
 	void setOfficialLobbyTabVisible(bool visible);
 	void refreshGameHistory();
 	void refreshActiveContactGames(const std::vector<RsRetroChessAvailablePeer> &peers);
+	// Our running Backgammon matches in the "Active games" list.
+	void refreshBackgammonGames();
 	bool selectedHistoryGame(ChessGameRecord &game) const;
 	QVector<ChessGameRecord> selectedHistoryGames() const;
 	void reviewSelectedGame();
