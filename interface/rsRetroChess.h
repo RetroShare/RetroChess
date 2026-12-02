@@ -74,6 +74,12 @@ struct RsRetroChessAvailablePeer
 	bool seeking = false;
 	/// Time control advertised when seeking is true.
 	ChessTimeControl timeControl;
+	// A game of another kind this peer is playing ("backgammon"), from its
+	// presence reply: opponent identity, match id, "Backgammon, 3 points".
+	QString otherGame;
+	QString otherOpponentId;
+	QString otherGameId;
+	QString otherGameDescription;
 };
 
 // Debug window (gui/RetroChessDebugDialog, Contacts tab): one entry per
@@ -148,9 +154,12 @@ class RsRetroChess
 	virtual void setChessIdentities(const std::list<RsGxsId> &ids, const RsGxsId &preferred) = 0;
 	virtual bool chessBusy() = 0;
 	virtual void setChessBusy(bool busy) = 0;
-	// A game of another kind (Backgammon) is being played: presence replies
-	// say "playing", without opponent or game id (nothing to watch). Not saved.
-	virtual void setOtherGamePlaying(bool playing) = 0;
+	// A game of another kind is being played ("backgammon"; empty: none).
+	// Presence replies then say "playing" and carry it in other_* fields,
+	// which older versions ignore, never as a chess opponent or game id (no
+	// chess game to watch). Not saved.
+	virtual void setOtherGame(const QString &game, const QString &opponentId,
+	                          const QString &gameId, const QString &description) = 0;
 
 	// Send invite via an *existing* distant chat tunnel (the right approach for distant chat)
 	virtual bool sendInvite_chat(const ChatId &chatId) = 0;

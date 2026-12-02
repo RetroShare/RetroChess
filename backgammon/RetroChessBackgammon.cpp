@@ -23,11 +23,14 @@
 #include "core/BgRules.h"
 #include "gui/BackgammonGameWindow.h"
 #include "gui/BackgammonSettings.h"
+#include "gui/BackgammonSettingsDialog.h"
 #include "gui/BoardTheme.h"
 #include "services/BackgammonService.h"
 #include "gui/toaster/BackgammonToasterNotify.h"
 
 #include "gui/settings/rsharesettings.h"
+
+#include <retroshare/rsidentity.h>
 
 #include <QApplication>
 #include <QMenu>
@@ -149,6 +152,16 @@ std::vector<RetroChessBackgammon::DebugMatch> RetroChessBackgammon::debugMatches
 }
 
 namespace {
+// "Backgammon, 3 points", "Long Nardy, 1 point".
+QString gameText(const BackgammonGameWindow *window)
+{
+    const QString game = window->variant() == bg::Variant::LongNardy
+            ? QObject::tr("Long Nardy") : QObject::tr("Backgammon");
+    return window->matchLength() == 1
+            ? QObject::tr("%1, 1 point").arg(game)
+            : QObject::tr("%1, %2 points").arg(game).arg(window->matchLength());
+}
+
 // Pending invitation windows: received (Offered) or sent (not answered yet).
 bool pending(const BackgammonGameWindow *window, bool *incoming = nullptr)
 {
@@ -170,11 +183,7 @@ QList<RetroChessBackgammon::Invitation> RetroChessBackgammon::invitations()
         if (!pending(window, &invitation.incoming))
             continue;
         invitation.peer = window->peerId();
-        const QString game = window->variant() == bg::Variant::LongNardy
-                ? QObject::tr("Long Nardy") : QObject::tr("Backgammon");
-        invitation.game = window->matchLength() == 1
-                ? QObject::tr("%1, 1 point").arg(game)
-                : QObject::tr("%1, %2 points").arg(game).arg(window->matchLength());
+        invitation.game = gameText(window);
         out.append(invitation);
     }
     return out;
@@ -233,4 +242,60 @@ bool RetroChessBackgammon::anyMatchPlaying()
         if (playing(window))
             return true;
     return false;
+}
+
+void RetroChessBackgammon::onMatchFinished(QObject *context, const std::function<void(const MatchResult &)> &finished)
+{
+    QObject::connect(&BackgammonService::instance(), &BackgammonService::matchFinished, context,
+                     [finished](BackgammonGameWindow *window, bool won) {
+        if (!window || window->matchId().isEmpty())
+            return;
+        MatchResult result;
+        result.matchId = window->matchId();
+        const bool localWhite = window->localPlaysWhite();
+        result.white = localWhite ? window->localId() : window->peerId();
+        result.black = localWhite ? window->peerId() : window->localId();
+        result.result = won == localWhite ? QStringLiteral("1-0") : QStringLiteral("0-1");
+        result.length = window->matchLength();
+        finished(result);
+    });
+}
+
+QList<RetroChessBackgammon::ActiveMatch> RetroChessBackgammon::activeMatches()
+{
+    QList<ActiveMatch> out;
+    for (BackgammonGameWindow *window : BackgammonService::instance().games()) {
+        if (!playing(window))
+            continue;
+        QString localName;
+        RsIdentityDetails details;
+        if (rsIdentity && rsIdentity->getIdDetails(window->localId(), details) && !details.mNickname.empty())
+            localName = QString::fromUtf8(details.mNickname.c_str());
+        else
+            localName = QObject::tr("You");
+        ActiveMatch match;
+        match.peer = window->peerId();
+        match.whiteName = window->localPlaysWhite() ? localName : window->opponentName();
+        match.blackName = window->localPlaysWhite() ? window->opponentName() : localName;
+        match.game = gameText(window);
+        match.matchId = window->matchId();
+        out.append(match);
+    }
+    return out;
+}
+
+void RetroChessBackgammon::showMatch(const RsGxsId &peer)
+{
+    for (BackgammonGameWindow *window : BackgammonService::instance().games())
+        if (playing(window) && window->peerId() == peer) {
+            window->showNormal();
+            window->raise();
+            window->activateWindow();
+            return;
+        }
+}
+
+void RetroChessBackgammon::showSettings(QWidget *parent)
+{
+    BackgammonSettingsDialog::showSettings(parent, BackgammonSettingsWidget::General);
 }

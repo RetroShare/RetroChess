@@ -135,7 +135,8 @@ public:
 	void setChessIdentities(const std::list<RsGxsId> &ids, const RsGxsId &preferred) override;
 	bool chessBusy() override;
 	void setChessBusy(bool busy) override;
-	void setOtherGamePlaying(bool playing) override;
+	void setOtherGame(const QString &game, const QString &opponentId,
+	                  const QString &gameId, const QString &description) override;
 	virtual void requestGxsTunnel(const RsGxsId &gxsId) override;
 
 	// Send invite via existing distant chat tunnel (correct approach)
@@ -255,6 +256,8 @@ private:
 		QString opponentId;
 		QString opponentName;
 		QString gameId;
+		// A game of another kind it plays (presence other_* fields; not saved).
+		QString otherGame, otherOpponentId, otherGameId, otherGameDescription;
 		/// Time control advertised by a "chess_seek" action from this peer.
 		ChessTimeControl seekTimeControl;
 		bool seeking = false;
@@ -266,7 +269,8 @@ private:
 	RsGxsId mPreferredChessIdentity;
 	bool mChessIdentitiesConfigured = false;
 	bool mChessBusy = false;
-	bool mOtherGamePlaying = false;   // a Backgammon match is running (not saved)
+	// A Backgammon match is running (see setOtherGame(); not saved).
+	QString mOtherGame, mOtherOpponentId, mOtherGameId, mOtherGameDescription;
 	bool mLobbySeekActive = false;
 	ChessTimeControl mLobbySeek;
 	int mLobbySide = 2;

@@ -189,10 +189,28 @@ NEMainpage::NEMainpage(QWidget *parent, RetroChessNotify *notify) :
 	mLeaderboardTable = ui->leaderboardTable;
 	mLeaderboardInfo = ui->leaderboardInfo;
 	connect(mLeaderboard, SIGNAL(changed()), this, SLOT(refreshLeaderboard()));
+	// Backgammon has a leaderboard of its own: own results, file, messages and FIBS rating.
+	mBackgammonLeaderboard = new RetroChessLeaderboard(this, RetroChessLeaderboard::Kind::Backgammon);
+	connect(mBackgammonLeaderboard, SIGNAL(changed()), this, SLOT(refreshLeaderboard()));
+	RetroChessBackgammon::onMatchFinished(this, [this](const RetroChessBackgammon::MatchResult &match) {
+		mBackgammonLeaderboard->submitMatchResult(match.matchId, match.white, match.black,
+		                                          match.result, match.length);
+	});
 	if (mNotify) {
-		connect(mNotify, &RetroChessNotify::gxsTunnelReady, mLeaderboard, &RetroChessLeaderboard::handleTunnelReady);
-		connect(mNotify, &RetroChessNotify::leaderboardDataGxs, mLeaderboard, &RetroChessLeaderboard::handleTunnelData);
+		for (RetroChessLeaderboard *board : {mLeaderboard, mBackgammonLeaderboard}) {
+			connect(mNotify, &RetroChessNotify::gxsTunnelReady, board, &RetroChessLeaderboard::handleTunnelReady);
+			connect(mNotify, &RetroChessNotify::leaderboardDataGxs, board, &RetroChessLeaderboard::handleTunnelData);
+		}
 	}
+	// Chess or Backgammon, remembered between sessions.
+	ui->leaderboardGameCombo->setCurrentIndex(
+	        qBound(0, Settings->valueFromGroup("RetroChess", "LeaderboardGame", 0).toInt(), 1));
+	ui->leaderboardStack->setCurrentIndex(ui->leaderboardGameCombo->currentIndex());
+	connect(ui->leaderboardGameCombo, QOverload<int>::of(&QComboBox::currentIndexChanged), this, [this](int index) {
+		ui->leaderboardStack->setCurrentIndex(index);
+		Settings->setValueToGroup("RetroChess", "LeaderboardGame", index);
+		refreshLeaderboard();
+	});
 	refreshLeaderboard();
 
     const QStringList savedContacts = Settings->valueFromGroup("RetroChess", "SavedChessContacts", QStringList()).toStringList();
@@ -254,6 +272,8 @@ NEMainpage::NEMainpage(QWidget *parent, RetroChessNotify *notify) :
 			}
 		} else if (item->data(0, Qt::UserRole + 1).toString() == "contact") {
 			watchSelectedActiveGame();
+		} else if (item->data(0, Qt::UserRole + 1).toString() == "backgammon") {
+			RetroChessBackgammon::showMatch(RsGxsId(item->data(0, Qt::UserRole + 2).toString().toStdString()));
 		}
 	});
 	ui->active_games->setColumnCount(3);
@@ -268,6 +288,11 @@ NEMainpage::NEMainpage(QWidget *parent, RetroChessNotify *notify) :
 			QAction *watchAction = menu.addAction(tr("Watch Game"));
 			watchAction->setToolTip(tr("Watch this live chess game as a spectator"));
 			connect(watchAction, &QAction::triggered, this, &NEMainpage::watchSelectedActiveGame);
+		} else if (item->data(0, Qt::UserRole + 1).toString() == "backgammon") {
+			QAction *openAction = menu.addAction(tr("Show Game"));
+			openAction->setToolTip(tr("Bring this Backgammon match to the front"));
+			const RsGxsId peer(item->data(0, Qt::UserRole + 2).toString().toStdString());
+			connect(openAction, &QAction::triggered, this, [peer]() { RetroChessBackgammon::showMatch(peer); });
 		} else if (item->data(0, Qt::UserRole + 1).toString() == "local") {
 			QAction *openAction = menu.addAction(tr("Show Game"));
 			openAction->setToolTip(tr("Bring this active game window to the front"));
@@ -314,7 +339,15 @@ NEMainpage::NEMainpage(QWidget *parent, RetroChessNotify *notify) :
 	// Backgammon invitations are listed in "Available players" too, and a
 	// running match makes us "playing" for others, like a chess game.
 	RetroChessBackgammon::onChanged(this, [this] {
-		rsRetroChess->setOtherGamePlaying(RetroChessBackgammon::anyMatchPlaying());
+		// Others see the match in their "Active games" (presence other_* fields).
+		const QList<RetroChessBackgammon::ActiveMatch> matches = RetroChessBackgammon::activeMatches();
+		if (matches.isEmpty())
+			rsRetroChess->setOtherGame(QString(), QString(), QString(), QString());
+		else
+			rsRetroChess->setOtherGame(QStringLiteral("backgammon"),
+			        QString::fromStdString(matches.first().peer.toStdString()),
+			        matches.first().matchId, matches.first().game);
+		refreshBackgammonGames();
 		scheduleRefreshAvailablePlayers();
 	});
 	connect(mNotify, SIGNAL(chessStart(RsPeerId)), this, SLOT(chessStart(RsPeerId)));
@@ -1010,6 +1043,56 @@ void NEMainpage::refreshActiveContactGames(const std::vector<RsRetroChessAvailab
 		}
 	}
 
+	// Backgammon matches of contacts (presence other_* fields): listed like
+	// chess contact matches, without Watch (there is nothing to watch).
+	struct OtherMatch { QString nameA, idA, nameB, idB, gameId, description; };
+	QMap<QString, OtherMatch> otherMatches;
+	auto nameOf = [](const QString &id) {
+		RsIdentityDetails details;
+		if (rsIdentity && rsIdentity->getIdDetails(RsGxsId(id.toStdString()), details) && !details.mNickname.empty())
+			return QString::fromUtf8(details.mNickname.c_str());
+		return id.left(12);
+	};
+	for (const auto &peer : peers) {
+		if (peer.status != "playing" || peer.otherGame != "backgammon" || peer.otherOpponentId.isEmpty()) continue;
+		const QString idA = peer.endpointId, idB = peer.otherOpponentId;
+		// Our own matches are listed by refreshBackgammonGames().
+		if (rsIdentity && (rsIdentity->isOwnId(RsGxsId(idA.toStdString())) || rsIdentity->isOwnId(RsGxsId(idB.toStdString()))))
+			continue;
+		const QString key = "contact_backgammon:" + (idA < idB ? (idA + "_" + idB) : (idB + "_" + idA));
+		if (!otherMatches.contains(key))
+			otherMatches[key] = {nameOf(idA), idA, nameOf(idB), idB, peer.otherGameId,
+			                     peer.otherGameDescription.isEmpty() ? tr("Backgammon") : peer.otherGameDescription};
+	}
+	auto fillOther = [this](QTreeWidgetItem *item, const OtherMatch &m) {
+		item->setText(0, tr("%1 — %2 (%3)").arg(m.nameA, m.nameB, m.description));
+		item->setToolTip(0, tr("Backgammon match between %1 (%2) and %3 (%4)").arg(m.nameA, m.idA, m.nameB, m.idB));
+		item->setText(1, tr("Backgammon"));
+		item->setToolTip(1, tr("Backgammon matches cannot be watched"));
+		const QString displayId = m.gameId.isEmpty() ? QString("%1_%2").arg(m.idA.left(8), m.idB.left(8)) : m.gameId;
+		item->setText(2, displayId);
+		item->setToolTip(2, displayId);
+	};
+	QSet<QString> listedOther;
+	for (int row = ui->active_games->topLevelItemCount() - 1; row >= 0; --row) {
+		QTreeWidgetItem *item = ui->active_games->topLevelItem(row);
+		if (!item || item->data(0, Qt::UserRole + 1).toString() != "contact_backgammon") continue;
+		const QString key = item->data(0, Qt::UserRole).toString();
+		if (!otherMatches.contains(key)) {
+			delete ui->active_games->takeTopLevelItem(row);
+			continue;
+		}
+		fillOther(item, otherMatches.value(key));
+		listedOther.insert(key);
+	}
+	for (auto it = otherMatches.constBegin(); it != otherMatches.constEnd(); ++it) {
+		if (listedOther.contains(it.key())) continue;
+		QTreeWidgetItem *item = new QTreeWidgetItem(ui->active_games);
+		item->setData(0, Qt::UserRole, it.key());
+		item->setData(0, Qt::UserRole + 1, "contact_backgammon");
+		fillOther(item, it.value());
+	}
+
 	for (auto it = activeMatches.constBegin(); it != activeMatches.constEnd(); ++it) {
 		if (!retainedKeys.contains(it.key())) {
 			QTreeWidgetItem *item = new QTreeWidgetItem(ui->active_games);
@@ -1029,6 +1112,51 @@ void NEMainpage::refreshActiveContactGames(const std::vector<RsRetroChessAvailab
 			item->setToolTip(1, tr("Watch this live chess game as a spectator"));
 			setupWatchButton(item);
 		}
+	}
+}
+
+void NEMainpage::refreshBackgammonGames()
+{
+	if (!ui->active_games) return;
+	QMap<QString, RetroChessBackgammon::ActiveMatch> matches;
+	for (const RetroChessBackgammon::ActiveMatch &match : RetroChessBackgammon::activeMatches())
+		matches.insert("backgammon:" + QString::fromStdString(match.peer.toStdString()), match);
+
+	auto fill = [this](QTreeWidgetItem *item, const RetroChessBackgammon::ActiveMatch &m) {
+		item->setText(0, tr("White: %1 — Black: %2 (%3)").arg(m.whiteName, m.blackName, m.game));
+		item->setToolTip(0, tr("Your Backgammon match: %1").arg(m.game));
+		item->setText(2, m.matchId);
+		item->setToolTip(2, m.matchId);
+		item->setToolTip(1, tr("Bring this Backgammon match to the front"));
+		if (!ui->active_games->itemWidget(item, 1)) {
+			QPushButton *showBtn = new QPushButton(tr("Show"));
+			showBtn->setToolTip(tr("Bring this Backgammon match to the front"));
+			showBtn->setStyleSheet("QPushButton { padding: 3px 10px; font-size: 11px; }");
+			const RsGxsId peer = m.peer;
+			connect(showBtn, &QPushButton::clicked, this, [peer]() { RetroChessBackgammon::showMatch(peer); });
+			ui->active_games->setItemWidget(item, 1, showBtn);
+		}
+	};
+
+	QSet<QString> listed;
+	for (int row = ui->active_games->topLevelItemCount() - 1; row >= 0; --row) {
+		QTreeWidgetItem *item = ui->active_games->topLevelItem(row);
+		if (!item || item->data(0, Qt::UserRole + 1).toString() != "backgammon") continue;
+		const QString key = item->data(0, Qt::UserRole).toString();
+		if (!matches.contains(key)) {
+			delete ui->active_games->takeTopLevelItem(row);   // the match is over
+			continue;
+		}
+		fill(item, matches.value(key));
+		listed.insert(key);
+	}
+	for (auto it = matches.constBegin(); it != matches.constEnd(); ++it) {
+		if (listed.contains(it.key())) continue;
+		QTreeWidgetItem *item = new QTreeWidgetItem(ui->active_games);
+		item->setData(0, Qt::UserRole, it.key());
+		item->setData(0, Qt::UserRole + 1, "backgammon");
+		item->setData(0, Qt::UserRole + 2, QString::fromStdString(it.value().peer.toStdString()));
+		fill(item, it.value());
 	}
 }
 
@@ -1188,8 +1316,15 @@ void NEMainpage::officialLobbyNewMessage(ChatWidget *)
 void NEMainpage::refreshLeaderboard()
 {
 	mLeaderboard->populate(mLeaderboardTable);
-	mLeaderboardInfo->setText(
-	        tr("Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts."));
+	if (mBackgammonLeaderboard)
+		mBackgammonLeaderboard->populate(ui->backgammonLeaderboardTable);
+	if (ui->leaderboardGameCombo->currentIndex() == 1)
+		mLeaderboardInfo->setText(
+		        tr("FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. "
+		           "Longer matches count more. A match counts after both players exchange matching signed receipts."));
+	else
+		mLeaderboardInfo->setText(
+		        tr("Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts."));
 	refreshAvailablePlayers();
 }
 
@@ -1920,13 +2055,16 @@ void NEMainpage::deleteSelectedGame()
 
 void NEMainpage::setupMenuActions()
 {
-	QToolButton *settingsButton = new QToolButton(this);
-	settingsButton->setIcon(QIcon(":/icons/png/settings.png"));
-	settingsButton->setToolTip(tr("RetroChess settings"));
-	settingsButton->setAutoRaise(true);
-	settingsButton->setFocusPolicy(Qt::NoFocus);
-	ui->horizontalLayout_2->insertWidget(ui->horizontalLayout_2->count() - 1, settingsButton);
-	connect(settingsButton, &QToolButton::clicked, this, [this]() {
+	// "Settings" next to "Profile" (button and actions in NEMainpage.ui):
+	// a menu with the chess and the Backgammon settings.
+	QMenu *settingsMenu = new QMenu(this);
+	settingsMenu->addAction(ui->actionChessSettings);
+	settingsMenu->addAction(ui->actionBackgammonSettings);
+	ui->settingsButton->setMenu(settingsMenu);
+	connect(ui->actionBackgammonSettings, &QAction::triggered, this, [this]() {
+		RetroChessBackgammon::showSettings(this);
+	});
+	connect(ui->actionChessSettings, &QAction::triggered, this, [this]() {
 		auto *dialog = new RetroChessSettingsDialog(this);
 		connect(dialog, &QDialog::accepted, this, [this]() {
 			for (RetroChessWindow *window : mGameSessions->games())

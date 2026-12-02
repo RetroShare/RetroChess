@@ -93,7 +93,8 @@ struct p3RetroChess {
     std::set<Id> mInvitesToGxs, mInvitesFromGxs;
     std::map<Id, QString> mGameIdByPeer, mPendingWatchRequests, mOwnFlair, mPeerFlair;
     int mRetroChessMtx = 0;
-    bool mChessBusy = false, mLobbySeekActive = false, mOtherGamePlaying = false;
+    bool mChessBusy = false, mLobbySeekActive = false;
+    QString mOtherGame, mOtherOpponentId, mOtherGameId, mOtherGameDescription;
     ChessTimeControl mLobbySeek;
     bool enabled = true;
     unsigned int saves = 0;
@@ -225,11 +226,19 @@ int main()
     responder.mChessBusy = true;
     responder.handleChessPresence(2, 102, request);
     assert(responder.transport.sends.back().second["status"] == "busy");
-    responder.mOtherGamePlaying = true;   // a Backgammon match: playing, over busy too
+    responder.mOtherGame = "backgammon";   // a Backgammon match: playing, over busy too
+    responder.mOtherOpponentId = "7";
+    responder.mOtherGameId = "bg-1";
+    responder.mOtherGameDescription = "Backgammon, 3 points";
     responder.handleChessPresence(2, 102, request);
-    assert(responder.transport.sends.back().second["status"] == "playing");
-    assert(!responder.transport.sends.back().second.contains("opponent_id")); // nothing to watch
-    responder.mOtherGamePlaying = false;
+    {
+        const QVariantMap reply = responder.transport.sends.back().second;
+        assert(reply["status"] == "playing");
+        assert(!reply.contains("opponent_id") && !reply.contains("game_id")); // no chess game to watch
+        assert(reply["other_game"] == "backgammon" && reply["other_opponent_id"] == "7");
+        assert(reply["other_game_id"] == "bg-1" && reply["other_game_desc"] == "Backgammon, 3 points");
+    }
+    responder.mOtherGame.clear();
     responder.mGameSessions["2"] = {};
     responder.handleChessPresence(2, 102, request);
     assert(responder.transport.sends.back().second["status"] == "playing");

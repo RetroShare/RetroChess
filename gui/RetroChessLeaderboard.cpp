@@ -88,13 +88,26 @@ constexpr int kMaxWitnesses = 8;
 constexpr int kMaxReceipts = 50000;
 constexpr int kMaxPending = 2000;
 
-QString leaderboardFilePath()
+QString leaderboardFilePath(const char *fileName)
 {
 	const std::string accDir = RsAccounts::AccountDirectory();
 	if (accDir.empty()) {
 		return QString();
 	}
-	return QString::fromUtf8(accDir.c_str()) + "/retrochess_leaderboard.json";
+	return QString::fromUtf8(accDir.c_str()) + '/' + QLatin1String(fileName);
+}
+
+// FIBS rating formula (Backgammon): a match to n points between ratings a
+// and b. Chance that a wins, and the experience factor of a player who has
+// played `experience` points of rated matches so far.
+double fibsWinChance(double a, double b, int n)
+{
+	return 1.0 - 1.0 / (std::pow(10.0, (a - b) * std::sqrt(double(n)) / 2000.0) + 1.0);
+}
+
+double fibsExperienceFactor(int experience)
+{
+	return std::max(1.0, 5.0 - experience / 100.0);
 }
 
 struct HistoryName { QString name; QString peerId; };
@@ -232,8 +245,8 @@ void updatePair(RetroChessLeaderboard::Player &a,
 }
 }
 
-RetroChessLeaderboard::RetroChessLeaderboard(QObject *parent)
-    : QObject(parent), mSyncTimer(new QTimer(this)), mCommitTimer(new QTimer(this))
+RetroChessLeaderboard::RetroChessLeaderboard(QObject *parent, Kind kind)
+    : QObject(parent), mKind(kind), mSyncTimer(new QTimer(this)), mCommitTimer(new QTimer(this))
 {
 	mCommitTimer->setSingleShot(true);
 	mCommitTimer->setInterval(500);
@@ -273,15 +286,70 @@ void RetroChessLeaderboard::commitChanges()
 	}
 }
 
-bool RetroChessLeaderboard::validResult(const QString &r)
-{ return r == "1-0" || r == "0-1" || r == "1/2-1/2"; }
+bool RetroChessLeaderboard::validResult(const QString &r) const
+{
+	// No draws in Backgammon.
+	if (mKind == Kind::Backgammon) return r == "1-0" || r == "0-1";
+	return r == "1-0" || r == "0-1" || r == "1/2-1/2";
+}
 
-QString RetroChessLeaderboard::canonicalKey(const Receipt &r)
-{ return r.gameId + '|' + r.white + '|' + r.black + '|' + r.result; }
+bool RetroChessLeaderboard::validLength(int length) const
+{
+	return mKind == Kind::Backgammon ? length >= 1 && length <= 64 : length == 0;
+}
+
+// Both players must report the same match length, so it is part of the key.
+QString RetroChessLeaderboard::canonicalKey(const Receipt &r) const
+{
+	const QString key = r.gameId + '|' + r.white + '|' + r.black + '|' + r.result;
+	return mKind == Kind::Backgammon ? key + '|' + QString::number(r.length) : key;
+}
+
+QString RetroChessLeaderboard::messageType(const char *suffix) const
+{
+	return QString::fromLatin1(mKind == Kind::Backgammon ? "backgammon_leaderboard_" : "leaderboard_")
+	        + QString::fromLatin1(suffix);
+}
+
+QString RetroChessLeaderboard::filePath() const
+{
+	return leaderboardFilePath(mKind == Kind::Backgammon ? "retrochess_backgammon_leaderboard.json"
+	                                                     : "retrochess_leaderboard.json");
+}
+
+QJsonObject RetroChessLeaderboard::receiptJson(const Receipt &r) const
+{
+	QJsonObject o{
+		{"game_id", r.gameId},
+		{"white", r.white},
+		{"black", r.black},
+		{"result", r.result},
+		{"signer", r.signer},
+		{"finished_at", static_cast<double>(r.finishedAt)}
+	};
+	if (mKind == Kind::Backgammon) o["length"] = r.length;
+	return o;
+}
+
+RetroChessLeaderboard::Receipt RetroChessLeaderboard::receiptFromJson(const QJsonObject &o) const
+{
+	Receipt r{o.value("game_id").toString(), o.value("white").toString(), o.value("black").toString(),
+	          o.value("result").toString(), o.value("signer").toString(),
+	          static_cast<qint64>(o.value("finished_at").toDouble())};
+	if (mKind == Kind::Backgammon) r.length = o.value("length").toInt();
+	return r;
+}
 
 void RetroChessLeaderboard::submitResult(const QString &gameId, const RsGxsId &white,
 	                                      const RsGxsId &black, const QString &result)
 {
+	submitMatchResult(gameId, white, black, result, 0);
+}
+
+void RetroChessLeaderboard::submitMatchResult(const QString &gameId, const RsGxsId &white,
+	                                           const RsGxsId &black, const QString &result, int length)
+{
+	if (!validLength(length)) return;
 	if (!rsIdentity || gameId.isEmpty() || white.isNull() || black.isNull() || white == black
         || (!rsIdentity->isOwnId(white) && !rsIdentity->isOwnId(black)) || !validResult(result)) return;
 	Receipt r{gameId, QString::fromStdString(white.toStdString()),
@@ -289,6 +357,7 @@ void RetroChessLeaderboard::submitResult(const QString &gameId, const RsGxsId &w
 	          QString::fromStdString((white == black ? RsGxsId() :
 	              (rsIdentity->isOwnId(white) ? white : black)).toStdString()),
 	          QDateTime::currentSecsSinceEpoch()};
+	r.length = length;
 	if (r.signer.isEmpty()) return;
 	CHESS_LBLOG("OWN result " << LB_RECEIPT(r) << " white=" << white << " black=" << black
 	            << " -> storing and sending to peers");
@@ -314,7 +383,7 @@ bool RetroChessLeaderboard::consumeReceipt(const Receipt &r, const RsGxsId &send
 {
 	if (r.gameId.isEmpty() || r.gameId.size() > 128 || r.white == r.black
         || RsGxsId(r.white.toStdString()).isNull() || RsGxsId(r.black.toStdString()).isNull()
-        || r.finishedAt <= 0 || !validResult(r.result)
+        || r.finishedAt <= 0 || !validResult(r.result) || !validLength(r.length)
 	    || (r.signer != r.white && r.signer != r.black)) {
 		CHESS_LBLOG("REJECT invalid receipt from=" << sender << " " << LB_RECEIPT(r)
 		            << " white=" << r.white.toStdString() << " black=" << r.black.toStdString());
@@ -400,6 +469,11 @@ void RetroChessLeaderboard::recompute()
 	std::sort(confirmed.begin(), confirmed.end(), [](const Receipt &a, const Receipt &b) {
 		return a.finishedAt == b.finishedAt ? a.gameId < b.gameId : a.finishedAt < b.finishedAt;
 	});
+	if (mKind == Kind::Backgammon) {
+		recomputeFibs(confirmed);
+		for (Player &player : mPlayers) player.name = displayName(player.id);
+		return;
+	}
 	for (const Receipt &r : confirmed) {
 		Player &w = mPlayers[r.white], &b = mPlayers[r.black];
 		w.id = RsGxsId(r.white.toStdString()); b.id = RsGxsId(r.black.toStdString());
@@ -412,6 +486,30 @@ void RetroChessLeaderboard::recompute()
 	}
 	// Resolve each name once per player, not twice per receipt.
 	for (Player &player : mPlayers) player.name = displayName(player.id);
+}
+
+// FIBS: everyone starts at 1500. The winner of a match to N points gains
+// 4*sqrt(N)*(1 - P), where P was his chance to win it, and the loser loses as
+// much; each change is multiplied by the player's experience factor (up to 5
+// for a new player, 1 from 400 points of rated matches on).
+void RetroChessLeaderboard::recomputeFibs(const QList<Receipt> &confirmed)
+{
+	for (const Receipt &r : confirmed) {
+		Player &w = mPlayers[r.white], &b = mPlayers[r.black];
+		w.id = RsGxsId(r.white.toStdString()); b.id = RsGxsId(r.black.toStdString());
+		w.fibs = b.fibs = true;
+		const bool whiteWon = r.result == "1-0";
+		const double whiteChance = fibsWinChance(w.rating, b.rating, r.length);
+		const double change = 4.0 * std::sqrt(double(r.length)) * (whiteWon ? 1.0 - whiteChance : whiteChance);
+		const double sign = whiteWon ? 1.0 : -1.0;
+		w.rating += sign * change * fibsExperienceFactor(w.experience);
+		b.rating -= sign * change * fibsExperienceFactor(b.experience);
+		w.experience += r.length;
+		b.experience += r.length;
+		if (whiteWon) { ++w.wins; ++b.losses; }
+		else { ++w.losses; ++b.wins; }
+		w.lastPlayed = b.lastPlayed = QDateTime::fromSecsSinceEpoch(r.finishedAt);
+	}
 }
 
 bool RetroChessLeaderboard::getPlayer(const RsGxsId &id, Player &player) const
@@ -461,15 +559,22 @@ void RetroChessLeaderboard::populate(QTableWidget *table) const
 	table->setEditTriggers(QAbstractItemView::NoEditTriggers);
 	table->setSelectionBehavior(QAbstractItemView::SelectRows);
 	table->setSelectionMode(QAbstractItemView::SingleSelection);
-	table->setSortingEnabled(false); table->setRowCount(players.size()); table->setColumnCount(10);
+	// Backgammon: experience instead of RD, matches instead of games, no draws.
+	const bool fibs = mKind == Kind::Backgammon;
+	const int lastNumeric = fibs ? 6 : 7;
+	table->setSortingEnabled(false); table->setRowCount(players.size()); table->setColumnCount(fibs ? 9 : 10);
 	table->setIconSize(QSize(32, 32));
 	table->verticalHeader()->setDefaultSectionSize(36);
-	table->setHorizontalHeaderLabels({tr("#"), tr("Player"), tr("Rating"), tr("RD"), tr("Games"),
-	                                  tr("W"), tr("D"), tr("L"), tr("Status"), tr("Last played")});
+	if (fibs)
+		table->setHorizontalHeaderLabels({tr("#"), tr("Player"), tr("Rating"), tr("Experience"), tr("Matches"),
+		                                  tr("W"), tr("L"), tr("Status"), tr("Last played")});
+	else
+		table->setHorizontalHeaderLabels({tr("#"), tr("Player"), tr("Rating"), tr("RD"), tr("Games"),
+		                                  tr("W"), tr("D"), tr("L"), tr("Status"), tr("Last played")});
 	if (table->horizontalHeaderItem(0)) {
 		table->horizontalHeaderItem(0)->setTextAlignment(Qt::AlignCenter);
 	}
-	for (int c = 2; c <= 7; ++c) {
+	for (int c = 2; c <= lastNumeric; ++c) {
 		if (table->horizontalHeaderItem(c)) {
 			table->horizontalHeaderItem(c)->setTextAlignment(Qt::AlignCenter);
 		}
@@ -549,20 +654,34 @@ void RetroChessLeaderboard::populate(QTableWidget *table) const
 			return playerTooltip;
 		};
 
-		const QStringList values{QString::number(row + 1), playerName, QString::number(qRound(p.rating)),
-		                         QString::number(qRound(p.rd)), QString::number(p.games()),
-		                         QString::number(p.wins), QString::number(p.draws), QString::number(p.losses),
-		                         p.provisional() ? tr("Provisional") : tr("Rated"),
-		                         RetroChessSettings::formatDateTime(p.lastPlayed.toLocalTime())};
+		const QStringList values = fibs
+		        ? QStringList{QString::number(row + 1), playerName, QString::number(qRound(p.rating)),
+		                      QString::number(p.experience), QString::number(p.games()),
+		                      QString::number(p.wins), QString::number(p.losses),
+		                      p.provisional() ? tr("Provisional") : tr("Rated"),
+		                      RetroChessSettings::formatDateTime(p.lastPlayed.toLocalTime())}
+		        : QStringList{QString::number(row + 1), playerName, QString::number(qRound(p.rating)),
+		                      QString::number(qRound(p.rd)), QString::number(p.games()),
+		                      QString::number(p.wins), QString::number(p.draws), QString::number(p.losses),
+		                      p.provisional() ? tr("Provisional") : tr("Rated"),
+		                      RetroChessSettings::formatDateTime(p.lastPlayed.toLocalTime())};
 		for (int col = 0; col < values.size(); ++col) {
             auto *item = col == 1 ? new LazyTooltipItem(values.at(col), makePlayerTooltip)
                                   : new QTableWidgetItem(values.at(col));
-            if (col == 0 || (col >= 2 && col <= 7)) {
+            if (col == 0 || (col >= 2 && col <= lastNumeric)) {
                 item->setData(Qt::DisplayRole, values.at(col).toInt());
                 item->setTextAlignment(Qt::AlignCenter);
             }
             if (col == 1) {
                 item->setIcon(QIcon(avatar));
+            } else if (col == 2 && fibs) {
+                item->setToolTip(tr("FIBS rating: %1 (%2, %3 matches)")
+                        .arg(qRound(p.rating))
+                        .arg(p.provisional() ? tr("Provisional") : tr("Rated"))
+                        .arg(p.games()));
+            } else if (col == 3 && fibs) {
+                item->setToolTip(tr("Experience: %1 points of rated matches (below 400 the rating moves faster)")
+                        .arg(p.experience));
             } else if (col == 2) {
                 item->setToolTip(tr("Rating: %1 (%2, %3 games)")
                         .arg(qRound(p.rating))
@@ -581,7 +700,7 @@ void RetroChessLeaderboard::populate(QTableWidget *table) const
 	table->resizeColumnsToContents();
 	table->setColumnWidth(0, std::max(45, table->columnWidth(0)));
 	table->setColumnWidth(1, std::max(200, table->columnWidth(1)));
-	for (int c = 2; c <= 7; ++c) {
+	for (int c = 2; c <= lastNumeric; ++c) {
 		table->setColumnWidth(c, std::max(50, table->columnWidth(c)));
 	}
 	table->horizontalHeader()->setStretchLastSection(true);
@@ -593,7 +712,7 @@ void RetroChessLeaderboard::load()
 	mReceipts.clear();
 	mGossipedReceipts.clear();
 
-	const QString filePath = leaderboardFilePath();
+	const QString filePath = this->filePath();
 	bool loadedFromFile = false;
 
 	if (!filePath.isEmpty() && QFile::exists(filePath)) {
@@ -622,11 +741,11 @@ void RetroChessLeaderboard::load()
 				QList<QPair<QString, Receipt>> loaded;
 				for (const QJsonValue &v : array) {
 					const QJsonObject o = v.toObject();
-					Receipt r{o["game_id"].toString(), o["white"].toString(), o["black"].toString(),
-					          o["result"].toString(), o["signer"].toString(), static_cast<qint64>(o["finished_at"].toDouble())};
+					Receipt r = receiptFromJson(o);
 					if (!r.gameId.isEmpty() && r.gameId.size() <= 128 && r.white != r.black
 					    && !RsGxsId(r.white.toStdString()).isNull() && !RsGxsId(r.black.toStdString()).isNull()
-					    && validResult(r.result) && r.finishedAt > 0 && (r.signer == r.white || r.signer == r.black)) {
+					    && validResult(r.result) && validLength(r.length) && r.finishedAt > 0
+					    && (r.signer == r.white || r.signer == r.black)) {
 						r.seq = static_cast<quint64>(o["seq"].toDouble());
 						r.learnedFrom = o["learned_from"].toString();
 						if (r.seq == 0 || usedSeq.contains(r.seq)) keepNumbering = false;
@@ -673,8 +792,9 @@ void RetroChessLeaderboard::load()
 		                                                                   : filePath.toStdString()));
 	}
 
-	// If no file existed or failed to load, check and migrate legacy data from Settings
-	if (!loadedFromFile) {
+	// If no file existed or failed to load, check and migrate legacy data from
+	// Settings (chess only: Backgammon never kept its results there).
+	if (!loadedFromFile && mKind == Kind::Chess) {
 		const QStringList gossiped = Settings->valueFromGroup(
 		        "RetroChess", "LeaderboardGossipedReceipts").toStringList();
 		mGossipedReceipts = QSet<QString>(gossiped.cbegin(), gossiped.cend());
@@ -707,7 +827,12 @@ void RetroChessLeaderboard::load()
 
 void RetroChessLeaderboard::save() const
 {
-	const QString filePath = leaderboardFilePath();
+	const QString filePath = this->filePath();
+	if (filePath.isEmpty() && mKind == Kind::Backgammon) {
+		// No account directory: nothing to save to (chess falls back to the settings).
+		CHESS_STORELOG("SAVE Backgammon leaderboard skipped: no account directory");
+		return;
+	}
 	if (filePath.isEmpty()) {
 		QJsonArray array;
 		for (const Receipt &r : mReceipts) array.append(QJsonObject{{"game_id",r.gameId},{"white",r.white},
@@ -722,17 +847,10 @@ void RetroChessLeaderboard::save() const
 
 	QJsonArray receiptsArray;
 	for (const Receipt &r : mReceipts) {
-		QJsonObject o{
-			{"game_id", r.gameId},
-			{"white", r.white},
-			{"black", r.black},
-			{"result", r.result},
-			{"signer", r.signer},
-			{"finished_at", static_cast<double>(r.finishedAt)},
-			// Local sync numbering, kept across restarts (see load()). Older
-			// versions ignore these fields.
-			{"seq", static_cast<double>(r.seq)}
-		};
+		QJsonObject o = receiptJson(r);
+		// Local sync numbering, kept across restarts (see load()). Older
+		// versions ignore these fields.
+		o["seq"] = static_cast<double>(r.seq);
 		if (!r.learnedFrom.isEmpty() && !RsGxsId(r.learnedFrom.toStdString()).isNull())
 			o["learned_from"] = r.learnedFrom;
 		receiptsArray.append(o);
@@ -778,16 +896,9 @@ void RetroChessLeaderboard::broadcastReceipt(const Receipt &r, const RsGxsId &ex
 	const QString key = canonicalKey(r) + '|' + r.signer;
 	mGossipedReceipts.insert(key);
 	if (mReceipts.contains(key)) scheduleCommit(false);
-	QJsonObject obj{
-		{"type", "leaderboard_receipt"},
-		{"version", 1},
-		{"game_id", r.gameId},
-		{"white", r.white},
-		{"black", r.black},
-		{"result", r.result},
-		{"signer", r.signer},
-		{"finished_at", static_cast<double>(r.finishedAt)}
-	};
+	QJsonObject obj = receiptJson(r);
+	obj["type"] = messageType("receipt");
+	obj["version"] = 1;
 	const QByteArray data = QJsonDocument(obj).toJson(QJsonDocument::Compact);
 	if (excludePeer.isNull()) {
 		CHESS_LBLOG("SEND receipt " << LB_RECEIPT(r) << " to confirmed peers");
@@ -860,18 +971,10 @@ void RetroChessLeaderboard::sendSyncToPeer(const RsGxsId &peerId, const QJsonObj
 		QJsonArray batch;
 		const int end = std::min<int>(start + kSyncBatchSize, toSend.size());
 		for (int i = start; i < end; ++i) {
-			const Receipt &r = toSend.at(i);
-			batch.append(QJsonObject{
-				{"game_id", r.gameId},
-				{"white", r.white},
-				{"black", r.black},
-				{"result", r.result},
-				{"signer", r.signer},
-				{"finished_at", static_cast<double>(r.finishedAt)}
-			});
+			batch.append(receiptJson(toSend.at(i)));
 		}
 		QJsonObject syncMsg{
-			{"type", "leaderboard_sync"},
+			{"type", messageType("sync")},
 			{"version", 1},
 			{"receipts", batch}
 		};
@@ -902,7 +1005,7 @@ void RetroChessLeaderboard::sendSyncRequest(const RsGxsId &peerId)
 	if (mLastSyncRequest.contains(peerId)
 	        && now - mLastSyncRequest.value(peerId) < kSyncRequestIntervalMs) return;
 	QJsonObject req{
-		{"type", "leaderboard_sync_req"},
+		{"type", messageType("sync_req")},
 		{"version", 1}
 	};
 	// Ask only for what this peer has not sent us yet. Without a cursor (first
@@ -927,20 +1030,13 @@ void RetroChessLeaderboard::handleTunnelData(const RsGxsId &sender, const QByteA
 {
 	const QJsonObject obj = QJsonDocument::fromJson(data).object();
 	const QString type = obj.value("type").toString();
-	if (type == "leaderboard_sync_req") {
+	if (type == messageType("sync_req")) {
 		CHESS_LBLOG("SYNC request from=" << sender
 		            << (obj.contains("since") ? " since=" + std::to_string(static_cast<quint64>(obj.value("since").toDouble()))
 		                                      : std::string(" (old version, no cursor)")));
 		sendSyncToPeer(sender, obj);
-	} else if (type == "leaderboard_receipt") {
-		Receipt r{
-			obj.value("game_id").toString(),
-			obj.value("white").toString(),
-			obj.value("black").toString(),
-			obj.value("result").toString(),
-			obj.value("signer").toString(),
-			static_cast<qint64>(obj.value("finished_at").toDouble())
-		};
+	} else if (type == messageType("receipt")) {
+		const Receipt r = receiptFromJson(obj);
 		const QString key = canonicalKey(r) + '|' + r.signer;
 		const bool isNew = !mReceipts.contains(key) && !mPending.contains(key);
 		CHESS_LBLOG("RECV receipt from=" << sender << " " << LB_RECEIPT(r)
@@ -952,7 +1048,7 @@ void RetroChessLeaderboard::handleTunnelData(const RsGxsId &sender, const QByteA
 		        && !mGossipedReceipts.contains(key)) {
 			broadcastReceipt(r, sender);
 		}
-	} else if (type == "leaderboard_sync") {
+	} else if (type == messageType("sync")) {
 		// Remember how far we got with this peer (sent on its last batch only).
 		if (obj.value("final").toBool() && !obj.value("epoch").toString().isEmpty()) {
 			SyncCursor &cursor = mSyncCursors[sender];
@@ -968,15 +1064,7 @@ void RetroChessLeaderboard::handleTunnelData(const RsGxsId &sender, const QByteA
 		const QJsonArray array = obj.value("receipts").toArray();
 		int stored = 0, waiting = 0, known = 0;
 		for (const QJsonValue &val : array) {
-			const QJsonObject o = val.toObject();
-			Receipt r{
-				o.value("game_id").toString(),
-				o.value("white").toString(),
-				o.value("black").toString(),
-				o.value("result").toString(),
-				o.value("signer").toString(),
-				static_cast<qint64>(o.value("finished_at").toDouble())
-			};
+			const Receipt r = receiptFromJson(val.toObject());
 			const QString key = canonicalKey(r) + '|' + r.signer;
 			const bool isNew = !mReceipts.contains(key) && !mPending.contains(key);
 			if (consumeReceipt(r, sender)) ++stored;

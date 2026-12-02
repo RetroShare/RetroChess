@@ -105,6 +105,8 @@ signals:
     void invitationReceived(BackgammonGameWindow *window);
     // A match started against this identity (for "My players").
     void playerMet(const RsGxsId &peer);
+    // RetroChess: a started match ended with a winner (see BackgammonGameWindow::matchResult).
+    void matchFinished(BackgammonGameWindow *window, bool won);
 
 private:
     struct Session {

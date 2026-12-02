@@ -61,6 +61,10 @@ public:
 
     RsGxsId peerId() const { return m_peer; }
     RsGxsId localId() const { return m_local; }
+    // RetroChess: the same on both sides and new for every match (a hash of
+    // the shared dice seed). Empty before the match started.
+    QString matchId() const;
+    bool localPlaysWhite() const { return m_localWhite; }
     bg::Variant variant() const { return m_variant; }
     int matchLength() const { return m_length; }
     QString opponentName() const { return m_opponentName; }
@@ -99,6 +103,9 @@ signals:
     void doubleOffered(int gameIndex, int ply);
     void doubleAnswered(bool take, int gameIndex, int ply);
     void summaryChanged();
+    // RetroChess: a started match ended with a winner (played out, resigned
+    // or left), for the Backgammon leaderboard. Not for an ended connection.
+    void matchResult(bool won);
 
 protected:
     void paintEvent(QPaintEvent *event) override;
