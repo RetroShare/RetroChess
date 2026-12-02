@@ -23,6 +23,7 @@
 #include "core/BgRules.h"
 #include "gui/BackgammonGameWindow.h"
 #include "gui/BackgammonSettings.h"
+#include "gui/BackgammonSettingsDialog.h"
 #include "gui/BoardTheme.h"
 #include "services/BackgammonService.h"
 #include "gui/toaster/BackgammonToasterNotify.h"
@@ -292,4 +293,9 @@ void RetroChessBackgammon::showMatch(const RsGxsId &peer)
             window->activateWindow();
             return;
         }
+}
+
+void RetroChessBackgammon::showSettings(QWidget *parent)
+{
+    BackgammonSettingsDialog::showSettings(parent, BackgammonSettingsWidget::General);
 }

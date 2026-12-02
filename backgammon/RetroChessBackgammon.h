@@ -43,6 +43,7 @@
 
 class QMenu;
 class QObject;
+class QWidget;
 class ToasterItem;
 
 namespace RetroChessBackgammon {
@@ -96,6 +97,8 @@ struct ActiveMatch {
 QList<ActiveMatch> activeMatches();
 // Brings the window of the match against `peer` to the front.
 void showMatch(const RsGxsId &peer);
+// Opens the Backgammon settings window (the one of the game window's gear).
+void showSettings(QWidget *parent);
 
 // A started match ended with a winner, for the Backgammon leaderboard. Both
 // players report it; the leaderboard counts it once both reports agree.

@@ -2055,13 +2055,16 @@ void NEMainpage::deleteSelectedGame()
 
 void NEMainpage::setupMenuActions()
 {
-	QToolButton *settingsButton = new QToolButton(this);
-	settingsButton->setIcon(QIcon(":/icons/png/settings.png"));
-	settingsButton->setToolTip(tr("RetroChess settings"));
-	settingsButton->setAutoRaise(true);
-	settingsButton->setFocusPolicy(Qt::NoFocus);
-	ui->horizontalLayout_2->insertWidget(ui->horizontalLayout_2->count() - 1, settingsButton);
-	connect(settingsButton, &QToolButton::clicked, this, [this]() {
+	// "Settings" next to "Profile" (button and actions in NEMainpage.ui):
+	// a menu with the chess and the Backgammon settings.
+	QMenu *settingsMenu = new QMenu(this);
+	settingsMenu->addAction(ui->actionChessSettings);
+	settingsMenu->addAction(ui->actionBackgammonSettings);
+	ui->settingsButton->setMenu(settingsMenu);
+	connect(ui->actionBackgammonSettings, &QAction::triggered, this, [this]() {
+		RetroChessBackgammon::showSettings(this);
+	});
+	connect(ui->actionChessSettings, &QAction::triggered, this, [this]() {
 		auto *dialog = new RetroChessSettingsDialog(this);
 		connect(dialog, &QDialog::accepted, this, [this]() {
 			for (RetroChessWindow *window : mGameSessions->games())
