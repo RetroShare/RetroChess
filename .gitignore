@@ -16,3 +16,6 @@ lib/
 build*/
 *.o
 *.obj
+
+# Generated from retrochess_version.h.in (in-source builds)
+retrochess_version.h

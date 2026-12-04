@@ -1,0 +1,37 @@
+/*******************************************************************************
+ * retrochess_version.h.in                                                     *
+ *                                                                             *
+ * Copyright (C) 2026 RetroShare Team <retroshare.project@gmail.com>           *
+ *                                                                             *
+ * This program is free software: you can redistribute it and/or modify        *
+ * it under the terms of the GNU Affero General Public License as              *
+ * published by the Free Software Foundation, either version 3 of the          *
+ * License, or (at your option) any later version.                             *
+ *                                                                             *
+ * This program is distributed in the hope that it will be useful,             *
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of              *
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the                *
+ * GNU Affero General Public License for more details.                         *
+ *                                                                             *
+ * You should have received a copy of the GNU Affero General Public License    *
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.       *
+ *                                                                             *
+ *******************************************************************************/
+
+/* Template for retrochess_version.h, the own version of the RetroChess plugin.
+ * Generated into the build directory by qmake or CMake, never edit the output.
+ * Bump the version numbers HERE when releasing a new RetroChess version.
+ *
+ * Note: qmake parses every line of this file, so do not use any quote
+ * characters in it, not even in comments.
+ */
+
+#pragma once
+
+#define RETROCHESS_VERSION_MAJOR 1
+#define RETROCHESS_VERSION_MINOR 0
+#define RETROCHESS_VERSION_BUILD 0
+
+/* First 7 hex digits of the git commit, 0x0000000 without git.
+ * Reported to RetroShare as svn_rev by getPluginVersion. */
+#define RETROCHESS_GIT_REV_NUM 0x$$RETROCHESS_GIT_REV

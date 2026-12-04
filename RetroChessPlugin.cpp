@@ -40,6 +40,8 @@
 #include <retroshare/rsplugin.h>
 #include <retroshare/rsversion.h>
 
+#include "retrochess_version.h"   // generated from retrochess_version.h.in
+
 #define IMAGE_RetroChess ":/images/chess.png"
 
 
@@ -71,12 +73,17 @@ extern "C" {
 	uint32_t RETROSHARE_PLUGIN_api = RS_PLUGIN_API_VERSION ;
 }
 
+// RetroChess' own version (retrochess_version.h.in), not the RetroShare
+// version it was built against. svn_rev carries the first 7 hex digits of the
+// git commit, so an update check can compare it with the repository.
+// (RETROSHARE_PLUGIN_revision above stays the RetroShare one: it is the load
+// compatibility check.)
 void RetroChessPlugin::getPluginVersion(int& major, int& minor, int& build, int& svn_rev) const
 {
-	major = RS_MAJOR_VERSION ;
-	minor = RS_MINOR_VERSION ;
-	build = RS_MINI_VERSION ;
-	svn_rev = abs(atoi(RS_EXTRA_VERSION)) ;
+	major = RETROCHESS_VERSION_MAJOR ;
+	minor = RETROCHESS_VERSION_MINOR ;
+	build = RETROCHESS_VERSION_BUILD ;
+	svn_rev = RETROCHESS_GIT_REV_NUM ;
 }
 
 RetroChessPlugin::RetroChessPlugin()
@@ -147,7 +154,12 @@ QDialog *RetroChessPlugin::qt_about_page() const
 		about_dialog = new QMessageBox() ;
 
 		QString text ;
-		text += QObject::tr("<h3>RetroShare RetroChess plugin</h3><br/>  *Contributors:  Chozabu,Texas-C<br/>") ;
+		text += QObject::tr("<h3>RetroShare RetroChess plugin</h3>") ;
+		text += QObject::tr("Version %1.%2.%3 (commit %4)<br/>")
+		        .arg(RETROCHESS_VERSION_MAJOR).arg(RETROCHESS_VERSION_MINOR)
+		        .arg(RETROCHESS_VERSION_BUILD)
+		        .arg(RETROCHESS_GIT_REV_NUM, 7, 16, QChar('0')) ;
+		text += QObject::tr("<br/>  *Contributors:  Chozabu,Texas-C<br/>") ;
 		text += QObject::tr("<br/>The RetroChess plugin adds RetroChess to the private chat window of RetroShare.<UL>") ;
 
 		about_dialog->setText(text) ;

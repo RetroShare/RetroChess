@@ -137,6 +137,24 @@ add_library(RetroChess MODULE
     ${RETROCHESS_RESOURCES}
 )
 
+# --- RetroChess own version (numbers in retrochess_version.h.in) -------------
+set(RETROCHESS_GIT_REV 0000000)
+find_package(Git QUIET)
+if(GIT_FOUND AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD")
+    execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --short=7 HEAD
+                    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
+                    OUTPUT_VARIABLE RETROCHESS_GIT_REV OUTPUT_STRIP_TRAILING_WHITESPACE)
+    # re-run CMake after a commit, pull or checkout
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
+                 "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD" "${CMAKE_CURRENT_SOURCE_DIR}/.git/logs/HEAD")
+endif()
+# The template uses qmake's $$RETROCHESS_GIT_REV syntax
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/retrochess_version.h.in" RETROCHESS_VERSION_H)
+string(REPLACE "$$RETROCHESS_GIT_REV" "${RETROCHESS_GIT_REV}" RETROCHESS_VERSION_H "${RETROCHESS_VERSION_H}")
+file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/retrochess_version.h.tmp" "${RETROCHESS_VERSION_H}")
+configure_file("${CMAKE_CURRENT_BINARY_DIR}/retrochess_version.h.tmp"
+               "${CMAKE_CURRENT_BINARY_DIR}/retrochess_version.h" COPYONLY)
+
 set_target_properties(RetroChess PROPERTIES
     PREFIX "lib"
     LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/plugins"
@@ -220,6 +238,7 @@ target_include_directories(RetroChess PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/services
     ${CMAKE_CURRENT_SOURCE_DIR}/interface
     ${CMAKE_CURRENT_SOURCE_DIR}/backgammon
+    ${CMAKE_CURRENT_BINARY_DIR}   # generated retrochess_version.h
     ${RS_SUPERPROJECT_ROOT}/libretroshare/src
     ${RS_SUPERPROJECT_ROOT}/retroshare-gui/src
     ${RS_SUPERPROJECT_ROOT}/retroshare-gui/src/gui

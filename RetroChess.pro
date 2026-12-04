@@ -12,6 +12,19 @@ MOC_DIR = $$RETROCHESS_GENERATED_DIR/moc
 RCC_DIR = $$RETROCHESS_GENERATED_DIR/qrc
 UI_DIR = $$RETROCHESS_GENERATED_DIR/ui
 
+############################ RetroChess own version ##############################
+# Version numbers are in retrochess_version.h.in; the git commit is read here.
+RETROCHESS_GIT_REV = 0000000
+exists($$PWD/.git/HEAD) {
+	RETROCHESS_GIT_SHA = $$cat($$PWD/.git/HEAD)
+	contains(RETROCHESS_GIT_SHA, "ref:"): RETROCHESS_GIT_SHA = $$cat($$PWD/.git/$$last(RETROCHESS_GIT_SHA))
+	!isEmpty(RETROCHESS_GIT_SHA): RETROCHESS_GIT_REV = $$str_member($$RETROCHESS_GIT_SHA, 0, 6)
+	# re-run qmake on the next "make" after a commit, pull or checkout
+	QMAKE_INTERNAL_INCLUDED_FILES += $$PWD/.git/HEAD $$PWD/.git/logs/HEAD
+}
+QMAKE_SUBSTITUTES += retrochess_version.h.in
+INCLUDEPATH += $$OUT_PWD
+
 greaterThan(QT_MAJOR_VERSION, 4) {
 	# Qt 5 and Qt 6
 	QT += widgets
