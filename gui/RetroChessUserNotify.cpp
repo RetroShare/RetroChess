@@ -12,12 +12,12 @@ RetroChessUserNotify::RetroChessUserNotify(NEMainpage *page, QObject *parent)
 
 QIcon RetroChessUserNotify::getIcon()
 {
-	return QIcon(":/images/chess-notify.png");
+	return QIcon(":/images/retrochess-logo-notify-128.png");
 }
 
 QIcon RetroChessUserNotify::getMainIcon(bool hasNew)
 {
-	return QIcon(hasNew ? ":/images/chess-notify.png" : ":/images/chess.png");
+	return QIcon(hasNew ? ":/images/retrochess-logo-notify-128.png" : ":/images/retrochess-logo-128.png");
 }
 
 unsigned int RetroChessUserNotify::getNewCount()

@@ -65,7 +65,7 @@
          <string/>
         </property>
         <property name="pixmap">
-         <pixmap resource="RetroChess_images.qrc">:/images/retrochess.png</pixmap>
+         <pixmap resource="RetroChess_images.qrc">:/images/retrochess-logo-32.png</pixmap>
         </property>
         <property name="scaledContents">
          <bool>true</bool>
@@ -996,7 +996,7 @@ border-image: url(:/images/closepressed.png)
   <action name="actionChessSettings">
    <property name="icon">
     <iconset resource="RetroChess_images.qrc">
-     <normaloff>:/images/retrochess.png</normaloff>:/images/retrochess.png</iconset>
+     <normaloff>:/images/retrochess-logo-128.png</normaloff>:/images/retrochess-logo-128.png</iconset>
    </property>
    <property name="text">
     <string>Chess settings...</string>

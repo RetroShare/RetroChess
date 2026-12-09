@@ -39,7 +39,7 @@
 #include <retroshare/rsstatus.h>
 #include <retroshare/rspeers.h>
 
-#define IMAGE_RetroChess ":/images/chess.png"
+#define IMAGE_RetroChess ":/images/retrochess-logo-128.png"
 
 namespace
 {
