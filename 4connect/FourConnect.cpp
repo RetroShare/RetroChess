@@ -45,6 +45,7 @@
 #include <QTimer>
 #include <QUuid>
 #include <algorithm>
+#include <atomic>
 #include <cstdlib>
 #include <functional>
 #include <map>
@@ -53,6 +54,9 @@ namespace {
 constexpr uint32_t serviceId = 0x34434e54; // "4CNT"
 // How long a match survives a dropped tunnel before it is abandoned.
 constexpr int linkGraceMs = 90000;
+// Invitations waiting for an answer at the same time, as in Backgammon.
+// More are ignored and expire on the inviter's side.
+constexpr int maxPendingInvitations = 10;
 enum Phase { Connecting, Waiting, Offered, Confirming, Playing, Ended };
 enum Outcome { NoResult, Won, Lost, Drawn };
 
@@ -97,8 +101,12 @@ public:
     QString nickname() const { return name.text(); }
     PlayerStrip(const RsGxsId &id, const QString &role, int player)
     {
+        // Its own dark panel: without one, a light RetroShare theme paints
+        // this widget white under the window's light text.
+        setObjectName(QStringLiteral("fourPlayer"));
+        setAttribute(Qt::WA_StyledBackground);
         auto *row = new QHBoxLayout(this);
-        row->setContentsMargins(0,0,0,0);
+        row->setContentsMargins(6,4,10,4);
         row->addWidget(&avatar);
         row->addWidget(&name,1);
         auto *piece = new QLabel;
@@ -185,6 +193,10 @@ public:
     Disc *cells[6][7];
     BoardArea()
     {
+        // The window's colour around the board: a light RetroShare theme
+        // would paint it white.
+        setObjectName(QStringLiteral("fourBoard"));
+        setAttribute(Qt::WA_StyledBackground);
         setMinimumSize(7*28,6*28);
         for (auto &row : cells)
             for (auto &cell : row) {
@@ -251,8 +263,9 @@ struct Match : QDialog
         // Own widgets are matched by object name so the discs (also
         // QPushButtons) keep their custom painting.
         setStyleSheet(QStringLiteral(
-            "QDialog { background: #111a2b; }"
+            "QDialog, QWidget#fourBoard { background: #111a2b; }"
             "QLabel { color: #e3e8f0; background: transparent; }"
+            "QWidget#fourPlayer { background: #18233a; border: 1px solid #2b3c5e; border-radius: 8px; }"
             "QLabel#fourStatus { font-size: 14px; font-weight: bold; color: white; }"
             "QListWidget { background: #18233a; color: #d3dbe8; border: 1px solid #2b3c5e;"
             " border-radius: 8px; padding: 4px; }"
@@ -467,13 +480,16 @@ class Client : public RsGxsTunnelService::RsGxsTunnelClientService
 {
 public:
     RsGxsTunnelService *net = nullptr;
+    // Set when the plugin stops: no more tunnel callbacks are handled and
+    // nothing is sent, as in the chess and Backgammon services.
+    std::atomic<bool> stopped{false};
     std::map<RsGxsTunnelId,Match*> games;
     std::map<RsGxsTunnelId,QByteArray> idle;
     void releaseWhenFlushed(const RsGxsTunnelId &id, const QByteArray &token, int retries)
     {
         RsGxsTunnelService::GxsTunnelInfo info;
         auto it = idle.find(id);
-        if (it == idle.end() || it->second != token) return;
+        if (stopped || it == idle.end() || it->second != token) return;
         if (!net->getTunnelInfo(id,info)) { idle.erase(it); return; }
         if (info.pending_data_packets && retries > 0) {
             QTimer::singleShot(1000,qApp,[=] { releaseWhenFlushed(id,token,retries-1); });
@@ -506,9 +522,19 @@ public:
     // Each packet carries a match UUID, operation, and zero-based ply/column.
     bool send(const RsGxsTunnelId &id,const QByteArray &token,char op,int ply=0,int col=0)
     {
+        if (!net || stopped) return false;
         QByteArray packet = token;
         packet.append(op).append(char(ply)).append(char(col));
         return net->sendData(id,serviceId,reinterpret_cast<const uint8_t*>(packet.constData()),packet.size());
+    }
+    // Invitations waiting for an answer, not counting the one on this tunnel:
+    // a new invitation replaces it.
+    int pendingInvitations(const RsGxsTunnelId &except) const
+    {
+        int count = 0;
+        for (const auto &entry : games)
+            if (entry.first != except && entry.second->phase == Offered) ++count;
+        return count;
     }
     // Drops the current match of a tunnel so a new one can take its place.
     // The old window is closed without sending anything.
@@ -621,7 +647,9 @@ public:
     }
     void notifyTunnelStatus(const RsGxsTunnelId &id,uint32_t state) override
     {
+        if (stopped) return;
         QTimer::singleShot(0,qApp,[=] {
+            if (stopped) return;
             auto it = games.find(id);
             if (it == games.end()) return;
             Match *m = it->second;
@@ -649,8 +677,9 @@ public:
         QByteArray packet;
         if (size == 19 && data) packet = QByteArray(reinterpret_cast<char*>(data),19);
         std::free(data);
-        if (packet.isEmpty()) return;
+        if (packet.isEmpty() || stopped) return;
         QTimer::singleShot(0,qApp,[=] {
+            if (stopped) return;
             const QByteArray token = packet.left(16);
             const char op = packet.at(16);
             const int ply = packet.at(17), col = packet.at(18);
@@ -666,6 +695,7 @@ public:
                 if (crossed && token < m->token) return;
                 RsGxsTunnelService::GxsTunnelInfo info;
                 if (!net->getTunnelInfo(id,info) || !allowedPeer(info)) return;
+                if (!crossed && pendingInvitations(id) >= maxPendingInvitations) return;
                 // A new invitation replaces an older match on this tunnel:
                 // a finished one (rematch) or one the opponent has abandoned.
                 retire(id);
@@ -701,6 +731,7 @@ public:
 Client client;
 }
 void FourConnect::registerService(RsGxsTunnelService *service) { client.connectToGxsTunnelService(service); }
+void FourConnect::shutdown() { client.stopped = true; }
 void FourConnect::addContactAction(QMenu &menu,const RsGxsId &peer,const RsGxsId &local,bool online)
 {
     auto *action = menu.addAction(QObject::tr("Invite to Connect Four"));

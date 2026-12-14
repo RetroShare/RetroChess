@@ -120,6 +120,7 @@ void RetroChessPlugin::stop()
 	if (mRetroChess)
 		mRetroChess->shutdown();
 	RetroChessBackgammon::shutdown();
+	FourConnect::shutdown();
 }
 
 void RetroChessPlugin::setInterfaces(RsPlugInInterfaces &interfaces)

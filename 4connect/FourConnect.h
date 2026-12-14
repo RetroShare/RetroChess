@@ -24,6 +24,8 @@
 class QMenu;
 namespace FourConnect {
 void registerService(RsGxsTunnelService *service);
+// The plugin stops: ignore tunnel callbacks and send nothing from now on.
+void shutdown();
 // online: the contact is reachable right now (available, playing or busy).
 void addContactAction(QMenu &menu, const RsGxsId &peer, const RsGxsId &local, bool online);
 }
