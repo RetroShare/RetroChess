@@ -258,6 +258,19 @@ std::string RetroChessPlugin::getPluginName() const
 
 QTranslator* RetroChessPlugin::qt_translator(QApplication */*app*/, const QString& languageCode, const QString& externalDir) const
 {
+	// The texts are written in English.
+	if (languageCode.isEmpty() || languageCode == "en")
+		return NULL;
+
+	// A RetroChess_<language>.qm in RetroShare's translation folder wins over
+	// the one built into the plugin, so translators can try theirs without
+	// rebuilding. A file without any translation is not installed.
+	QTranslator *translator = new QTranslator();
+	if ((translator->load(externalDir + "/RetroChess_" + languageCode + ".qm") && !translator->isEmpty())
+	        || (translator->load(":/lang/RetroChess_" + languageCode + ".qm") && !translator->isEmpty()))
+		return translator;
+
+	delete translator;
 	return NULL;
 }
 

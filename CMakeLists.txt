@@ -128,6 +128,7 @@ set(RETROCHESS_RESOURCES
     backgammon/gui/Backgammon_images.qrc
     backgammon/gui/Backgammon_sounds.qrc
     backgammon/gui/Backgammon_qss.qrc
+    lang/RetroChess_lang.qrc
 )
 
 add_library(RetroChess MODULE

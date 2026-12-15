@@ -22,6 +22,7 @@
 #define CHESSDEBUGWIDGET_H
 
 #include <QDialog>
+#include <QCoreApplication>
 #include <QStringList>
 #include <functional>
 
@@ -31,6 +32,8 @@ class QTextEdit;
 
 class ChessDebugWidget : public QDialog
 {
+	// No Q_OBJECT: tr() needs its own context to be translatable.
+	Q_DECLARE_TR_FUNCTIONS(ChessDebugWidget)
 public:
 	using FenProvider = std::function<QString()>;
 

@@ -31,6 +31,7 @@
 #include <retroshare/rsreputations.h>
 #include <QPainter>
 #include <QApplication>
+#include <QCoreApplication>
 #include <QDialog>
 #include <QGridLayout>
 #include <QLabel>
@@ -253,6 +254,10 @@ private:
 
 struct Match : QDialog
 {
+    // No Q_OBJECT (no moc for this file): give tr() its own context, which
+    // lupdate uses as well. Otherwise the texts would be looked up as QDialog.
+    Q_DECLARE_TR_FUNCTIONS(FourConnect)
+public:
     Match(const RsGxsId &peer, const RsGxsId &local, int color) : me(color)
     {
         setAttribute(Qt::WA_DeleteOnClose);

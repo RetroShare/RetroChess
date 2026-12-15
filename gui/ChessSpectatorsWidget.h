@@ -23,6 +23,7 @@
 
 #include <QToolButton>
 #include <retroshare/rsids.h>
+#include <QCoreApplication>
 
 class QDialog;
 class QLabel;
@@ -31,6 +32,8 @@ class QTreeWidget;
 // Local-host spectator count and a modeless identity list.
 class ChessSpectatorsWidget : public QToolButton
 {
+    // No Q_OBJECT: tr() needs its own context to be translatable.
+    Q_DECLARE_TR_FUNCTIONS(ChessSpectatorsWidget)
 public:
     explicit ChessSpectatorsWidget(const RsGxsId &opponent, QWidget *parent = nullptr);
 

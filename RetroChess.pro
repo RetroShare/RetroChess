@@ -173,6 +173,31 @@ RESOURCES += gui/RetroChess_pieces.qrc
 RESOURCES += backgammon/gui/Backgammon_images.qrc
 RESOURCES += backgammon/gui/Backgammon_sounds.qrc
 RESOURCES += backgammon/gui/Backgammon_qss.qrc
+RESOURCES += lang/RetroChess_lang.qrc
+
+# Translations: "lupdate RetroChess.pro" updates the .ts files from the
+# sources, "lrelease RetroChess.pro" compiles them into the .qm files that
+# lang/RetroChess_lang.qrc builds into the plugin (as in FeedReader).
+TRANSLATIONS += \
+			lang/RetroChess_ca_ES.ts \
+			lang/RetroChess_cs.ts \
+			lang/RetroChess_da.ts \
+			lang/RetroChess_de.ts \
+			lang/RetroChess_el.ts \
+			lang/RetroChess_en.ts \
+			lang/RetroChess_es.ts \
+			lang/RetroChess_fi.ts \
+			lang/RetroChess_fr.ts \
+			lang/RetroChess_hu.ts \
+			lang/RetroChess_it.ts \
+			lang/RetroChess_ja_JP.ts \
+			lang/RetroChess_ko.ts \
+			lang/RetroChess_nl.ts \
+			lang/RetroChess_pl.ts \
+			lang/RetroChess_ru.ts \
+			lang/RetroChess_sv.ts \
+			lang/RetroChess_tr.ts \
+			lang/RetroChess_zh_CN.ts
 
 # Backgammon (backgammon/) includes "core/...", "gui/..." and "services/..."
 # relative to its own folder, as in the standalone plugin, and needs C++17.
