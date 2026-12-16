@@ -8,474 +8,474 @@
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="+260"/>
         <location line="+36"/>
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
         <location line="+82"/>
         <location line="+79"/>
         <source>Checker colour</source>
-        <translation type="unfinished"></translation>
+        <translation>Kleur van de schijven</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Accept: the game goes on at twice the stakes and the cube is yours</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepteren: het spel gaat door met dubbele inzet en de kubus is van jou</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Take</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepteren</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Refuse: you lose this game at the current cube value</source>
-        <translation type="unfinished"></translation>
+        <translation>Weigeren: je verliest dit spel tegen de huidige waarde van de kubus</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Drop</source>
-        <translation type="unfinished"></translation>
+        <translation>Weigeren</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Points in this match</source>
-        <translation type="unfinished"></translation>
+        <translation>Punten in deze match</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Connecting to opponent…</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbinden met tegenstander…</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Game log</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelverloop</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Offer to double the stakes before you roll. Your opponent takes (the cube becomes theirs) or drops (and loses the game at the current value).</source>
-        <translation type="unfinished"></translation>
+        <translation>Bied aan de inzet te verdubbelen voordat je gooit. Je tegenstander accepteert (de kubus wordt van hem) of weigert (en verliest het spel tegen de huidige waarde).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Double</source>
-        <translation type="unfinished"></translation>
+        <translation>Verdubbelen</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>End turn: play the moves you made</source>
-        <translation type="unfinished"></translation>
+        <translation>Beurt beëindigen: de gemaakte zetten spelen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>End turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Beurt beëindigen</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Undo: take back the last checker you moved</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongedaan maken: de laatst verplaatste schijf terugnemen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongedaan maken</translation>
     </message>
     <message>
         <location line="+26"/>
         <location line="+3"/>
         <source>Roll the dice</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobbelen</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Backgammon settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-instellingen</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepteren</translation>
     </message>
     <message>
         <location line="+13"/>
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-4"/>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Weigeren</translation>
     </message>
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="+308"/>
         <source>Connection to your opponent was lost</source>
-        <translation type="unfinished"></translation>
+        <translation>De verbinding met je tegenstander is verbroken</translation>
     </message>
     <message>
         <location line="+79"/>
         <source>Your opponent resigned — you won the match!</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander heeft opgegeven — jij hebt de match gewonnen!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left — you won the match!</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander is vertrokken — jij hebt de match gewonnen!</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitation declined</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging geweigerd</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your opponent left</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander is vertrokken</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>%1 has your invitation. Waiting for an answer…</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 heeft je uitnodiging ontvangen. Wachten op antwoord…</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not verify your opponent&apos;s dice seed. The game was not started.</source>
-        <translation type="unfinished"></translation>
+        <translation>De dobbelsteen-seed van je tegenstander kon niet worden gecontroleerd. Het spel is niet gestart.</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>Looking for %1 on the network…</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 zoeken op het netwerk…</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>%1 is online, sending the invitation…</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is online, uitnodiging wordt verstuurd…</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 could not be reached. They may be offline, or their RetroShare is not connected to the network yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is niet bereikbaar. Mogelijk offline, of zijn RetroShare is nog niet met het netwerk verbonden.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 is online but did not receive the invitation. They may not have the Backgammon plugin installed or enabled.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is online maar heeft de uitnodiging niet ontvangen. Mogelijk is de Backgammon-plugin niet geïnstalleerd of ingeschakeld.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>%1 did not answer your invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 heeft niet op je uitnodiging gereageerd.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging verlopen</translation>
     </message>
     <message>
         <location line="+135"/>
         <source>Could not send your answer</source>
-        <translation type="unfinished"></translation>
+        <translation>Je antwoord kon niet worden verstuurd</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>The game did not start in time</source>
-        <translation type="unfinished"></translation>
+        <translation>Het spel is niet op tijd begonnen</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not start the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Het spel kon niet worden gestart</translation>
     </message>
     <message numerus="yes">
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184"/>
         <source>First to %n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Tot %n punt</numerusform>
+            <numerusform>Tot %n punten</numerusform>
         </translation>
     </message>
     <message>
         <location line="+104"/>
         <source>%1 (you)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (jij)</translation>
     </message>
     <message>
         <location line="+16"/>
         <location line="+458"/>
         <source>%1 %2 – %3 You</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2 – %3 Jij</translation>
     </message>
     <message>
         <location line="-450"/>
         <source>%1 · %2 pips</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 · %2 pips</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Zwart</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+224"/>
         <source>You</source>
-        <translation type="unfinished"></translation>
+        <translation>Jij</translation>
     </message>
     <message>
         <location line="-219"/>
         <location line="+36"/>
         <source>Long Nardy</source>
-        <translation type="unfinished"></translation>
+        <translation>Long Nardy</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>%1 vs %2 — %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tegen %2 — %3</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Resign</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeven</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Sluiten</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Annuleren</translation>
     </message>
     <message numerus="yes">
         <location line="+3"/>
         <location line="+320"/>
         <source>%n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n punt</numerusform>
+            <numerusform>%n punten</numerusform>
         </translation>
     </message>
     <message>
         <location line="-319"/>
         <source>%1 with %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 met %2</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for your opponent to accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Wachten tot je tegenstander accepteert</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invites you to play %1 to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nodigt je uit voor %1 tot %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starting the game…</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel wordt gestart…</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Waiting for %1 to take or drop your double</source>
-        <translation type="unfinished"></translation>
+        <translation>Wachten tot %1 je verdubbeling accepteert of weigert</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles: take or drop?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 verdubbelt: accepteren of weigeren?</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: roll the dice</source>
-        <translation type="unfinished"></translation>
+        <translation>Jouw beurt: gooi de dobbelstenen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is rolling</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 gooit</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: move your checkers</source>
-        <translation type="unfinished"></translation>
+        <translation>Jouw beurt: verplaats je schijven</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is playing</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is aan zet</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Connection lost — reconnecting…</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbinding verbroken — opnieuw verbinden…</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You play %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Je speelt met %1.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>white</source>
-        <translation type="unfinished"></translation>
+        <translation>wit</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>black</source>
-        <translation type="unfinished"></translation>
+        <translation>zwart</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>— Game %1 —</source>
-        <translation type="unfinished"></translation>
+        <translation>— Spel %1 —</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Crawford game: no doubling</source>
-        <translation type="unfinished"></translation>
+        <translation>Crawford-spel: geen verdubbeling</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opening roll: %1 %2, %3 %4. %5 starts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Openingsworp: %1 %2, %3 %4. %5 begint.</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>%1 rolled %2-%3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 gooide %2-%3</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 cannot move</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kan niet zetten</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>double dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>verdubbeling geweigerd</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>backgammon</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>mars</source>
-        <translation type="unfinished"></translation>
+        <translation>mars</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>gammon</source>
-        <translation type="unfinished"></translation>
+        <translation>gammon</translation>
     </message>
     <message numerus="yes">
         <location line="+1"/>
         <source>%1 won the game: %n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 wint het spel: %n punt</numerusform>
+            <numerusform>%1 wint het spel: %n punten</numerusform>
         </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You won the match %1–%2!</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt de match %1–%2 gewonnen!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost the match %1–%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt de match %1–%2 verloren</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>You: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Jij: %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You double to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Je verdubbelt naar %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>You take, the cube is at %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Je accepteert, de kubus staat op %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You drop</source>
-        <translation type="unfinished"></translation>
+        <translation>Je weigert</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Your opponent sent a move that is not legal. The game was stopped.</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander heeft een ongeldige zet gestuurd. Het spel is gestopt.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>%1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: %2</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>%1 doubles to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 verdubbelt naar %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles to %2. Take and play on for %2 points, or drop and lose %3?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 verdubbelt naar %2. Accepteren en doorspelen voor %2 punten, of weigeren en %3 verliezen?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 takes, the cube is at %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 accepteert, de kubus staat op %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 drops</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 weigert</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt gewonnen!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt verloren</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel voorbij</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No game</source>
-        <translation type="unfinished"></translation>
+        <translation>Geen spel</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Resign this match?</source>
-        <translation type="unfinished"></translation>
+        <translation>Deze match opgeven?</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+15"/>
         <source>You resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt opgegeven</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Leaving now resigns the match. Leave anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Als je nu vertrekt, geef je de match op. Toch vertrekken?</translation>
     </message>
 </context>
 <context>
@@ -483,27 +483,27 @@
     <message>
         <location filename="../backgammon/gui/BackgammonResultDialog.ui" line="+20"/>
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel voorbij</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Close this message and look at the board</source>
-        <translation type="unfinished"></translation>
+        <translation>Dit bericht sluiten en het bord bekijken</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Close game</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel sluiten</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Close the game window</source>
-        <translation type="unfinished"></translation>
+        <translation>Het spelvenster sluiten</translation>
     </message>
 </context>
 <context>
@@ -511,52 +511,52 @@
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="-265"/>
         <source>The tunnel service is not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>De tunneldienst is niet beschikbaar.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not open a tunnel to this identity (error %1).</source>
-        <translation type="unfinished"></translation>
+        <translation>Er kon geen tunnel naar deze identiteit worden geopend (fout %1).</translation>
     </message>
     <message>
         <location line="+403"/>
         <source>Invitation: connecting</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging: verbinden</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging verstuurd</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation received</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging ontvangen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starting</source>
-        <translation type="unfinished"></translation>
+        <translation>Starten</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Playing, reconnecting</source>
-        <translation type="unfinished"></translation>
+        <translation>Speelt, opnieuw verbinden</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Playing, game %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Speelt, spel %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Match over</source>
-        <translation type="unfinished"></translation>
+        <translation>Match voorbij</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Idle (kept for a rematch)</source>
-        <translation type="unfinished"></translation>
+        <translation>Inactief (bewaard voor een revanche)</translation>
     </message>
 </context>
 <context>
@@ -564,7 +564,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsDialog.ui" line="+20"/>
         <source>Backgammon Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-instellingen</translation>
     </message>
 </context>
 <context>
@@ -573,148 +573,148 @@
         <location filename="../backgammon/gui/BackgammonSettingsWidget.ui" line="+39"/>
         <location line="+33"/>
         <source>General</source>
-        <translation type="unfinished"></translation>
+        <translation>Algemeen</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+97"/>
         <location line="+7"/>
         <source>Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Bord</translation>
     </message>
     <message>
         <location line="-99"/>
         <location line="+188"/>
         <source>Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Geluiden</translation>
     </message>
     <message>
         <location line="-183"/>
         <location line="+272"/>
         <location line="+7"/>
         <source>Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>Debug</translation>
     </message>
     <message>
         <location line="-254"/>
         <source>Invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigingen</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Open the game window when an invitation arrives</source>
-        <translation type="unfinished"></translation>
+        <translation>Het spelvenster openen als er een uitnodiging binnenkomt</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>When off, invitations wait in &quot;Your games&quot; on the Backgammon page</source>
-        <translation type="unfinished"></translation>
+        <translation>Indien uit, wachten uitnodigingen onder ‘Jouw spellen’ op de Backgammon-pagina</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Only accept invitations from my contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Alleen uitnodigingen van mijn contacten accepteren</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations from identities that are not in your contacts are ignored. Banned identities are always ignored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigingen van identiteiten die niet in je contacten staan, worden genegeerd. Verbannen identiteiten worden altijd genegeerd.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Show a toaster for new invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Een melding tonen bij nieuwe uitnodigingen</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Colours:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kleuren:</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Game window background in the board&apos;s colours</source>
-        <translation type="unfinished"></translation>
+        <translation>Achtergrond van het spelvenster in de kleuren van het bord</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Fill the game window around the board with a colour that suits the board: green for the wooden boards, dark red for Marrakesh, ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Het spelvenster rond het bord vullen met een passende kleur: groen voor de houten borden, donkerrood voor Marrakesh, ...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open games change colour right away.</source>
-        <translation type="unfinished"></translation>
+        <translation>Open spellen veranderen meteen van kleur.</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Play sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Geluiden afspelen</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Volume:</source>
-        <translation type="unfinished"></translation>
+        <translation>Volume:</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Play a sound when (double-click an entry to hear it):</source>
-        <translation type="unfinished"></translation>
+        <translation>Een geluid afspelen wanneer (dubbelklik op een item om het te beluisteren):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>No sound plays while RetroShare&apos;s sounds are muted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Er klinkt niets zolang de geluiden van RetroShare gedempt zijn.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Log tunnel activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnelactiviteit loggen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tunnel requests, status changes, packets sent and received, reconnections and closed tunnels (backgammon_tunnels.log)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnelverzoeken, statuswijzigingen, verzonden en ontvangen pakketten, herverbindingen en gesloten tunnels (backgammon_tunnels.log)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Log game activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelactiviteit loggen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations (also the ones refused, and why), match start and end, dice, turns and doubles (backgammon_activity.log)</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigingen (ook geweigerde, en waarom), begin en einde van matches, worpen, beurten en verdubbelingen (backgammon_activity.log)</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Debug window…</source>
-        <translation type="unfinished"></translation>
+        <translation>Debugvenster…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Open the RetroChess debug window: Backgammon packets, tunnels and matches next to the chess ones. Works without logging.</source>
-        <translation type="unfinished"></translation>
+        <translation>Het debugvenster van RetroChess openen: Backgammon-pakketten, tunnels en matches naast die van schaken. Werkt ook zonder logbestanden.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open log folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Logmap openen</translation>
     </message>
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsWidget.cpp" line="+113"/>
         <source>Logs are written to the console only.</source>
-        <translation type="unfinished"></translation>
+        <translation>Logs worden alleen naar de console geschreven.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Log files are written to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Logbestanden worden geschreven naar %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <location line="+35"/>
         <source>%1%</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 %</translation>
     </message>
 </context>
 <context>
@@ -722,77 +722,77 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSounds.cpp" line="+42"/>
         <source>Invitation received</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging ontvangen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match starts</source>
-        <translation type="unfinished"></translation>
+        <translation>Match begint</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation declined or opponent left</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging geweigerd of tegenstander vertrokken</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dice rolled</source>
-        <translation type="unfinished"></translation>
+        <translation>Gedobbeld</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You move a checker</source>
-        <translation type="unfinished"></translation>
+        <translation>Je verplaatst een schijf</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Opponent plays a turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander speelt een beurt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No legal move (dance)</source>
-        <translation type="unfinished"></translation>
+        <translation>Geen geldige zet (dansen)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resignation</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgave</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game won</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel gewonnen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel verloren</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match won</source>
-        <translation type="unfinished"></translation>
+        <translation>Match gewonnen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Match verloren</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double offered</source>
-        <translation type="unfinished"></translation>
+        <translation>Verdubbeling aangeboden</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double taken</source>
-        <translation type="unfinished"></translation>
+        <translation>Verdubbeling geaccepteerd</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Verdubbeling geweigerd</translation>
     </message>
 </context>
 <context>
@@ -801,45 +801,45 @@
         <location filename="../backgammon/gui/toaster/BackgammonToaster.ui" line="+177"/>
         <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="+45"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepteren</translation>
     </message>
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="-8"/>
         <source>Backgammon invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-uitnodiging</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Long Nardy</source>
-        <translation type="unfinished"></translation>
+        <translation>Long Nardy</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 invites you to play %2 to %3.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nodigt je uit voor %2 tot %3.</translation>
     </message>
     <message numerus="yes">
         <location line="+2"/>
         <source>%n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n punt</numerusform>
+            <numerusform>%n punten</numerusform>
         </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Someone invites you to play Backgammon.</source>
-        <translation type="unfinished"></translation>
+        <translation>Iemand nodigt je uit voor Backgammon.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Voorbeeld sluiten</translation>
     </message>
 </context>
 <context>
@@ -847,7 +847,7 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToasterNotify.cpp" line="+46"/>
         <source>Backgammon invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-uitnodigingen</translation>
     </message>
 </context>
 <context>
@@ -856,17 +856,17 @@
         <location filename="../backgammon/gui/BoardWidget.cpp" line="+402"/>
         <location line="+567"/>
         <source>Double</source>
-        <translation type="unfinished"></translation>
+        <translation>Verdubbelen</translation>
     </message>
     <message>
         <location line="-561"/>
         <source>You can double before rolling when the cube is in the middle or yours (not in the Crawford game).</source>
-        <translation type="unfinished"></translation>
+        <translation>Je kunt verdubbelen voordat je gooit als de kubus in het midden ligt of van jou is (niet in het Crawford-spel).</translation>
     </message>
     <message>
         <location line="+556"/>
         <source>Roll</source>
-        <translation type="unfinished"></translation>
+        <translation>Gooien</translation>
     </message>
 </context>
 <context>
@@ -874,47 +874,47 @@
     <message>
         <location filename="../gui/ChessDebugWidget.cpp" line="+48"/>
         <source>RetroChess Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess-debug</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>FEN position</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN-stelling</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Copy FEN</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN kopiëren</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy report</source>
-        <translation type="unfinished"></translation>
+        <translation>Rapport kopiëren</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Save report</source>
-        <translation type="unfinished"></translation>
+        <translation>Rapport opslaan</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Save chess debug report</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakdebugrapport opslaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Text files (*.txt)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstbestanden (*.txt)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Save failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Opslaan mislukt</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Position hash: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Stellingshash: %1</translation>
     </message>
 </context>
 <context>
@@ -922,7 +922,7 @@
     <message>
         <location filename="../gui/ChessGameReviewDialog.cpp" line="+85"/>
         <source>Review: %1 vs %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Analyse: %1 tegen %2</translation>
     </message>
     <message>
         <location line="+108"/>
@@ -930,153 +930,156 @@
 Black: %2
 Result: %3
 %4</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit: %1
+Zwart: %2
+Uitslag: %3
+%4</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>#</source>
-        <translation type="unfinished"></translation>
+        <translation>#</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Zwart</translation>
     </message>
     <message>
         <location line="+81"/>
         <source>First position</source>
-        <translation type="unfinished"></translation>
+        <translation>Eerste stelling</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Previous move</source>
-        <translation type="unfinished"></translation>
+        <translation>Vorige zet</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+94"/>
         <source>Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Afspelen</translation>
     </message>
     <message>
         <location line="-93"/>
         <source>Next move</source>
-        <translation type="unfinished"></translation>
+        <translation>Volgende zet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last position</source>
-        <translation type="unfinished"></translation>
+        <translation>Laatste stelling</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>Pause</source>
-        <translation type="unfinished"></translation>
+        <translation>Pauze</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Checkmate</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakmat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgegeven</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Time out</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijd om</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Abandoned</source>
-        <translation type="unfinished"></translation>
+        <translation>Afgebroken</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Defeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Nederlaag</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door pat ontstaat als de speler die aan zet is geen geldige zet heeft, maar zijn koning niet schaak staat.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pat (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door herhaling ontstaat als dezelfde stelling drie keer in de partij voorkomt, met dezelfde speler aan zet en dezelfde mogelijke zetten.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door herhaling (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door de 50-zettenregel ontstaat als er in de laatste 50 zetten niets is geslagen en geen pion is verzet.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door de 50-zettenregel (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise ontstaat als geen van beide spelers genoeg materiaal heeft om de vijandelijke koning mat te zetten.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door onvoldoende materiaal (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise in onderling overleg tussen beide spelers.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door overeenkomst (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The game ended in a draw.</source>
-        <translation type="unfinished"></translation>
+        <translation>De partij eindigde in remise.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise (½)</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Winner</source>
-        <translation type="unfinished"></translation>
+        <translation>Winnaar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Game ended</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij beëindigd</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Position %1 of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Stelling %1 van %2</translation>
     </message>
 </context>
 <context>
@@ -1085,57 +1088,57 @@ Result: %3
         <location filename="../gui/ChessGameSetupDialog.cpp" line="+60"/>
         <location line="+8"/>
         <source>Game Setup</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij instellen</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Unlimited</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbeperkt</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Real time</source>
-        <translation type="unfinished"></translation>
+        <translation>Met klok</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Your side</source>
-        <translation type="unfinished"></translation>
+        <translation>Jouw kleur</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Zwart</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Random side</source>
-        <translation type="unfinished"></translation>
+        <translation>Willekeurige kleur</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create lobby game</source>
-        <translation type="unfinished"></translation>
+        <translation>Lobbypartij aanmaken</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Take all the time you need</source>
-        <translation type="unfinished"></translation>
+        <translation>Neem alle tijd die je nodig hebt</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Minutes per side</source>
-        <translation type="unfinished"></translation>
+        <translation>Minuten per speler</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Increment in seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>Increment in seconden</translation>
     </message>
 </context>
 <context>
@@ -1143,32 +1146,32 @@ Result: %3
     <message>
         <location filename="../gui/ChessSpectatorsWidget.cpp" line="+36"/>
         <source>Nobody is watching through you.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niemand kijkt via jou mee.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Show spectators connected through you. Viewers connected through your opponent are not included.</source>
-        <translation type="unfinished"></translation>
+        <translation>Toeschouwers tonen die via jou verbonden zijn. Toeschouwers die via je tegenstander verbonden zijn, tellen niet mee.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Watching your game</source>
-        <translation type="unfinished"></translation>
+        <translation>Toeschouwers van je partij</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Spectators connected through you</source>
-        <translation type="unfinished"></translation>
+        <translation>Via jou verbonden toeschouwers</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Watchers</source>
-        <translation type="unfinished"></translation>
+        <translation>Toeschouwers</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Watching: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Toeschouwers: %1</translation>
     </message>
 </context>
 <context>
@@ -1176,74 +1179,74 @@ Result: %3
     <message>
         <location filename="../gui/toaster/ChessToaster.ui" line="+177"/>
         <source>Accept Chess invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging accepteren</translation>
     </message>
     <message>
         <location filename="../gui/toaster/ChessToaster.cpp" line="+34"/>
         <source>A contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Een contact</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>An identity</source>
-        <translation type="unfinished"></translation>
+        <translation>Een identiteit</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Player wants to join</source>
-        <translation type="unfinished"></translation>
+        <translation>Speler wil meedoen</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 wants to join your unlimited game.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 wil meedoen aan je partij zonder tijdslimiet.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 wants to join your %2 game.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 wil meedoen aan je %2-partij.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept player</source>
-        <translation type="unfinished"></translation>
+        <translation>Speler accepteren</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+4"/>
         <location line="+16"/>
         <source>Close preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Voorbeeld sluiten</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Chess challenge</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitdaging</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 offers a %2 game.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 biedt een %2-partij aan.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept challenge</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitdaging accepteren</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chess invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 is inviting you to play chess.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nodigt je uit om te schaken.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Accept chess invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging accepteren</translation>
     </message>
 </context>
 <context>
@@ -1252,147 +1255,147 @@ Result: %3
         <location filename="../4connect/FourConnect.cpp" line="+264"/>
         <location line="+54"/>
         <source>Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Vier op een rij</translation>
     </message>
     <message>
         <location line="-36"/>
         <source>Opponent · Yellow</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander · Geel</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent · Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander · Rood</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You · Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Jij · Rood</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You · Yellow</source>
-        <translation type="unfinished"></translation>
+        <translation>Jij · Geel</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Resign this game?</source>
-        <translation type="unfinished"></translation>
+        <translation>Deze partij opgeven?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Leaving now resigns the game. Leave anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Als je nu vertrekt, geef je de partij op. Toch vertrekken?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You resigned.</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt opgegeven.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Weigeren</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Resign</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeven</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Sluiten</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Row %1, column %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Rij %1, kolom %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Connecting to opponent…</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbinden met tegenstander…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting for your opponent to accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Wachten tot je tegenstander accepteert</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited you to play Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Heeft je uitgenodigd voor Vier op een rij</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Confirming game start…</source>
-        <translation type="unfinished"></translation>
+        <translation>Start van het spel bevestigen…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your turn — choose a column</source>
-        <translation type="unfinished"></translation>
+        <translation>Jouw beurt — kies een kolom</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent’s turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Beurt van de tegenstander</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Connection lost — reconnecting…</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbinding verbroken — opnieuw verbinden…</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt gewonnen!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt verloren</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Gelijkspel</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Connect Four — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Vier op een rij — %1</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel voorbij</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>%1. Col %2, %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1. Kol %2, %3</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Four in a row — well played.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vier op een rij — goed gespeeld.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent connected four.</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander heeft vier op een rij.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>The board is full.</source>
-        <translation type="unfinished"></translation>
+        <translation>Het bord is vol.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepteren</translation>
     </message>
 </context>
 <context>
@@ -1401,17 +1404,17 @@ Result: %3
         <location filename="../4connect/FourResultDialog.ui" line="+20"/>
         <location line="+47"/>
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel voorbij</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Close game</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel sluiten</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Revanche</translation>
     </message>
 </context>
 <context>
@@ -1419,195 +1422,195 @@ Result: %3
     <message>
         <location filename="../gui/NEMainpage.ui" line="+14"/>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Form</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+44"/>
         <location filename="../gui/NEMainpage.cpp" line="+1300"/>
         <source>Chess Room</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakkamer</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>font-size: 18pt; font-weight: bold;</source>
-        <translation type="unfinished"></translation>
+        <translation>font-size: 18pt; font-weight: bold;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Official RetroChess Room</source>
-        <translation type="unfinished"></translation>
+        <translation>Officiële RetroChess-kamer</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Meet RetroChess players and arrange games in the official RetroShare chat room.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ontmoet RetroChess-spelers en spreek partijen af in de officiële RetroShare-chatroom.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Searching for the official room…</source>
-        <translation type="unfinished"></translation>
+        <translation>Officiële kamer zoeken…</translation>
     </message>
     <message>
         <location line="+46"/>
         <location line="+337"/>
         <location filename="../gui/NEMainpage.cpp" line="-1020"/>
         <source>Players</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelers</translation>
     </message>
     <message>
         <location line="-315"/>
         <source>Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Contacten</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Search contacts...</source>
-        <translation type="unfinished"></translation>
+        <translation>Contacten zoeken...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Show only online players&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Alleen online spelers tonen&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Add Chess player</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakspeler toevoegen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>+</source>
-        <translation type="unfinished"></translation>
+        <translation>+</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+133"/>
         <source>Player</source>
-        <translation type="unfinished"></translation>
+        <translation>Speler</translation>
     </message>
     <message>
         <location line="-128"/>
         <location line="+133"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="-128"/>
         <location line="+158"/>
         <location filename="../gui/NEMainpage.cpp" line="+2180"/>
         <source>Last seen</source>
-        <translation type="unfinished"></translation>
+        <translation>Laatst gezien</translation>
     </message>
     <message>
         <location line="-149"/>
         <source>Available players</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschikbare spelers</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Open Game Setup to create a lobby game seek</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij-instellingen openen om een zoekopdracht in de lobby te maken</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/NEMainpage.cpp" line="-679"/>
         <location line="+1003"/>
         <source>Create game</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij aanmaken</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Tell other chess players that you are not available for a new game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Andere schakers laten weten dat je niet beschikbaar bent voor een nieuwe partij.</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/NEMainpage.cpp" line="-2161"/>
         <source>Busy</source>
-        <translation type="unfinished"></translation>
+        <translation>Bezet</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiel</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Chess and Backgammon settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaak- en backgammon-instellingen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Instellingen</translation>
     </message>
     <message>
         <location line="+59"/>
         <location filename="../gui/NEMainpage.cpp" line="-343"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Actie</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijd</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Modus</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating</source>
-        <translation type="unfinished"></translation>
+        <translation>Rating</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>RD</source>
-        <translation type="unfinished"></translation>
+        <translation>RD</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging</translation>
     </message>
     <message>
         <location line="+5"/>
         <location filename="../gui/NEMainpage.cpp" line="+581"/>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Weigeren</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Active Games</source>
-        <translation type="unfinished"></translation>
+        <translation>Lopende partijen</translation>
     </message>
     <message>
         <location line="+29"/>
         <location filename="../gui/NEMainpage.cpp" line="-581"/>
         <source>Game ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij-ID</translation>
     </message>
     <message>
         <location line="+174"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Sluiten</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Game History</source>
-        <translation type="unfinished"></translation>
+        <translation>Partijgeschiedenis</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Saved games will appear here for replay and analysis.</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeslagen partijen verschijnen hier om na te spelen en te analyseren.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1615,114 +1618,114 @@ Result: %3
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
         <location line="+1391"/>
         <source>Review</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekijken</translation>
     </message>
     <message>
         <location line="-49"/>
         <location filename="../gui/NEMainpage.cpp" line="-1389"/>
         <source>Export PGN</source>
-        <translation type="unfinished"></translation>
+        <translation>PGN exporteren</translation>
     </message>
     <message>
         <location line="+7"/>
         <location filename="../gui/NEMainpage.cpp" line="+5"/>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwijderen</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Zwart</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Result</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitslag</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Moves</source>
-        <translation type="unfinished"></translation>
+        <translation>Zetten</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Leaderboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Ranglijst</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Game:</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Each game has its own leaderboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Elk spel heeft een eigen ranglijst</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Chess</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaken</translation>
     </message>
     <message>
         <location line="+5"/>
         <location filename="../gui/NEMainpage.cpp" line="+537"/>
         <location line="+5"/>
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Standard Glicko-2 rating. A game is counted after both players publish the same signed result.</source>
-        <translation type="unfinished"></translation>
+        <translation>Standaard Glicko-2-rating. Een partij telt mee zodra beide spelers dezelfde ondertekende uitslag hebben gepubliceerd.</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Chess settings...</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakinstellingen...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Board, pieces, sounds, notifications and identities of RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>Bord, stukken, geluiden, meldingen en identiteiten van RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Backgammon settings...</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-instellingen...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Board, sounds, invitations and debug settings of Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Bord, geluiden, uitnodigingen en debug van Backgammon</translation>
     </message>
     <message>
         <location filename="../gui/NEMainpage.cpp" line="-818"/>
         <location line="+880"/>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Tonen</translation>
     </message>
     <message>
         <location line="-879"/>
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
-        <translation type="unfinished"></translation>
+        <translation>Het venster van deze partij naar voren halen</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>Watch Game</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij bekijken</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1730,20 +1733,20 @@ Result: %3
         <location line="+28"/>
         <location line="+74"/>
         <source>Watch this live chess game as a spectator</source>
-        <translation type="unfinished"></translation>
+        <translation>Deze schaakpartij live volgen als toeschouwer</translation>
     </message>
     <message>
         <location line="-820"/>
         <location line="+5"/>
         <source>Show Game</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel tonen</translation>
     </message>
     <message>
         <location line="-4"/>
         <location line="+837"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
-        <translation type="unfinished"></translation>
+        <translation>Deze backgammon-match naar voren halen</translation>
     </message>
     <message>
         <location line="-771"/>
@@ -1754,514 +1757,514 @@ Result: %3
         <location line="+1716"/>
         <location line="+50"/>
         <source>Chess invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging</translation>
     </message>
     <message>
         <location line="-2279"/>
         <source>Invitation declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging geweigerd.</translation>
     </message>
     <message>
         <location line="+165"/>
         <source>Delete (%1 games)</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwijderen (%1 partijen)</translation>
     </message>
     <message>
         <location line="+93"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbekend</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Open game</source>
-        <translation type="unfinished"></translation>
+        <translation>Open partij</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschikbaar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Playing</source>
-        <translation type="unfinished"></translation>
+        <translation>Speelt</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Checking...</source>
-        <translation type="unfinished"></translation>
+        <translation>Controleren...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Offline</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Never</source>
-        <translation type="unfinished"></translation>
+        <translation>Nooit</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepteren</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Invited to play %1. Click to accept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitgenodigd voor %1. Klik om te accepteren.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited by player. Click to accept and start the game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitgenodigd door speler. Klik om te accepteren en de partij te starten.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Pending...</source>
-        <translation type="unfinished"></translation>
+        <translation>In afwachting...</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon invitation sent (%1). Click to cancel it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-uitnodiging verstuurd (%1). Klik om te annuleren.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to cancel invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Klik om de uitnodiging te annuleren</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+1858"/>
         <source>The invitation could not be updated.</source>
-        <translation type="unfinished"></translation>
+        <translation>De uitnodiging kon niet worden bijgewerkt.</translation>
     </message>
     <message>
         <location line="-1850"/>
         <source>Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Afspelen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept %1 challenge</source>
-        <translation type="unfinished"></translation>
+        <translation>%1-uitdaging accepteren</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigen</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1809"/>
         <source>Invite to chess</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigen om te schaken</translation>
     </message>
     <message>
         <location line="-1795"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kies eerst je schaakidentiteit in het schaakprofiel voordat je spelers uitnodigt.</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+1873"/>
         <source>The chess invitation could not be sent.</source>
-        <translation type="unfinished"></translation>
+        <translation>De schaakuitnodiging kon niet worden verstuurd.</translation>
     </message>
     <message>
         <location line="-1840"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rating: %1 (%2, %3 partijen)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Provisional</source>
-        <translation type="unfinished"></translation>
+        <translation>Voorlopig</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Rated</source>
-        <translation type="unfinished"></translation>
+        <translation>Gewaardeerd</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ratingafwijking: %1 (lager is betrouwbaarder)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>1500</source>
-        <translation type="unfinished"></translation>
+        <translation>1500</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>350</source>
-        <translation type="unfinished"></translation>
+        <translation>350</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Default rating: 1500 (Provisional, no games recorded yet)</source>
-        <translation type="unfinished"></translation>
+        <translation>Standaardrating: 1500 (voorlopig, nog geen partijen)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Default RD: 350 (Provisional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Standaard-RD: 350 (voorlopig)</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+98"/>
         <source>Unlimited</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbeperkt</translation>
     </message>
     <message>
         <location line="-81"/>
         <location line="+82"/>
         <source>Casual</source>
-        <translation type="unfinished"></translation>
+        <translation>Vriendschappelijk</translation>
     </message>
     <message>
         <location line="-77"/>
         <source>Sent / received</source>
-        <translation type="unfinished"></translation>
+        <translation>Verstuurd / ontvangen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Verstuurd</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Received</source>
-        <translation type="unfinished"></translation>
+        <translation>Ontvangen</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon received</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon ontvangen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Backgammon sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon verstuurd</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Reject the invitation (chess first, then Backgammon)</source>
-        <translation type="unfinished"></translation>
+        <translation>De uitnodiging weigeren (eerst schaken, dan backgammon)</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The rejection could not be sent. Please try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>De weigering kon niet worden verstuurd. Probeer het opnieuw.</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Your open game</source>
-        <translation type="unfinished"></translation>
+        <translation>Jouw open partij</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for opponent</source>
-        <translation type="unfinished"></translation>
+        <translation>Wachten op tegenstander</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Annuleren</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1618"/>
         <source>Cancel game</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij annuleren</translation>
     </message>
     <message>
         <location line="-1600"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeslagen schaakcontacten bevat alle opgeslagen spelers, ook wie offline is. Beschikbare of uitgenodigde spelers toont spelers die klaar zijn voor een partij en inkomende of uitgaande uitnodigingen. Klik met rechts of dubbelklik op een speler voor acties.</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Watch</source>
-        <translation type="unfinished"></translation>
+        <translation>Kijken</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+72"/>
         <source>%1 — %2 (Contact Match)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — %2 (contactmatch)</translation>
     </message>
     <message>
         <location line="-68"/>
         <location line="+79"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lopende match tussen %1 (%2) en %3 (%4)</translation>
     </message>
     <message>
         <location line="-43"/>
         <source>%1 — %2 (%3)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon match between %1 (%2) and %3 (%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-match tussen %1 (%2) en %3 (%4)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon matches cannot be watched</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-matches kunnen niet worden bekeken</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>White: %1 — Black: %2 (%3)</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit: %1 — Zwart: %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your Backgammon match: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Jouw backgammon-match: %1</translation>
     </message>
     <message>
         <location line="+76"/>
         <location line="+49"/>
         <source>Connected to the official RetroChess lobby.</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbonden met de officiële RetroChess-lobby.</translation>
     </message>
     <message>
         <location line="-32"/>
         <source>Searching for official lobby 0174BD3E49231CDA…</source>
-        <translation type="unfinished"></translation>
+        <translation>Officiële lobby 0174BD3E49231CDA zoeken…</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>A PGP-linked GXS identity is required to join this lobby.</source>
-        <translation type="unfinished"></translation>
+        <translation>Voor deze lobby is een aan PGP gekoppelde GXS-identiteit nodig.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The official lobby was found, but joining failed. Retrying…</source>
-        <translation type="unfinished"></translation>
+        <translation>De officiële lobby is gevonden, maar deelnemen is mislukt. Opnieuw proberen…</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>The official lobby could not be opened.</source>
-        <translation type="unfinished"></translation>
+        <translation>De officiële lobby kon niet worden geopend.</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. Longer matches count more. A match counts after both players exchange matching signed receipts.</source>
-        <translation type="unfinished"></translation>
+        <translation>FIBS-ratings voor Backgammon- en Long Nardy-matches, gesynchroniseerd via GXS-tunnels. Langere matches tellen zwaarder. Een match telt mee zodra beide spelers overeenkomende ondertekende bewijzen hebben uitgewisseld.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Standaard Glicko-2-ratings, gesynchroniseerd via GXS-tunnels. Partijen tellen mee zodra beide spelers overeenkomende ondertekende bewijzen hebben uitgewisseld.</translation>
     </message>
     <message>
         <location line="+150"/>
         <location line="+276"/>
         <source>Waiting for opponent to accept rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Wachten tot de tegenstander de revanche accepteert</translation>
     </message>
     <message>
         <location line="-262"/>
         <location line="+194"/>
         <source>Rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Revanche</translation>
     </message>
     <message>
         <location line="-194"/>
         <location line="+194"/>
         <source>Your opponent requests a rematch. Accept?</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander wil een revanche. Accepteren?</translation>
     </message>
     <message>
         <location line="+184"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Naam van de identiteit: %1&lt;br/&gt;ID van de identiteit: %2</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Review and replay this game</source>
-        <translation type="unfinished"></translation>
+        <translation>Deze partij bekijken en naspelen</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Double-click a saved game to replay every position.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dubbelklik op een opgeslagen partij om elke stelling na te spelen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No saved games yet. Finished and interrupted games will appear here.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nog geen opgeslagen partijen. Beëindigde en onderbroken partijen verschijnen hier.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+16"/>
         <source>Export chess game</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakpartij exporteren</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Portable Game Notation (*.pgn)</source>
-        <translation type="unfinished"></translation>
+        <translation>Portable Game Notation (*.pgn)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>The PGN file could not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Het PGN-bestand kon niet worden opgeslagen.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Delete saved game</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeslagen partij verwijderen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the saved game between %1 and %2?</source>
-        <translation type="unfinished"></translation>
+        <translation>De opgeslagen partij tussen %1 en %2 verwijderen?</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Delete saved games</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeslagen partijen verwijderen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the %1 selected saved games?</source>
-        <translation type="unfinished"></translation>
+        <translation>De %1 geselecteerde opgeslagen partijen verwijderen?</translation>
     </message>
     <message>
         <location line="+247"/>
         <location line="+374"/>
         <location line="+8"/>
         <source>Show all chess players</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle schaakspelers tonen</translation>
     </message>
     <message>
         <location line="-381"/>
         <location line="+374"/>
         <location line="+8"/>
         <source>Show only online chess players</source>
-        <translation type="unfinished"></translation>
+        <translation>Alleen online schaakspelers tonen</translation>
     </message>
     <message>
         <location line="-238"/>
         <source>Tree View Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opties voor boomweergave</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Show Header</source>
-        <translation type="unfinished"></translation>
+        <translation>Kop tonen</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Show column …</source>
-        <translation type="unfinished"></translation>
+        <translation>Kolom tonen …</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Fit Splitter to Columns</source>
-        <translation type="unfinished"></translation>
+        <translation>Splitser aan kolommen aanpassen</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Cancel invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging annuleren</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Accept invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging accepteren</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Decline invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging weigeren</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Start private chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Privéchat starten</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Remove chess contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakcontact verwijderen</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Save chess contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakcontact opslaan</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Private chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Privéchat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select or create an identity before starting a private chat.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kies of maak een identiteit voordat je een privéchat start.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Decryption failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ontsleutelen mislukt.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Signature mismatch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Handtekening komt niet overeen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unknown key.</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbekende sleutel.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unknown hash.</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbekende hash.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unknown error.</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbekende fout.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Cannot start private chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Privéchat kan niet worden gestart</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Private chat could not be initiated: %1 (code %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>De privéchat kon niet worden gestart: %1 (code %2)</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Add Chess Player</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakspeler toevoegen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select GXS identities to add as chess contacts:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kies GXS-identiteiten om als schaakcontacten toe te voegen:</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Create lobby game</source>
-        <translation type="unfinished"></translation>
+        <translation>Lobbypartij aanmaken</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select your chess identity in Chess profile before creating a game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kies eerst je schaakidentiteit in het schaakprofiel voordat je een partij aanmaakt.</translation>
     </message>
 </context>
 <context>
@@ -2269,328 +2272,328 @@ Result: %3
     <message>
         <location filename="../RetroChessPlugin.cpp" line="+158"/>
         <source>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h3&gt;RetroChess-plugin voor RetroShare&lt;/h3&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Version %1.%2.%3 (commit %4)&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Versie %1.%2.%3 (commit %4)&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;br/&gt;  *Bijdragers:  Chozabu,Texas-C&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;br/&gt;The RetroChess plugin adds RetroChess to the private chat window of RetroShare.&lt;UL&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;br/&gt;De RetroChess-plugin voegt RetroChess toe aan het privéchatvenster van RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
-        <translation type="unfinished"></translation>
+        <translation>Acceptatie kon niet worden verstuurd</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Game start timed out</source>
-        <translation type="unfinished"></translation>
+        <translation>Time-out bij het starten van het spel</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Could not send move</source>
-        <translation type="unfinished"></translation>
+        <translation>Zet kon niet worden verstuurd</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Could not send invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging kon niet worden verstuurd</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Vier op een rij</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Could not open tunnel (error %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnel kon niet worden geopend (fout %1)</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Invitation expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodiging verlopen</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Connection to opponent lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbinding met tegenstander verbroken</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opponent disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander heeft de verbinding verbroken</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Your opponent resigned.</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander heeft opgegeven.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left the game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander heeft het spel verlaten.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Opponent left the match</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander heeft de match verlaten</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Invite to Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigen voor Vier op een rij</translation>
     </message>
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="+70"/>
         <location line="+89"/>
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
         <location line="-88"/>
         <source>Could not send the invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>De uitnodiging kon niet worden verstuurd.</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Invite to Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigen voor Backgammon</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invite to Backgammon (use the Backgammon plugin)</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigen voor Backgammon (gebruik de Backgammon-plugin)</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Long Nardy</source>
-        <translation type="unfinished"></translation>
+        <translation>Long Nardy</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1, 1 point</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, 1 punt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1, %2 points</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 punten</translation>
     </message>
     <message>
         <location line="+113"/>
         <source>You</source>
-        <translation type="unfinished"></translation>
+        <translation>Jij</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+104"/>
         <source>In</source>
-        <translation type="unfinished"></translation>
+        <translation>In</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Out</source>
-        <translation type="unfinished"></translation>
+        <translation>Uit</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Verworpen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tunnel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Note</source>
-        <translation type="unfinished"></translation>
+        <translation>Opmerking</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbekend</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Down – looking for a route</source>
-        <translation type="unfinished"></translation>
+        <translation>Weg – route zoeken</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Can talk</source>
-        <translation type="unfinished"></translation>
+        <translation>Klaar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remotely closed</source>
-        <translation type="unfinished"></translation>
+        <translation>Door de andere kant gesloten</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbekend (%1)</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>never</source>
-        <translation type="unfinished"></translation>
+        <translation>nooit</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 s</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 s</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 min</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 min</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 h</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 u</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 days</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 dagen</translation>
     </message>
     <message>
         <location filename="../gui/ChessPosition.cpp" line="+85"/>
         <source>FEN must contain six fields</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN moet zes velden bevatten</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>FEN must contain eight ranks</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN moet acht rijen bevatten</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>FEN contains an invalid piece or rank</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN bevat een ongeldig stuk of een ongeldige rij</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Every FEN rank must contain eight squares</source>
-        <translation type="unfinished"></translation>
+        <translation>Elke FEN-rij moet acht velden bevatten</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain one king of each colour</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN moet één koning van elke kleur bevatten</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Invalid side-to-move field</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldig veld voor de partij aan zet</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid castling rights</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldige rokaderechten</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid en-passant square</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldig en-passantveld</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldige FEN-zettellers</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Move contains an invalid square</source>
-        <translation type="unfinished"></translation>
+        <translation>Zet bevat een ongeldig veld</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Source square is empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Beginveld is leeg</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wrong side to move</source>
-        <translation type="unfinished"></translation>
+        <translation>Verkeerde kleur aan zet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Destination contains a friendly piece</source>
-        <translation type="unfinished"></translation>
+        <translation>Doelveld bevat een eigen stuk</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Piece cannot legally reach the destination</source>
-        <translation type="unfinished"></translation>
+        <translation>Stuk kan het doelveld niet regelmatig bereiken</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Move leaves the king in check</source>
-        <translation type="unfinished"></translation>
+        <translation>Zet laat de koning schaak staan</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="+225"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standaard</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Brown</source>
-        <translation type="unfinished"></translation>
+        <translation>Bruin</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Green</source>
-        <translation type="unfinished"></translation>
+        <translation>Groen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Sky</source>
-        <translation type="unfinished"></translation>
+        <translation>Hemel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Blue</source>
-        <translation type="unfinished"></translation>
+        <translation>Blauw</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dark blue</source>
-        <translation type="unfinished"></translation>
+        <translation>Donkerblauw</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checkers</source>
-        <translation type="unfinished"></translation>
+        <translation>Dammen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Purple</source>
-        <translation type="unfinished"></translation>
+        <translation>Paars</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Rood</translation>
     </message>
     <message>
         <location line="+451"/>
         <source>Preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Voorbeeld</translation>
     </message>
 </context>
 <context>
@@ -2598,32 +2601,32 @@ Result: %3
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="-160"/>
         <source>Backgammon, 1 point</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 1 punt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon, 3 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 3 punten</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon, 5 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 5 punten</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon, 7 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 7 punten</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 1 point</source>
-        <translation type="unfinished"></translation>
+        <translation>Long Nardy, 1 punt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 3 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Long Nardy, 3 punten</translation>
     </message>
 </context>
 <context>
@@ -2631,7 +2634,7 @@ Result: %3
     <message>
         <location filename="../gui/RetroChessChatWidgetHolder.cpp" line="+93"/>
         <source>Invite to Chess</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitnodigen om te schaken</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -2641,41 +2644,42 @@ Result: %3
         <location line="+50"/>
         <location line="+98"/>
         <source>Chess Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakstatus</translation>
     </message>
     <message>
         <location line="-307"/>
         <location line="+160"/>
         <source>%1 is currently busy and cannot accept a chess invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 is bezet en kan geen schaakuitnodiging accepteren.</translation>
     </message>
     <message>
         <location line="-142"/>
         <source>%1 inviting you to start Chess. Do you want to accept or decline the invitation?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nodigt je uit om te schaken. Wil je de uitnodiging accepteren of weigeren?</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepteren</translation>
     </message>
     <message>
         <location line="+87"/>
         <source>%1 is inviting you to play chess. Do you want to accept?
 </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 nodigt je uit om te schaken. Wil je accepteren?
+</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+1"/>
         <source>Accept chess invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging accepteren</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>RetroChess invitation is being prepared...</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess-uitnodiging wordt voorbereid...</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2683,37 +2687,37 @@ Result: %3
         <location line="+6"/>
         <location line="+90"/>
         <source>RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="-104"/>
         <source>Chess invite could not be sent. Please wait for the connection and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging kon niet worden verstuurd. Wacht op de verbinding en probeer het opnieuw.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Chess invite queued for %1 — will send when connection is ready.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging voor %1 in de wachtrij — wordt verstuurd zodra de verbinding klaar is.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Chess invite queued — connecting to contact, will send automatically...</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging in de wachtrij — verbinden met contact, wordt automatisch verstuurd...</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You&apos;re now inviting %1 to play Chess</source>
-        <translation type="unfinished"></translation>
+        <translation>Je nodigt %1 nu uit om te schaken</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Connection to chess partner was lost. You can invite them again.</source>
-        <translation type="unfinished"></translation>
+        <translation>De verbinding met je schaakpartner is verbroken. Je kunt hem opnieuw uitnodigen.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>%1 left the chess game. The game has ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 heeft de schaakpartij verlaten. De partij is afgelopen.</translation>
     </message>
 </context>
 <context>
@@ -2721,296 +2725,296 @@ Result: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.ui" line="+14"/>
         <source>RetroChess – Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess – Debug</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Traffic</source>
-        <translation type="unfinished"></translation>
+        <translation>Verkeer</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filter: name, tunnel, message, note…</source>
-        <translation type="unfinished"></translation>
+        <translation>Filter: naam, tunnel, bericht, opmerking…</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Show only one area of RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>Alleen één gebied van RetroChess tonen</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Failed sends, dropped or ignored packets, timeouts, tunnels going down, desynchronizations</source>
-        <translation type="unfinished"></translation>
+        <translation>Mislukte verzendingen, verworpen of genegeerde pakketten, time-outs, wegvallende tunnels, desynchronisaties</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Only problems</source>
-        <translation type="unfinished"></translation>
+        <translation>Alleen problemen</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Stop adding new lines; they are added when you uncheck it</source>
-        <translation type="unfinished"></translation>
+        <translation>Geen nieuwe regels meer toevoegen; ze worden toegevoegd als je het vinkje weghaalt</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Pause</source>
-        <translation type="unfinished"></translation>
+        <translation>Pauze</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy the shown lines, e.g. to send them to a developer</source>
-        <translation type="unfinished"></translation>
+        <translation>De getoonde regels kopiëren, bijv. om ze naar een ontwikkelaar te sturen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy all</source>
-        <translation type="unfinished"></translation>
+        <translation>Alles kopiëren</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forget all lines kept so far</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle tot nu toe bewaarde regels vergeten</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Clear</source>
-        <translation type="unfinished"></translation>
+        <translation>Wissen</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijd</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>What</source>
-        <translation type="unfinished"></translation>
+        <translation>Wat</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Area</source>
-        <translation type="unfinished"></translation>
+        <translation>Gebied</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+78"/>
         <source>Peer</source>
-        <translation type="unfinished"></translation>
+        <translation>Peer</translation>
     </message>
     <message>
         <location line="-73"/>
         <location line="+68"/>
         <location line="+128"/>
         <source>Tunnel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnel</translation>
     </message>
     <message>
         <location line="-191"/>
         <source>Message</source>
-        <translation type="unfinished"></translation>
+        <translation>Bericht</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytes</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Note</source>
-        <translation type="unfinished"></translation>
+        <translation>Opmerking</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Tunnels</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnels</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>GXS tunnels used by RetroChess. &quot;RetroChess&quot; says what the tunnel is used for. &quot;Pending&quot; packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-tunnels die RetroChess gebruikt. ‘RetroChess’ zegt waarvoor de tunnel wordt gebruikt. ‘In afwachting’ zijn pakketten die verstuurd maar nog niet door de andere kant bevestigd zijn. De bytetotalen omvatten tunnelbeheer en andere diensten die de tunnel delen.</translation>
     </message>
     <message>
         <location line="+33"/>
         <location line="+88"/>
         <source>Own identity</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigen identiteit</translation>
     </message>
     <message>
         <location line="-83"/>
         <source>Side</source>
-        <translation type="unfinished"></translation>
+        <translation>Kant</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Pending</source>
-        <translation type="unfinished"></translation>
+        <translation>In afwachting</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes out</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytes verstuurd</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes in</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytes ontvangen</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Contacts &amp;&amp; games</source>
-        <translation type="unfinished"></translation>
+        <translation>Contacten &amp;&amp; spellen</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Every chess contact and every identity RetroChess has a tunnel, game or invitation with. Presence is checked with a probe over the tunnel; after 7 probes in a row without answer the contact is dormant and checked rarely.</source>
-        <translation type="unfinished"></translation>
+        <translation>Elk schaakcontact en elke identiteit waarmee RetroChess een tunnel, partij of uitnodiging heeft. Aanwezigheid wordt gecontroleerd met een peiling via de tunnel; na 7 onbeantwoorde peilingen op rij slaapt het contact en wordt het zelden gecontroleerd.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Contact</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Presence</source>
-        <translation type="unfinished"></translation>
+        <translation>Aanwezigheid</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Failures</source>
-        <translation type="unfinished"></translation>
+        <translation>Mislukkingen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last seen</source>
-        <translation type="unfinished"></translation>
+        <translation>Laatst gezien</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Next probe</source>
-        <translation type="unfinished"></translation>
+        <translation>Volgende peiling</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Reply due</source>
-        <translation type="unfinished"></translation>
+        <translation>Antwoord verwacht</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Tunnel status</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnelstatus</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Activiteit</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Sluiten</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+25"/>
         <source>All areas</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle gebieden</translation>
     </message>
     <message>
         <location line="+136"/>
         <source>%1 packets in, %2 out, %3 problems</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 pakketten ontvangen, %2 verstuurd, %3 problemen</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>we opened it</source>
-        <translation type="unfinished"></translation>
+        <translation>door ons geopend</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>opened by the peer</source>
-        <translation type="unfinished"></translation>
+        <translation>door de peer geopend</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+2"/>
         <source>%1 bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bytes</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>no GXS tunnels used by RetroChess or Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>geen GXS-tunnels in gebruik door RetroChess of Backgammon</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>tunnel statistics are unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>tunnelstatistieken zijn niet beschikbaar</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>, dormant</source>
-        <translation type="unfinished"></translation>
+        <translation>, slapend</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>, waiting for the peer to dial</source>
-        <translation type="unfinished"></translation>
+        <translation>, wacht tot de peer belt</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>never</source>
-        <translation type="unfinished"></translation>
+        <translation>nooit</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 ago</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 geleden</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>over %1</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>now / running</source>
-        <translation type="unfinished"></translation>
+        <translation>nu / loopt</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>not a contact</source>
-        <translation type="unfinished"></translation>
+        <translation>geen contact</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>gone</source>
-        <translation type="unfinished"></translation>
+        <translation>weg</translation>
     </message>
     <message numerus="yes">
         <location line="+4"/>
         <source>, %n not acknowledged</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>, %n onbevestigd</numerusform>
+            <numerusform>, %n onbevestigd</numerusform>
         </translation>
     </message>
     <message>
         <location line="+12"/>
         <source>no chess contacts, games or invitations, no Backgammon matches</source>
-        <translation type="unfinished"></translation>
+        <translation>geen schaakcontacten, partijen of uitnodigingen, geen backgammon-matches</translation>
     </message>
 </context>
 <context>
@@ -3020,7 +3024,7 @@ Result: %3
         <location line="+21"/>
         <location line="+3"/>
         <source>Rating</source>
-        <translation type="unfinished"></translation>
+        <translation>Rating</translation>
     </message>
     <message>
         <location line="-23"/>
@@ -3029,7 +3033,7 @@ Result: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Provisional</source>
-        <translation type="unfinished"></translation>
+        <translation>Voorlopig</translation>
     </message>
     <message>
         <location line="-139"/>
@@ -3038,100 +3042,100 @@ Result: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Rated</source>
-        <translation type="unfinished"></translation>
+        <translation>Gewaardeerd</translation>
     </message>
     <message>
         <location line="-138"/>
         <location line="+22"/>
         <source>RD</source>
-        <translation type="unfinished"></translation>
+        <translation>RD</translation>
     </message>
     <message>
         <location line="-21"/>
         <location line="+21"/>
         <source>Games</source>
-        <translation type="unfinished"></translation>
+        <translation>Partijen</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>ID:</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+3"/>
         <source>#</source>
-        <translation type="unfinished"></translation>
+        <translation>#</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>Player</source>
-        <translation type="unfinished"></translation>
+        <translation>Speler</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Experience</source>
-        <translation type="unfinished"></translation>
+        <translation>Ervaring</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Matches</source>
-        <translation type="unfinished"></translation>
+        <translation>Matches</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>W</source>
-        <translation type="unfinished"></translation>
+        <translation>W</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>L</source>
-        <translation type="unfinished"></translation>
+        <translation>V</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>Last played</source>
-        <translation type="unfinished"></translation>
+        <translation>Laatst gespeeld</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>D</source>
-        <translation type="unfinished"></translation>
+        <translation>R</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Naam van de identiteit: %1&lt;br/&gt;ID van de identiteit: %2</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>FIBS rating: %1 (%2, %3 matches)</source>
-        <translation type="unfinished"></translation>
+        <translation>FIBS-rating: %1 (%2, %3 matches)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Experience: %1 points of rated matches (below 400 the rating moves faster)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ervaring: %1 punten uit gewaardeerde matches (onder 400 verandert de rating sneller)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rating: %1 (%2, %3 partijen)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ratingafwijking: %1 (lager is betrouwbaarder)</translation>
     </message>
 </context>
 <context>
@@ -3139,12 +3143,12 @@ Result: %3
     <message>
         <location filename="../gui/RetroChessSessionService.cpp" line="+138"/>
         <source>Invalid JSON</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldige JSON</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Unknown packet type: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Onbekend pakkettype: %1</translation>
     </message>
 </context>
 <context>
@@ -3152,172 +3156,172 @@ Result: %3
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="-287"/>
         <source>RetroChess Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess-instellingen</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+14"/>
         <source>General</source>
-        <translation type="unfinished"></translation>
+        <translation>Algemeen</translation>
     </message>
     <message>
         <location line="-13"/>
         <location line="+92"/>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiel</translation>
     </message>
     <message>
         <location line="-91"/>
         <location line="+141"/>
         <source>Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Borden</translation>
     </message>
     <message>
         <location line="-140"/>
         <location line="+312"/>
         <source>Pieces</source>
-        <translation type="unfinished"></translation>
+        <translation>Stukken</translation>
     </message>
     <message>
         <location line="-311"/>
         <location line="+242"/>
         <source>Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Geluiden</translation>
     </message>
     <message>
         <location line="-225"/>
         <source>Date Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Datumnotatie</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>System Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Systeemstandaard</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>ISO 8601</source>
-        <translation type="unfinished"></translation>
+        <translation>ISO 8601</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Always Promote to Queen</source>
-        <translation type="unfinished"></translation>
+        <translation>Altijd promoveren tot dame</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Confirm Resign or Draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeven of remise bevestigen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>Debug</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Log tunnel activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnelactiviteit loggen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes every tunnel request, status change, close and packet sent/received by RetroChess to retrochess_tunnels.log in your RetroShare profile folder, plus a tunnel overview every minute.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schrijft elk tunnelverzoek, elke statuswijziging, elke sluiting en elk door RetroChess verstuurd of ontvangen pakket naar retrochess_tunnels.log in je RetroShare-profielmap, plus elke minuut een tunneloverzicht.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Log chess activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakactiviteit loggen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes leaderboard results and sync, invitations and toasters, games and moves, spectators, and leaderboard file load/save to retrochess_activity.log in your RetroShare profile folder.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schrijft ranglijstuitslagen en -synchronisatie, uitnodigingen en meldingen, partijen en zetten, toeschouwers en het laden en opslaan van het ranglijstbestand naar retrochess_activity.log in je RetroShare-profielmap.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Debug window…</source>
-        <translation type="unfinished"></translation>
+        <translation>Debugvenster…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Live traffic (works without the log files), tunnels, and chess contacts with their presence state, games and invitations.</source>
-        <translation type="unfinished"></translation>
+        <translation>Live verkeer (werkt zonder logbestanden), tunnels en schaakcontacten met hun aanwezigheid, partijen en uitnodigingen.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Enable the identities that can receive game requests. Choose the identity used for new connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schakel de identiteiten in die spelverzoeken mogen ontvangen. Kies de identiteit voor nieuwe verbindingen.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Preferred playing identity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Voorkeursidentiteit om te spelen:</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Choose a board theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kies een bordthema.</translation>
     </message>
     <message>
         <location line="+103"/>
         <source>Choose which RetroChess events are allowed to play a sound. Preview buttons play a sample.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kies welke RetroChess-gebeurtenissen een geluid mogen afspelen. De voorbeeldknoppen spelen een proefje af.</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Piece move</source>
-        <translation type="unfinished"></translation>
+        <translation>Stukzet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a normal chess move</source>
-        <translation type="unfinished"></translation>
+        <translation>Na een normale schaakzet</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Piece capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Stuk geslagen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a piece is captured</source>
-        <translation type="unfinished"></translation>
+        <translation>Nadat een stuk is geslagen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Game result</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitslag</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When a game ends with a win, draw, or defeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Als een partij eindigt in winst, remise of verlies</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Chess invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodiging</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When an invitation toaster is received</source>
-        <translation type="unfinished"></translation>
+        <translation>Als er een uitnodigingsmelding binnenkomt</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose a piece theme. Classic is the default.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kies een stukkenthema. Klassiek is de standaard.</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>Klassiek</translation>
     </message>
 </context>
 <context>
@@ -3325,7 +3329,7 @@ Result: %3
     <message>
         <location filename="../gui/toaster/RetroChessToasterNotify.cpp" line="+78"/>
         <source>Chess invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakuitnodigingen</translation>
     </message>
 </context>
 <context>
@@ -3333,113 +3337,113 @@ Result: %3
     <message>
         <location filename="../gui/chess.ui" line="+20"/>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Form</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>Player1_avatar</source>
-        <translation type="unfinished"></translation>
+        <translation>Player1_avatar</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Black:</source>
-        <translation type="unfinished"></translation>
+        <translation>Zwart:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>m_player1_result</source>
-        <translation type="unfinished"></translation>
+        <translation>m_player1_result</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Player1</source>
-        <translation type="unfinished"></translation>
+        <translation>Player1</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>StatusBar</source>
-        <translation type="unfinished"></translation>
+        <translation>StatusBar</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>White:</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Player2_avatar</source>
-        <translation type="unfinished"></translation>
+        <translation>Player2_avatar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Player2</source>
-        <translation type="unfinished"></translation>
+        <translation>Player2</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>m_player2_result</source>
-        <translation type="unfinished"></translation>
+        <translation>m_player2_result</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Moves:</source>
-        <translation type="unfinished"></translation>
+        <translation>Zetten:</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+318"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
-        <translation type="unfinished"></translation>
+        <translation>Kijken: %1 (Wit) tegen %2 (Zwart) [Toeschouwermodus]</translation>
     </message>
     <message>
         <location line="+183"/>
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Zwart</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Initial position</source>
-        <translation type="unfinished"></translation>
+        <translation>Beginstelling</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Previous move</source>
-        <translation type="unfinished"></translation>
+        <translation>Vorige zet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Next move</source>
-        <translation type="unfinished"></translation>
+        <translation>Volgende zet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Latest position</source>
-        <translation type="unfinished"></translation>
+        <translation>Laatste stelling</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Pieces captured by opponent</source>
-        <translation type="unfinished"></translation>
+        <translation>Door de tegenstander geslagen stukken</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pieces captured by you</source>
-        <translation type="unfinished"></translation>
+        <translation>Door jou geslagen stukken</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+1"/>
         <source>RetroChess settings</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess-instellingen</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Abort</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbreken</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3449,341 +3453,341 @@ Result: %3
         <location line="+30"/>
         <location line="+55"/>
         <source>Draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Gelijkspel</translation>
     </message>
     <message>
         <location line="-1834"/>
         <location line="+46"/>
         <source>Resign</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgeven</translation>
     </message>
     <message>
         <location line="-43"/>
         <location line="+1"/>
         <source>Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>Debug</translation>
     </message>
     <message>
         <location line="+14"/>
         <location line="+21"/>
         <source>Abort game</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij afbreken</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Offer a draw or claim a rule-based draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise aanbieden of remise volgens de regels claimen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resign the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij opgeven</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Flip Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Bord draaien</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Flip board view</source>
-        <translation type="unfinished"></translation>
+        <translation>Bordweergave draaien</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Abort this game?</source>
-        <translation type="unfinished"></translation>
+        <translation>Deze partij afbreken?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Are you sure you want to resign?</source>
-        <translation type="unfinished"></translation>
+        <translation>Weet je zeker dat je wilt opgeven?</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Are you sure you want to offer a draw?</source>
-        <translation type="unfinished"></translation>
+        <translation>Weet je zeker dat je remise wilt aanbieden?</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Draw offer sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Remiseaanbod verstuurd</translation>
     </message>
     <message>
         <location line="+124"/>
         <source>Game window closed before completion</source>
-        <translation type="unfinished"></translation>
+        <translation>Spelvenster gesloten voordat de partij afgelopen was</translation>
     </message>
     <message>
         <location line="+222"/>
         <source>White: %1 — Black: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Wit: %1 — Zwart: %2</translation>
     </message>
     <message>
         <location line="+922"/>
         <source>Pawn promotion</source>
-        <translation type="unfinished"></translation>
+        <translation>Promotie van pion</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Promote pawn to:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pion promoveren tot:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Queen</source>
-        <translation type="unfinished"></translation>
+        <translation>Dame</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rook</source>
-        <translation type="unfinished"></translation>
+        <translation>Toren</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bishop</source>
-        <translation type="unfinished"></translation>
+        <translation>Loper</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Knight</source>
-        <translation type="unfinished"></translation>
+        <translation>Paard</translation>
     </message>
     <message>
         <location line="+358"/>
         <location line="+16"/>
         <location line="+37"/>
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel voorbij</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+53"/>
         <location line="+620"/>
         <source>The game ended in a draw.</source>
-        <translation type="unfinished"></translation>
+        <translation>De partij eindigde in remise.</translation>
     </message>
     <message>
         <location line="-673"/>
         <source>The game is over.</source>
-        <translation type="unfinished"></translation>
+        <translation>De partij is afgelopen.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Sluiten</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Resignation</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgave</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt gewonnen!</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Je hebt verloren</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Congratulations — the game is over.</source>
-        <translation type="unfinished"></translation>
+        <translation>Gefeliciteerd — de partij is afgelopen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The game is over. Ready for another one?</source>
-        <translation type="unfinished"></translation>
+        <translation>De partij is afgelopen. Klaar voor nog een?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Chess lobby</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaaklobby</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Revanche</translation>
     </message>
     <message>
         <location line="+36"/>
         <location line="+3"/>
         <source>%1 won the game %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 heeft de partij %2 gewonnen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+605"/>
         <source>Game ended</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij beëindigd</translation>
     </message>
     <message>
         <location line="-457"/>
         <source>Interrupted game restored</source>
-        <translation type="unfinished"></translation>
+        <translation>Onderbroken partij hersteld</translation>
     </message>
     <message>
         <location line="+211"/>
         <source>Pieces captured by opponent (%1 %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Door de tegenstander geslagen stukken (%1 %2)</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+13"/>
         <source>point</source>
-        <translation type="unfinished"></translation>
+        <translation>punt</translation>
     </message>
     <message>
         <location line="-13"/>
         <location line="+13"/>
         <source>points</source>
-        <translation type="unfinished"></translation>
+        <translation>punten</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>Pieces captured by you (%1 %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Door jou geslagen stukken (%1 %2)</translation>
     </message>
     <message>
         <location line="+179"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door pat ontstaat als de speler die aan zet is geen geldige zet heeft, maar zijn koning niet schaak staat.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pat (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door herhaling ontstaat als dezelfde stelling drie keer in de partij voorkomt, met dezelfde speler aan zet en dezelfde mogelijke zetten.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door herhaling (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door de 50-zettenregel ontstaat als er in de laatste 50 zetten niets is geslagen en geen pion is verzet.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door de 50-zettenregel (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise ontstaat als geen van beide spelers genoeg materiaal heeft om de vijandelijke koning mat te zetten.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door onvoldoende materiaal (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise in onderling overleg tussen beide spelers.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door overeenkomst (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise (½)</translation>
     </message>
     <message>
         <location line="+20"/>
         <location line="+717"/>
         <location line="+1"/>
         <source>Defeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Nederlaag</translation>
     </message>
     <message>
         <location line="-716"/>
         <source>Checkmate</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaakmat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgegeven</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+589"/>
         <source>Time out</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijd om</translation>
     </message>
     <message>
         <location line="-587"/>
         <source>Abandoned</source>
-        <translation type="unfinished"></translation>
+        <translation>Afgebroken</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Winner</source>
-        <translation type="unfinished"></translation>
+        <translation>Winnaar</translation>
     </message>
     <message>
         <location line="+135"/>
         <source>FEN must contain exactly six fields.</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN moet precies zes velden bevatten.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid board or side-to-move field.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldig bord- of zetveld.</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Every FEN rank must contain eight squares.</source>
-        <translation type="unfinished"></translation>
+        <translation>Elke FEN-rij moet acht velden bevatten.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain exactly one king of each color.</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN moet precies één koning van elke kleur bevatten.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldige FEN-zettellers.</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Invalid FEN en-passant square.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ongeldig FEN-en-passantveld.</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Boards out of sync: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Borden niet synchroon: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Boards are out of sync — game paused</source>
-        <translation type="unfinished"></translation>
+        <translation>Borden zijn niet synchroon — partij gepauzeerd</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chess synchronization error</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaaksynchronisatiefout</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3792,196 +3796,200 @@ Result: %3
 %1
 
 Open Debug to save the report.</source>
-        <translation type="unfinished"></translation>
+        <translation>De borden zijn niet synchroon en de partij is gepauzeerd.
+
+%1
+
+Open Debug om het rapport op te slaan.</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
-        <translation type="unfinished"></translation>
+        <translation>De verbinding met je tegenstander is verbroken. Je zet wordt opnieuw verstuurd zodra ze terug is.</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander is niet bereikbaar. De laatste zet is niet afgeleverd.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Connection to your opponent is back.</source>
-        <translation type="unfinished"></translation>
+        <translation>De verbinding met je tegenstander is terug.</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Malformed move packet</source>
-        <translation type="unfinished"></translation>
+        <translation>Misvormd zetpakket</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Expected move sequence %1 but received %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Zetnummer %1 verwacht maar %2 ontvangen</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Move packet contains an invalid square</source>
-        <translation type="unfinished"></translation>
+        <translation>Zetpakket bevat een ongeldig veld</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Received move %1%2 for the wrong piece or turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Ontvangen zet %1%2 voor het verkeerde stuk of de verkeerde beurt</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Received move %1 is rejected by ChessPosition: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Ontvangen zet %1 wordt door ChessPosition geweigerd: %2</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Received move %1%2 is illegal in the local position</source>
-        <translation type="unfinished"></translation>
+        <translation>Ontvangen zet %1%2 is niet toegestaan in de lokale stelling</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>ChessPosition could not synchronize: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ChessPosition kon niet synchroniseren: %1</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Position hash differs after move %1: local %2, remote %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Stellingshash verschilt na zet %1: lokaal %2, op afstand %3</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Draw by threefold repetition</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door drievoudige herhaling</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Draw by the 50-move rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door de 50-zettenregel</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Draw offered by a player</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise aangeboden door een speler</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Draw offer</source>
-        <translation type="unfinished"></translation>
+        <translation>Remiseaanbod</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent offers a draw. Accept?</source>
-        <translation type="unfinished"></translation>
+        <translation>Je tegenstander biedt remise aan. Accepteren?</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Draw offer declined</source>
-        <translation type="unfinished"></translation>
+        <translation>Remiseaanbod geweigerd</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Rematch request declined</source>
-        <translation type="unfinished"></translation>
+        <translation>Revancheverzoek geweigerd</translation>
     </message>
     <message>
         <location line="+10"/>
         <location line="+3"/>
         <location line="+2"/>
         <source>Game aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Partij afgebroken</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>Opponent aborted the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander heeft de partij afgebroken</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Opponent aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander heeft afgebroken</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Player resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Speler heeft opgegeven</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Draw agreed</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise overeengekomen</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>on time</source>
-        <translation type="unfinished"></translation>
+        <translation>op tijd</translation>
     </message>
     <message>
         <location line="+82"/>
         <source>Draw by dead position</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door dode stelling</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Draw by fivefold repetition</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door vijfvoudige herhaling</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Draw by the 75-move rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door de 75-zettenregel</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+3"/>
         <source>Check</source>
-        <translation type="unfinished"></translation>
+        <translation>Schaak</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Draw by stalemate</source>
-        <translation type="unfinished"></translation>
+        <translation>Remise door pat</translation>
     </message>
     <message>
         <location line="+8"/>
         <location line="+1"/>
         <source>Win</source>
-        <translation type="unfinished"></translation>
+        <translation>Winst</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>by checkmate</source>
-        <translation type="unfinished"></translation>
+        <translation>door schaakmat</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Opponent left the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegenstander heeft de partij verlaten</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Distant Friend</source>
-        <translation type="unfinished"></translation>
+        <translation>Verre vriend</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> has left</source>
-        <translation type="unfinished"></translation>
+        <translation> is vertrokken</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Opponent&apos;s turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Beurt van de tegenstander</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Jouw beurt</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Waiting for opponent</source>
-        <translation type="unfinished"></translation>
+        <translation>Wachten op tegenstander</translation>
     </message>
 </context>
 </TS>
