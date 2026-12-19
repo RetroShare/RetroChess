@@ -142,9 +142,15 @@ add_library(RetroChess MODULE
 set(RETROCHESS_GIT_REV 0000000)
 find_package(Git QUIET)
 if(GIT_FOUND AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD")
-    execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --short=7 HEAD
+    execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse HEAD
                     WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
-                    OUTPUT_VARIABLE RETROCHESS_GIT_REV OUTPUT_STRIP_TRAILING_WHITESPACE)
+                    OUTPUT_VARIABLE RETROCHESS_GIT_HEAD OUTPUT_STRIP_TRAILING_WHITESPACE
+                    ERROR_QUIET)
+    # Git may refuse the folder (a clone owned by another user): the default stays.
+    # Seven digits exactly: the number has to fit an int.
+    if(RETROCHESS_GIT_HEAD MATCHES "^[0-9a-f]+$")
+        string(SUBSTRING "${RETROCHESS_GIT_HEAD}" 0 7 RETROCHESS_GIT_REV)
+    endif()
     # re-run CMake after a commit, pull or checkout
     set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
                  "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD" "${CMAKE_CURRENT_SOURCE_DIR}/.git/logs/HEAD")
