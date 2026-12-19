@@ -32,6 +32,7 @@
 
 #include <retroshare/rsidentity.h>
 
+#include <QRegularExpression>
 #include <QApplication>
 #include <QMenu>
 #include <QMessageBox>
@@ -153,13 +154,28 @@ std::vector<RetroChessBackgammon::DebugMatch> RetroChessBackgammon::debugMatches
 
 namespace {
 // "Backgammon, 3 points", "Long Nardy, 1 point".
+QString gameText(bool longNardy, int length)
+{
+    const QString game = longNardy ? QObject::tr("Long Nardy") : QObject::tr("Backgammon");
+    return length == 1
+            ? QObject::tr("%1, 1 point").arg(game)
+            : QObject::tr("%1, %2 points").arg(game).arg(length);
+}
+
 QString gameText(const BackgammonGameWindow *window)
 {
+    return gameText(window->variant() == bg::Variant::LongNardy, window->matchLength());
+}
+
+// The same in English, whatever the language of the interface: it travels in
+// our presence and the reader's plugin translates it (gameTextFromPeer).
+QString gameTextForPeers(const BackgammonGameWindow *window)
+{
     const QString game = window->variant() == bg::Variant::LongNardy
-            ? QObject::tr("Long Nardy") : QObject::tr("Backgammon");
+            ? QStringLiteral("Long Nardy") : QStringLiteral("Backgammon");
     return window->matchLength() == 1
-            ? QObject::tr("%1, 1 point").arg(game)
-            : QObject::tr("%1, %2 points").arg(game).arg(window->matchLength());
+            ? QStringLiteral("%1, 1 point").arg(game)
+            : QStringLiteral("%1, %2 points").arg(game).arg(window->matchLength());
 }
 
 // Pending invitation windows: received (Offered) or sent (not answered yet).
@@ -261,6 +277,15 @@ void RetroChessBackgammon::onMatchFinished(QObject *context, const std::function
     });
 }
 
+QString RetroChessBackgammon::gameTextFromPeer(const QString &text)
+{
+    static const QRegularExpression english(QStringLiteral("^(Backgammon|Long Nardy), ([0-9]{1,2}) points?$"));
+    const QRegularExpressionMatch m = english.match(text);
+    if (!m.hasMatch())
+        return text;
+    return gameText(m.captured(1) == QLatin1String("Long Nardy"), m.captured(2).toInt());
+}
+
 QList<RetroChessBackgammon::ActiveMatch> RetroChessBackgammon::activeMatches()
 {
     QList<ActiveMatch> out;
@@ -278,6 +303,7 @@ QList<RetroChessBackgammon::ActiveMatch> RetroChessBackgammon::activeMatches()
         match.whiteName = window->localPlaysWhite() ? localName : window->opponentName();
         match.blackName = window->localPlaysWhite() ? window->opponentName() : localName;
         match.game = gameText(window);
+        match.gameForPeers = gameTextForPeers(window);
         match.matchId = window->matchId();
         out.append(match);
     }

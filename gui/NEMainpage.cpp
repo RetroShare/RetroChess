@@ -346,7 +346,7 @@ NEMainpage::NEMainpage(QWidget *parent, RetroChessNotify *notify) :
 		else
 			rsRetroChess->setOtherGame(QStringLiteral("backgammon"),
 			        QString::fromStdString(matches.first().peer.toStdString()),
-			        matches.first().matchId, matches.first().game);
+			        matches.first().matchId, matches.first().gameForPeers);
 		refreshBackgammonGames();
 		scheduleRefreshAvailablePlayers();
 	});
@@ -1062,7 +1062,8 @@ void NEMainpage::refreshActiveContactGames(const std::vector<RsRetroChessAvailab
 		const QString key = "contact_backgammon:" + (idA < idB ? (idA + "_" + idB) : (idB + "_" + idA));
 		if (!otherMatches.contains(key))
 			otherMatches[key] = {nameOf(idA), idA, nameOf(idB), idB, peer.otherGameId,
-			                     peer.otherGameDescription.isEmpty() ? tr("Backgammon") : peer.otherGameDescription};
+			                     peer.otherGameDescription.isEmpty() ? tr("Backgammon")
+			                         : RetroChessBackgammon::gameTextFromPeer(peer.otherGameDescription)};
 	}
 	auto fillOther = [this](QTreeWidgetItem *item, const OtherMatch &m) {
 		item->setText(0, tr("%1 — %2 (%3)").arg(m.nameA, m.nameB, m.description));
