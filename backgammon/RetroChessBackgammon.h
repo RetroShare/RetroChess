@@ -92,9 +92,13 @@ struct ActiveMatch {
     RsGxsId peer;
     QString whiteName, blackName;
     QString game;      // "Backgammon, 3 points"
+    QString gameForPeers;   // the same in English, for the presence we send
     QString matchId;
 };
 QList<ActiveMatch> activeMatches();
+// The game text of a peer's presence, in the reader's language. A text that
+// is not the English one (an older plugin sends its own language) is kept.
+QString gameTextFromPeer(const QString &text);
 // Brings the window of the match against `peer` to the front.
 void showMatch(const RsGxsId &peer);
 // Opens the Backgammon settings window (the one of the game window's gear).
