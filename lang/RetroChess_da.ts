@@ -1,3987 +1,3979 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE TS>
+<?xml version='1.0' encoding='utf-8'?>
 <TS version="2.1" language="da">
 <context>
     <name>BackgammonGameWindow</name>
     <message>
-        <location filename="../backgammon/gui/BackgammonGameWindow.ui" line="+14"/>
-        <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="+260"/>
-        <location line="+36"/>
+        <location filename="../backgammon/gui/BackgammonGameWindow.ui" line="+14" />
+        <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="+260" />
+        <location line="+36" />
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location line="+79"/>
+        <location line="+82" />
+        <location line="+79" />
         <source>Checker colour</source>
-        <translation type="unfinished"></translation>
+        <translation>Tern farve</translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+89" />
         <source>Accept: the game goes on at twice the stakes and the cube is yours</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter: Spillet fortsætter med dobbelt indsats, og terningen er din</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Take</source>
-        <translation type="unfinished"></translation>
+        <translation>Tag</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>Refuse: you lose this game at the current cube value</source>
-        <translation type="unfinished"></translation>
+        <translation>Afvis: du taber dette spil ved den aktuelle terningværdi</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Drop</source>
-        <translation type="unfinished"></translation>
+        <translation>Drop</translation>
     </message>
     <message>
-        <location line="+65"/>
+        <location line="+65" />
         <source>Points in this match</source>
-        <translation type="unfinished"></translation>
+        <translation>Point i denne kamp</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+16" />
         <source>Connecting to opponent…</source>
-        <translation type="unfinished"></translation>
+        <translation>Opretter forbindelse til modstander...</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+18" />
         <source>Game log</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil log</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+28" />
         <source>Offer to double the stakes before you roll. Your opponent takes (the cube becomes theirs) or drops (and loses the game at the current value).</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilbyd at fordoble indsatsen, før du kaster. Din modstander tager (terningen bliver deres) eller taber (og taber spillet til den aktuelle værdi).</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Double</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobbelt</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>End turn: play the moves you made</source>
-        <translation type="unfinished"></translation>
+        <translation>Slut tur: Spil de træk, du har lavet</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>End turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Slut sving</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+26" />
         <source>Undo: take back the last checker you moved</source>
-        <translation type="unfinished"></translation>
+        <translation>Fortryd: Tag den sidste brik tilbage, du flyttede</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>Fortryd</translation>
     </message>
     <message>
-        <location line="+26"/>
-        <location line="+3"/>
+        <location line="+26" />
+        <location line="+3" />
         <source>Roll the dice</source>
-        <translation type="unfinished"></translation>
+        <translation>Kast terningerne</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+27" />
         <source>Backgammon settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon indstillinger</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+26" />
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-4"/>
+        <location line="+13" />
+        <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-4" />
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Afslå</translation>
     </message>
     <message>
-        <location filename="../backgammon/services/BackgammonService.cpp" line="+308"/>
+        <location filename="../backgammon/services/BackgammonService.cpp" line="+308" />
         <source>Connection to your opponent was lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbindelsen til din modstander gik tabt</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+79" />
         <source>Your opponent resigned — you won the match!</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander trak sig - du vandt kampen!</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Your opponent left — you won the match!</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander gik - du vandt kampen!</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Invitation declined</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitation afvist</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Your opponent left</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander gik</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>%1 has your invitation. Waiting for an answer…</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 har din invitation. Venter på svar...</translation>
     </message>
     <message>
-        <location line="+29"/>
-        <source>Could not verify your opponent&apos;s dice seed. The game was not started.</source>
-        <translation type="unfinished"></translation>
+        <location line="+29" />
+        <source>Could not verify your opponent's dice seed. The game was not started.</source>
+        <translation>Kunne ikke verificere din modstanders terninger. Spillet blev ikke startet.</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+127" />
         <source>Looking for %1 on the network…</source>
-        <translation type="unfinished"></translation>
+        <translation>Leder efter %1 på netværket...</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+27" />
         <source>%1 is online, sending the invitation…</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 er online, sender invitationen...</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>%1 could not be reached. They may be offline, or their RetroShare is not connected to the network yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kunne ikke nås. De kan være offline, eller deres RetroShare er ikke forbundet til netværket endnu.</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>%1 is online but did not receive the invitation. They may not have the Backgammon plugin installed or enabled.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 er online, men modtog ikke invitationen. De har muligvis ikke Backgammon-plugin installeret eller aktiveret.</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>%1 did not answer your invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 besvarede ikke din invitation.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Invitation expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationen er udløbet</translation>
     </message>
     <message>
-        <location line="+135"/>
+        <location line="+135" />
         <source>Could not send your answer</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke sende dit svar</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+21" />
         <source>The game did not start in time</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet startede ikke i tide</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Could not start the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke starte spillet</translation>
     </message>
     <message numerus="yes">
-        <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184"/>
+        <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184" />
         <source>First to %n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation><numerusform>Først til %n point(er)</numerusform><numerusform>Først til %n point(er)</numerusform></translation>
     </message>
     <message>
-        <location line="+104"/>
+        <location line="+104" />
         <source>%1 (you)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (dig)</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location line="+458"/>
+        <location line="+16" />
+        <location line="+458" />
         <source>%1 %2 – %3 You</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2 – %3 Dig</translation>
     </message>
     <message>
-        <location line="-450"/>
+        <location line="-450" />
         <source>%1 · %2 pips</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 · %2 pips</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Sort</translation>
     </message>
     <message>
-        <location line="+19"/>
-        <location line="+224"/>
+        <location line="+19" />
+        <location line="+224" />
         <source>You</source>
-        <translation type="unfinished"></translation>
+        <translation>Dig</translation>
     </message>
     <message>
-        <location line="-219"/>
-        <location line="+36"/>
+        <location line="-219" />
+        <location line="+36" />
         <source>Long Nardy</source>
-        <translation type="unfinished"></translation>
+        <translation>Lange Nardy</translation>
     </message>
     <message>
-        <location line="-35"/>
+        <location line="-35" />
         <source>%1 vs %2 — %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 vs %2 — %3</translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+32" />
         <source>Resign</source>
-        <translation type="unfinished"></translation>
+        <translation>Sig op</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Annuller</translation>
     </message>
     <message numerus="yes">
-        <location line="+3"/>
-        <location line="+320"/>
+        <location line="+3" />
+        <location line="+320" />
         <source>%n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation><numerusform>%n point</numerusform><numerusform>%n point</numerusform></translation>
     </message>
     <message>
-        <location line="-319"/>
+        <location line="-319" />
         <source>%1 with %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 med %2</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Waiting for your opponent to accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Venter på, at din modstander accepterer</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Invites you to play %1 to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviterer dig til at spille %1 til %2</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Starting the game…</source>
-        <translation type="unfinished"></translation>
+        <translation>Starter spillet...</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Waiting for %1 to take or drop your double</source>
-        <translation type="unfinished"></translation>
+        <translation>Venter på, at %1 tager eller dropper din double</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 doubles: take or drop?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 fordobler: tage eller slippe?</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Your turn: roll the dice</source>
-        <translation type="unfinished"></translation>
+        <translation>Din tur: kast med terningerne</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>%1 is rolling</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ruller</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Your turn: move your checkers</source>
-        <translation type="unfinished"></translation>
+        <translation>Din tur: flyt dine brikker</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>%1 is playing</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 spiller</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Connection lost — reconnecting…</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbindelse mistet — genopretter forbindelse...</translation>
     </message>
     <message>
-        <location line="+45"/>
+        <location line="+45" />
         <source>You play %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Du spiller %1.</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>white</source>
-        <translation type="unfinished"></translation>
+        <translation>hvid</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>black</source>
-        <translation type="unfinished"></translation>
+        <translation>sort</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>— Game %1 —</source>
-        <translation type="unfinished"></translation>
+        <translation>— Spil %1 —</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Crawford game: no doubling</source>
-        <translation type="unfinished"></translation>
+        <translation>Crawford-spil: ingen fordobling</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Opening roll: %1 %2, %3 %4. %5 starts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Åbningsrulle: %1 %2, %3 %4. %5 starter.</translation>
     </message>
     <message>
-        <location line="+71"/>
+        <location line="+71" />
         <source>%1 rolled %2-%3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 rullet %2-%3</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>%1 cannot move</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kan ikke bevæge sig</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+17" />
         <source>double dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>dobbelt faldet</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>backgammon</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>mars</source>
-        <translation type="unfinished"></translation>
+        <translation>mars</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>gammon</source>
-        <translation type="unfinished"></translation>
+        <translation>gammon</translation>
     </message>
     <message numerus="yes">
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 won the game: %n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation><numerusform>%1 vandt spillet: %n point(er)</numerusform><numerusform>%1 vandt spillet: %n point(er)</numerusform></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>You won the match %1–%2!</source>
-        <translation type="unfinished"></translation>
+        <translation>Du vandt kampen %1–%2!</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>You lost the match %1–%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Du tabte kampen %1–%2</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+35" />
         <source>You: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dig: %1</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>You double to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Du fordobler til %1</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+12" />
         <source>You take, the cube is at %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Du tager, terningen er ved %1</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>You drop</source>
-        <translation type="unfinished"></translation>
+        <translation>Du slipper</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+31" />
         <source>Your opponent sent a move that is not legal. The game was stopped.</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander sendte et træk, der ikke er lovligt. Spillet blev stoppet.</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>%1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: %2</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+18" />
         <source>%1 doubles to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 fordobler til %2</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 doubles to %2. Take and play on for %2 points, or drop and lose %3?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 fordobler til %2. Tag og spil videre for %2 point, eller tab og tab %3?</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+17" />
         <source>%1 takes, the cube is at %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tager, terningen er på %2</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>%1 drops</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 falder</translation>
     </message>
     <message>
-        <location line="+45"/>
+        <location line="+45" />
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Du vandt!</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>You lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Du tabte</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet er slut</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>No game</source>
-        <translation type="unfinished"></translation>
+        <translation>Intet spil</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+29" />
         <source>Resign this match?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vil du opgive denne kamp?</translation>
     </message>
     <message>
-        <location line="+6"/>
-        <location line="+15"/>
+        <location line="+6" />
+        <location line="+15" />
         <source>You resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Du sagde op</translation>
     </message>
     <message>
-        <location line="-9"/>
+        <location line="-9" />
         <source>Leaving now resigns the match. Leave anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>At forlade nu afgiver kampen. Gå alligevel?</translation>
     </message>
 </context>
 <context>
     <name>BackgammonResultDialog</name>
     <message>
-        <location filename="../backgammon/gui/BackgammonResultDialog.ui" line="+20"/>
+        <location filename="../backgammon/gui/BackgammonResultDialog.ui" line="+20" />
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet er slut</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+72" />
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Close this message and look at the board</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk denne besked og se på tavlen</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Close game</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk spil</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Close the game window</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk spilvinduet</translation>
     </message>
 </context>
 <context>
     <name>BackgammonService</name>
     <message>
-        <location filename="../backgammon/services/BackgammonService.cpp" line="-265"/>
+        <location filename="../backgammon/services/BackgammonService.cpp" line="-265" />
         <source>The tunnel service is not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunneltjenesten er ikke tilgængelig.</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Could not open a tunnel to this identity (error %1).</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke åbne en tunnel til denne identitet (fejl %1).</translation>
     </message>
     <message>
-        <location line="+403"/>
+        <location line="+403" />
         <source>Invitation: connecting</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitation: forbinder</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Invitation sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitation sendt</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Invitation received</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitation modtaget</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Starting</source>
-        <translation type="unfinished"></translation>
+        <translation>Starter</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Playing, reconnecting</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller, genopretter forbindelsen</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Playing, game %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller, spil %1</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Match over</source>
-        <translation type="unfinished"></translation>
+        <translation>Match overstået</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Idle (kept for a rematch)</source>
-        <translation type="unfinished"></translation>
+        <translation>Inaktiv (beholdt til en omkamp)</translation>
     </message>
 </context>
 <context>
     <name>BackgammonSettingsDialog</name>
     <message>
-        <location filename="../backgammon/gui/BackgammonSettingsDialog.ui" line="+20"/>
+        <location filename="../backgammon/gui/BackgammonSettingsDialog.ui" line="+20" />
         <source>Backgammon Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-indstillinger</translation>
     </message>
 </context>
 <context>
     <name>BackgammonSettingsWidget</name>
     <message>
-        <location filename="../backgammon/gui/BackgammonSettingsWidget.ui" line="+39"/>
-        <location line="+33"/>
+        <location filename="../backgammon/gui/BackgammonSettingsWidget.ui" line="+39" />
+        <location line="+33" />
         <source>General</source>
-        <translation type="unfinished"></translation>
+        <translation>Generelt</translation>
     </message>
     <message>
-        <location line="-28"/>
-        <location line="+97"/>
-        <location line="+7"/>
+        <location line="-28" />
+        <location line="+97" />
+        <location line="+7" />
         <source>Board</source>
-        <translation type="unfinished"></translation>
+        <translation>bestyrelse</translation>
     </message>
     <message>
-        <location line="-99"/>
-        <location line="+188"/>
+        <location line="-99" />
+        <location line="+188" />
         <source>Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Lyde</translation>
     </message>
     <message>
-        <location line="-183"/>
-        <location line="+272"/>
-        <location line="+7"/>
+        <location line="-183" />
+        <location line="+272" />
+        <location line="+7" />
         <source>Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>Debug</translation>
     </message>
     <message>
-        <location line="-254"/>
+        <location line="-254" />
         <source>Invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationer</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Open the game window when an invitation arrives</source>
-        <translation type="unfinished"></translation>
+        <translation>Åbn spilvinduet, når der kommer en invitation</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <source>When off, invitations wait in &quot;Your games&quot; on the Backgammon page</source>
-        <translation type="unfinished"></translation>
+        <location line="+3" />
+        <source>When off, invitations wait in "Your games" on the Backgammon page</source>
+        <translation>Når den er slået fra, venter invitationer i "Dine spil" på Backgammon-siden</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Only accept invitations from my contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter kun invitationer fra mine kontakter</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Invitations from identities that are not in your contacts are ignored. Banned identities are always ignored.</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationer fra identiteter, der ikke er i dine kontakter, ignoreres. Forbudte identiteter ignoreres altid.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Show a toaster for new invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis en brødrister til nye invitationer</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+51" />
         <source>Colours:</source>
-        <translation type="unfinished"></translation>
+        <translation>Farver:</translation>
     </message>
     <message>
-        <location line="+32"/>
-        <source>Game window background in the board&apos;s colours</source>
-        <translation type="unfinished"></translation>
+        <location line="+32" />
+        <source>Game window background in the board's colours</source>
+        <translation>Spilvinduesbaggrund i brættets farver</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Fill the game window around the board with a colour that suits the board: green for the wooden boards, dark red for Marrakesh, ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Fyld spilvinduet omkring brættet med en farve, der passer til brættet: grøn til træpladerne, mørkerød til Marrakesh, ...</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Open games change colour right away.</source>
-        <translation type="unfinished"></translation>
+        <translation>Åbne spil skifter farve med det samme.</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+46" />
         <source>Play sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Afspil lyde</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Volume:</source>
-        <translation type="unfinished"></translation>
+        <translation>Volumen:</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+38" />
         <source>Play a sound when (double-click an entry to hear it):</source>
-        <translation type="unfinished"></translation>
+        <translation>Afspil en lyd, når (dobbeltklik på en post for at høre den):</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <source>No sound plays while RetroShare&apos;s sounds are muted.</source>
-        <translation type="unfinished"></translation>
+        <location line="+10" />
+        <source>No sound plays while RetroShare's sounds are muted.</source>
+        <translation>Der afspilles ingen lyd, mens RetroShares lyde er slået fra.</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+36" />
         <source>Log tunnel activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Logtunnelaktivitet</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Tunnel requests, status changes, packets sent and received, reconnections and closed tunnels (backgammon_tunnels.log)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnelanmodninger, statusændringer, pakker sendt og modtaget, genforbindelser og lukkede tunneler (backgammon_tunnels.log)</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Log game activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Log spilaktivitet</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Invitations (also the ones refused, and why), match start and end, dice, turns and doubles (backgammon_activity.log)</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationer (også dem, der blev afvist, og hvorfor), kampstart og -slut, terninger, vendinger og doubler (backgammon_activity.log)</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+22" />
         <source>Debug window…</source>
-        <translation type="unfinished"></translation>
+        <translation>Fejlfindingsvindue...</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Open the RetroChess debug window: Backgammon packets, tunnels and matches next to the chess ones. Works without logging.</source>
-        <translation type="unfinished"></translation>
+        <translation>Åbn RetroChess-fejlretningsvinduet: Backgammon-pakker, tunneller og kampe ved siden af skakken. Virker uden logning.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Open log folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Åbn log mappe</translation>
     </message>
     <message>
-        <location filename="../backgammon/gui/BackgammonSettingsWidget.cpp" line="+113"/>
+        <location filename="../backgammon/gui/BackgammonSettingsWidget.cpp" line="+113" />
         <source>Logs are written to the console only.</source>
-        <translation type="unfinished"></translation>
+        <translation>Logs skrives kun til konsollen.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Log files are written to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Logfiler skrives til %1</translation>
     </message>
     <message>
-        <location line="+12"/>
-        <location line="+35"/>
+        <location line="+12" />
+        <location line="+35" />
         <source>%1%</source>
-        <translation type="unfinished"></translation>
+        <translation>%1%</translation>
     </message>
 </context>
 <context>
     <name>BackgammonSounds</name>
     <message>
-        <location filename="../backgammon/gui/BackgammonSounds.cpp" line="+42"/>
+        <location filename="../backgammon/gui/BackgammonSounds.cpp" line="+42" />
         <source>Invitation received</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitation modtaget</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Match starts</source>
-        <translation type="unfinished"></translation>
+        <translation>Kampen starter</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Invitation declined or opponent left</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationen afvist eller modstanderen forlod</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Dice rolled</source>
-        <translation type="unfinished"></translation>
+        <translation>Terninger rullet</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>You move a checker</source>
-        <translation type="unfinished"></translation>
+        <translation>Du flytter en brik</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Opponent plays a turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstanderen spiller en tur</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>No legal move (dance)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen lovlig bevægelse (dans)</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Resignation</source>
-        <translation type="unfinished"></translation>
+        <translation>Resignation</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Game won</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet vundet</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Game lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil tabt</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Match won</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamp vundet</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Match lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamp tabt</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Double offered</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobbelt tilbudt</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Double taken</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobbelt taget</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Double dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobbelt faldet</translation>
     </message>
 </context>
 <context>
     <name>BackgammonToaster</name>
     <message>
-        <location filename="../backgammon/gui/toaster/BackgammonToaster.ui" line="+177"/>
-        <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="+45"/>
+        <location filename="../backgammon/gui/toaster/BackgammonToaster.ui" line="+177" />
+        <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="+45" />
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter</translation>
     </message>
     <message>
-        <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="-8"/>
+        <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="-8" />
         <source>Backgammon invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon invitation</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Long Nardy</source>
-        <translation type="unfinished"></translation>
+        <translation>Lange Nardy</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 invites you to play %2 to %3.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 inviterer dig til at spille %2 til %3.</translation>
     </message>
     <message numerus="yes">
-        <location line="+2"/>
+        <location line="+2" />
         <source>%n point(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation><numerusform>%n point</numerusform><numerusform>%n point</numerusform></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Someone invites you to play Backgammon.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nogen inviterer dig til at spille Backgammon.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Close preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk forhåndsvisning</translation>
     </message>
 </context>
 <context>
     <name>BackgammonToasterNotify</name>
     <message>
-        <location filename="../backgammon/gui/toaster/BackgammonToasterNotify.cpp" line="+46"/>
+        <location filename="../backgammon/gui/toaster/BackgammonToasterNotify.cpp" line="+46" />
         <source>Backgammon invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon invitationer</translation>
     </message>
 </context>
 <context>
     <name>BoardWidget</name>
     <message>
-        <location filename="../backgammon/gui/BoardWidget.cpp" line="+402"/>
-        <location line="+567"/>
+        <location filename="../backgammon/gui/BoardWidget.cpp" line="+402" />
+        <location line="+567" />
         <source>Double</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobbelt</translation>
     </message>
     <message>
-        <location line="-561"/>
+        <location line="-561" />
         <source>You can double before rolling when the cube is in the middle or yours (not in the Crawford game).</source>
-        <translation type="unfinished"></translation>
+        <translation>Du kan fordoble, før du ruller, når terningen er i midten eller din (ikke i Crawford-spillet).</translation>
     </message>
     <message>
-        <location line="+556"/>
+        <location line="+556" />
         <source>Roll</source>
-        <translation type="unfinished"></translation>
+        <translation>Rul</translation>
     </message>
 </context>
 <context>
     <name>ChessDebugWidget</name>
     <message>
-        <location filename="../gui/ChessDebugWidget.cpp" line="+48"/>
+        <location filename="../gui/ChessDebugWidget.cpp" line="+48" />
         <source>RetroChess Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess Debug</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>FEN position</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN position</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Copy FEN</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopier FEN</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Copy report</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopiér rapport</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Save report</source>
-        <translation type="unfinished"></translation>
+        <translation>Gem rapport</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+21" />
         <source>Save chess debug report</source>
-        <translation type="unfinished"></translation>
+        <translation>Gem skak-fejlretningsrapport</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Text files (*.txt)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstfiler (*.txt)</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Save failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Gem mislykkedes</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+31" />
         <source>Position hash: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Positions-hash: %1</translation>
     </message>
 </context>
 <context>
     <name>ChessGameReviewDialog</name>
     <message>
-        <location filename="../gui/ChessGameReviewDialog.cpp" line="+85"/>
+        <location filename="../gui/ChessGameReviewDialog.cpp" line="+85" />
         <source>Review: %1 vs %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Anmeldelse: %1 vs %2</translation>
     </message>
     <message>
-        <location line="+108"/>
+        <location line="+108" />
         <source>White: %1
 Black: %2
 Result: %3
 %4</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid: %1
+Sort: %2
+Resultat: %3
+%4</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>#</source>
-        <translation type="unfinished"></translation>
+        <translation>#</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Sort</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+81" />
         <source>First position</source>
-        <translation type="unfinished"></translation>
+        <translation>Første position</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Previous move</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidligere træk</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+94"/>
+        <location line="+1" />
+        <location line="+94" />
         <source>Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil</translation>
     </message>
     <message>
-        <location line="-93"/>
+        <location line="-93" />
         <source>Next move</source>
-        <translation type="unfinished"></translation>
+        <translation>Næste træk</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Last position</source>
-        <translation type="unfinished"></translation>
+        <translation>Sidste stilling</translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+92" />
         <source>Pause</source>
-        <translation type="unfinished"></translation>
+        <translation>Pause</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+63" />
         <source>Checkmate</source>
-        <translation type="unfinished"></translation>
+        <translation>Skakmat</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Resigneret</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Time out</source>
-        <translation type="unfinished"></translation>
+        <translation>Time-out</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Abandoned</source>
-        <translation type="unfinished"></translation>
+        <translation>Forladt</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Defeat</source>
-        <translation type="unfinished"></translation>
+        <translation>nederlag</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+69" />
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort ved dødvande opstår, når den spiller, hvis tur det er, ikke har nogen lovlige træk, men deres konge er ikke i skak.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Stalemate (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>dødvande (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort ved gentagelse opstår, når den samme position optræder tre gange i spillet med den samme spiller til at flytte og de samme mulige træk.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by repetition (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn ved gentagelse (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Et træk efter 50-træks reglen sker, når der ikke er foretaget en capture, og ingen bonde er blevet flyttet i de sidste 50 træk.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by 50-move rule (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter 50-træks regel (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort sker, når ingen af spillerne har tilstrækkeligt materiale til at matte modstanderens konge.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by insufficient material (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter utilstrækkeligt materiale (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lodtrækning aftalt efter gensidig aftale mellem begge spillere.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by agreement (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter aftale (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>The game ended in a draw.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kampen endte uafgjort.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort (½)</translation>
     </message>
     <message>
-        <location line="+34"/>
+        <location line="+34" />
         <source>Winner</source>
-        <translation type="unfinished"></translation>
+        <translation>Vinder</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Game ended</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet sluttede</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+17" />
         <source>Position %1 of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Position %1 af %2</translation>
     </message>
 </context>
 <context>
     <name>ChessGameSetupDialog</name>
     <message>
-        <location filename="../gui/ChessGameSetupDialog.cpp" line="+60"/>
-        <location line="+8"/>
+        <location filename="../gui/ChessGameSetupDialog.cpp" line="+60" />
+        <location line="+8" />
         <source>Game Setup</source>
-        <translation type="unfinished"></translation>
+        <translation>Spilopsætning</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+12" />
         <source>Unlimited</source>
-        <translation type="unfinished"></translation>
+        <translation>Ubegrænset</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Real time</source>
-        <translation type="unfinished"></translation>
+        <translation>Realtid</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Your side</source>
-        <translation type="unfinished"></translation>
+        <translation>Din side</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Sort</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Random side</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilfældig side</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+27" />
         <source>Create lobby game</source>
-        <translation type="unfinished"></translation>
+        <translation>Opret lobbyspil</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+28" />
         <source>Take all the time you need</source>
-        <translation type="unfinished"></translation>
+        <translation>Tag al den tid, du har brug for</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+21" />
         <source>Minutes per side</source>
-        <translation type="unfinished"></translation>
+        <translation>Minutter pr side</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+27" />
         <source>Increment in seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>Forøgelse på sekunder</translation>
     </message>
 </context>
 <context>
     <name>ChessSpectatorsWidget</name>
     <message>
-        <location filename="../gui/ChessSpectatorsWidget.cpp" line="+36"/>
+        <location filename="../gui/ChessSpectatorsWidget.cpp" line="+36" />
         <source>Nobody is watching through you.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen ser igennem dig.</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Show spectators connected through you. Viewers connected through your opponent are not included.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis tilskuere forbundet gennem dig. Seere forbundet via din modstander er ikke inkluderet.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Watching your game</source>
-        <translation type="unfinished"></translation>
+        <translation>Ser dit spil</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Spectators connected through you</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilskuere forbundet gennem dig</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Watchers</source>
-        <translation type="unfinished"></translation>
+        <translation>Iagttagere</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+28" />
         <source>Watching: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ser: %1</translation>
     </message>
 </context>
 <context>
     <name>ChessToaster</name>
     <message>
-        <location filename="../gui/toaster/ChessToaster.ui" line="+177"/>
+        <location filename="../gui/toaster/ChessToaster.ui" line="+177" />
         <source>Accept Chess invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter skak-invitationen</translation>
     </message>
     <message>
-        <location filename="../gui/toaster/ChessToaster.cpp" line="+34"/>
+        <location filename="../gui/toaster/ChessToaster.cpp" line="+34" />
         <source>A contact</source>
-        <translation type="unfinished"></translation>
+        <translation>En kontakt</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+15" />
         <source>An identity</source>
-        <translation type="unfinished"></translation>
+        <translation>En identitet</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Player wants to join</source>
-        <translation type="unfinished"></translation>
+        <translation>Spilleren ønsker at være med</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>%1 wants to join your unlimited game.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ønsker at deltage i dit ubegrænsede spil.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 wants to join your %2 game.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ønsker at deltage i dit %2 spil.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Accept player</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter spiller</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location line="+4"/>
-        <location line="+16"/>
+        <location line="+0" />
+        <location line="+4" />
+        <location line="+16" />
         <source>Close preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk forhåndsvisning</translation>
     </message>
     <message>
-        <location line="-18"/>
+        <location line="-18" />
         <source>Chess challenge</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak udfordring</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 offers a %2 game.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 tilbyder et %2 spil.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Accept challenge</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter udfordring</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>Chess invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak invitation</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 is inviting you to play chess.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 inviterer dig til at spille skak.</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Accept chess invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter skak-invitationen</translation>
     </message>
 </context>
 <context>
     <name>FourConnect</name>
     <message>
-        <location filename="../4connect/FourConnect.cpp" line="+264"/>
-        <location line="+54"/>
+        <location filename="../4connect/FourConnect.cpp" line="+264" />
+        <location line="+54" />
         <source>Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbind fire</translation>
     </message>
     <message>
-        <location line="-36"/>
+        <location line="-36" />
         <source>Opponent · Yellow</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstander · Gul</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Opponent · Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstander · Rød</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>You · Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Du · Rød</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>You · Yellow</source>
-        <translation type="unfinished"></translation>
+        <translation>Du · Gul</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+19" />
         <source>Resign this game?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vil du sige op med dette spil?</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Leaving now resigns the game. Leave anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>At forlade nu opgiver spillet. Gå alligevel?</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+17" />
         <source>You resigned.</source>
-        <translation type="unfinished"></translation>
+        <translation>Du sagde op.</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Afslå</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Resign</source>
-        <translation type="unfinished"></translation>
+        <translation>Sig op</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Row %1, column %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Række %1, kolonne %2</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Connecting to opponent…</source>
-        <translation type="unfinished"></translation>
+        <translation>Opretter forbindelse til modstander...</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Waiting for your opponent to accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Venter på, at din modstander accepterer</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Invited you to play Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviterede dig til at spille Connect Four</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Confirming game start…</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekræfter spilstart...</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Your turn — choose a column</source>
-        <translation type="unfinished"></translation>
+        <translation>Din tur - vælg en kolonne</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Opponent’s turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstanderens tur</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Connection lost — reconnecting…</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbindelse mistet — genopretter forbindelse...</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+30" />
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Du vandt!</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>You lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Du tabte</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+14" />
         <source>Connect Four — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbind fire — %1</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+33" />
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet er slut</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+21" />
         <source>%1. Col %2, %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1. Col %2, %3</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Four in a row — well played.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fire i træk - godt spillet.</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Your opponent connected four.</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander tilsluttede fire.</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>The board is full.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bestyrelsen er fuld.</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+17" />
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter</translation>
     </message>
 </context>
 <context>
     <name>FourResultDialog</name>
     <message>
-        <location filename="../4connect/FourResultDialog.ui" line="+20"/>
-        <location line="+47"/>
+        <location filename="../4connect/FourResultDialog.ui" line="+20" />
+        <location line="+47" />
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet er slut</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+31" />
         <source>Close game</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk spil</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Omkamp</translation>
     </message>
 </context>
 <context>
     <name>NEMainpage</name>
     <message>
-        <location filename="../gui/NEMainpage.ui" line="+14"/>
+        <location filename="../gui/NEMainpage.ui" line="+14" />
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Form</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="+70" />
         <source>RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
-        <location line="+44"/>
-        <location filename="../gui/NEMainpage.cpp" line="+1300"/>
+        <location line="+44" />
+        <location filename="../gui/NEMainpage.cpp" line="+1300" />
         <source>Chess Room</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak værelse</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+26" />
         <source>font-size: 18pt; font-weight: bold;</source>
-        <translation type="unfinished"></translation>
+        <translation>skriftstørrelse: 18pt; font-weight: fed;</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Official RetroChess Room</source>
-        <translation type="unfinished"></translation>
+        <translation>Officielt RetroChess Room</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Meet RetroChess players and arrange games in the official RetroShare chat room.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mød RetroChess-spillere og arrangere spil i det officielle RetroShare-chatrum.</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>Searching for the official room…</source>
-        <translation type="unfinished"></translation>
+        <translation>Søger efter det officielle rum...</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location line="+337"/>
-        <location filename="../gui/NEMainpage.cpp" line="-1020"/>
+        <location line="+46" />
+        <location line="+337" />
+        <location filename="../gui/NEMainpage.cpp" line="-1020" />
         <source>Players</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillere</translation>
     </message>
     <message>
-        <location line="-315"/>
+        <location line="-315" />
         <source>Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontaktpersoner</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Search contacts...</source>
-        <translation type="unfinished"></translation>
+        <translation>Søg kontakter...</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Show only online players&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Vis kun online spillere&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+26" />
         <source>Add Chess player</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilføj skakspiller</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>+</source>
-        <translation type="unfinished"></translation>
+        <translation>+</translation>
     </message>
     <message>
-        <location line="+43"/>
-        <location line="+133"/>
+        <location line="+43" />
+        <location line="+133" />
         <source>Player</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller</translation>
     </message>
     <message>
-        <location line="-128"/>
-        <location line="+133"/>
+        <location line="-128" />
+        <location line="+133" />
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
-        <location line="-128"/>
-        <location line="+158"/>
-        <location filename="../gui/NEMainpage.cpp" line="+2180"/>
+        <location line="-128" />
+        <location line="+158" />
+        <location filename="../gui/NEMainpage.cpp" line="+2180" />
         <source>Last seen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sidst set</translation>
     </message>
     <message>
-        <location line="-149"/>
+        <location line="-149" />
         <source>Available players</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilgængelige spillere</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Open Game Setup to create a lobby game seek</source>
-        <translation type="unfinished"></translation>
+        <translation>Åbn Game Setup for at oprette en lobby-spilsøgning</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../gui/NEMainpage.cpp" line="-679"/>
-        <location line="+1003"/>
+        <location line="+3" />
+        <location filename="../gui/NEMainpage.cpp" line="-679" />
+        <location line="+1003" />
         <source>Create game</source>
-        <translation type="unfinished"></translation>
+        <translation>Opret spil</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+30" />
         <source>Tell other chess players that you are not available for a new game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fortæl andre skakspillere, at du ikke er tilgængelig for et nyt spil.</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../gui/NEMainpage.cpp" line="-2161"/>
+        <location line="+3" />
+        <location filename="../gui/NEMainpage.cpp" line="-2161" />
         <source>Busy</source>
-        <translation type="unfinished"></translation>
+        <translation>Optaget</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Chess and Backgammon settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Indstillinger for skak og backgammon</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Indstillinger</translation>
     </message>
     <message>
-        <location line="+59"/>
-        <location filename="../gui/NEMainpage.cpp" line="-343"/>
+        <location line="+59" />
+        <location filename="../gui/NEMainpage.cpp" line="-343" />
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Handling</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tid</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>tilstand</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Rating</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømmelse</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>RD</source>
-        <translation type="unfinished"></translation>
+        <translation>RD</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitation</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../gui/NEMainpage.cpp" line="+581"/>
+        <location line="+5" />
+        <location filename="../gui/NEMainpage.cpp" line="+581" />
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Afvis</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+20" />
         <source>Active Games</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktive spil</translation>
     </message>
     <message>
-        <location line="+29"/>
-        <location filename="../gui/NEMainpage.cpp" line="-581"/>
+        <location line="+29" />
+        <location filename="../gui/NEMainpage.cpp" line="-581" />
         <source>Game ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil ID</translation>
     </message>
     <message>
-        <location line="+174"/>
+        <location line="+174" />
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+29" />
         <source>Game History</source>
-        <translation type="unfinished"></translation>
+        <translation>Spilhistorie</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Saved games will appear here for replay and analysis.</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemte spil vises her til genafspilning og analyse.</translation>
     </message>
     <message>
-        <location line="+23"/>
-        <location line="+56"/>
-        <location filename="../gui/NEMainpage.cpp" line="+241"/>
-        <location line="+1391"/>
+        <location line="+23" />
+        <location line="+56" />
+        <location filename="../gui/NEMainpage.cpp" line="+241" />
+        <location line="+1391" />
         <source>Review</source>
-        <translation type="unfinished"></translation>
+        <translation>Gennemgå</translation>
     </message>
     <message>
-        <location line="-49"/>
-        <location filename="../gui/NEMainpage.cpp" line="-1389"/>
+        <location line="-49" />
+        <location filename="../gui/NEMainpage.cpp" line="-1389" />
         <source>Export PGN</source>
-        <translation type="unfinished"></translation>
+        <translation>Eksporter PGN</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location filename="../gui/NEMainpage.cpp" line="+5"/>
+        <location line="+7" />
+        <location filename="../gui/NEMainpage.cpp" line="+5" />
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Slet</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+22" />
         <source>Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Dato</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Sort</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Result</source>
-        <translation type="unfinished"></translation>
+        <translation>Resultat</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Moves</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevæger sig</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Leaderboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Leaderboard</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Game:</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil:</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Each game has its own leaderboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvert spil har sit eget leaderboard</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Chess</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location filename="../gui/NEMainpage.cpp" line="+537"/>
-        <location line="+5"/>
+        <location line="+5" />
+        <location filename="../gui/NEMainpage.cpp" line="+537" />
+        <location line="+5" />
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+23" />
         <source>Standard Glicko-2 rating. A game is counted after both players publish the same signed result.</source>
-        <translation type="unfinished"></translation>
+        <translation>Standard Glicko-2 rating. Et spil tælles efter at begge spillere har offentliggjort det samme signerede resultat.</translation>
     </message>
     <message>
-        <location line="+80"/>
+        <location line="+80" />
         <source>Chess settings...</source>
-        <translation type="unfinished"></translation>
+        <translation>Skakindstillinger...</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Board, pieces, sounds, notifications and identities of RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>Board, brikker, lyde, meddelelser og identiteter af RetroChess</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Backgammon settings...</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-indstillinger...</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Board, sounds, invitations and debug settings of Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Board, lyde, invitationer og fejlfindingsindstillinger for Backgammon</translation>
     </message>
     <message>
-        <location filename="../gui/NEMainpage.cpp" line="-818"/>
-        <location line="+880"/>
+        <location filename="../gui/NEMainpage.cpp" line="-818" />
+        <location line="+880" />
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis</translation>
     </message>
     <message>
-        <location line="-879"/>
-        <location line="+2"/>
-        <location line="+43"/>
+        <location line="-879" />
+        <location line="+2" />
+        <location line="+43" />
         <source>Bring this active game window to the front</source>
-        <translation type="unfinished"></translation>
+        <translation>Bring dette aktive spilvindue foran</translation>
     </message>
     <message>
-        <location line="-10"/>
+        <location line="-10" />
         <source>Watch Game</source>
-        <translation type="unfinished"></translation>
+        <translation>Se spil</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+721"/>
-        <location line="+28"/>
-        <location line="+74"/>
+        <location line="+1" />
+        <location line="+721" />
+        <location line="+28" />
+        <location line="+74" />
         <source>Watch this live chess game as a spectator</source>
-        <translation type="unfinished"></translation>
+        <translation>Se dette live skakspil som tilskuer</translation>
     </message>
     <message>
-        <location line="-820"/>
-        <location line="+5"/>
+        <location line="-820" />
+        <location line="+5" />
         <source>Show Game</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis spil</translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+837"/>
-        <location line="+3"/>
+        <location line="-4" />
+        <location line="+837" />
+        <location line="+3" />
         <source>Bring this Backgammon match to the front</source>
-        <translation type="unfinished"></translation>
+        <translation>Bring denne backgammon-kamp frem</translation>
     </message>
     <message>
-        <location line="-771"/>
-        <location line="+371"/>
-        <location line="+25"/>
-        <location line="+10"/>
-        <location line="+107"/>
-        <location line="+1716"/>
-        <location line="+50"/>
+        <location line="-771" />
+        <location line="+371" />
+        <location line="+25" />
+        <location line="+10" />
+        <location line="+107" />
+        <location line="+1716" />
+        <location line="+50" />
         <source>Chess invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak invitation</translation>
     </message>
     <message>
-        <location line="-2279"/>
+        <location line="-2279" />
         <source>Invitation declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitation afvist.</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+165" />
         <source>Delete (%1 games)</source>
-        <translation type="unfinished"></translation>
+        <translation>Slet (%1 spil)</translation>
     </message>
     <message>
-        <location line="+93"/>
+        <location line="+93" />
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukendt</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Open game</source>
-        <translation type="unfinished"></translation>
+        <translation>Åbent spil</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilgængelig</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Playing</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Checking...</source>
-        <translation type="unfinished"></translation>
+        <translation>Tjekker...</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Offline</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+24" />
         <source>Never</source>
-        <translation type="unfinished"></translation>
+        <translation>Aldrig</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+37" />
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Invited to play %1. Click to accept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviteret til at spille %1. Klik for at acceptere.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Invited by player. Click to accept and start the game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviteret af spiller. Klik for at acceptere og starte spillet.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+23" />
         <source>Pending...</source>
-        <translation type="unfinished"></translation>
+        <translation>Afventer...</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Backgammon invitation sent (%1). Click to cancel it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-invitation sendt (%1). Klik for at annullere den.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Click to cancel invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Klik for at annullere invitationen</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+1858"/>
+        <location line="+18" />
+        <location line="+1858" />
         <source>The invitation could not be updated.</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationen kunne ikke opdateres.</translation>
     </message>
     <message>
-        <location line="-1850"/>
+        <location line="-1850" />
         <source>Play</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Accept %1 challenge</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter %1 udfordring</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviter</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+1809"/>
+        <location line="+1" />
+        <location line="+1809" />
         <source>Invite to chess</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviter til skak</translation>
     </message>
     <message>
-        <location line="-1795"/>
+        <location line="-1795" />
         <source>Please select your chess identity in Chess profile before inviting players.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg venligst din skakidentitet i skakprofilen, før du inviterer spillere.</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location line="+1873"/>
+        <location line="+9" />
+        <location line="+1873" />
         <source>The chess invitation could not be sent.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak-invitationen kunne ikke sendes.</translation>
     </message>
     <message>
-        <location line="-1840"/>
+        <location line="-1840" />
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømmelse: %1 (%2, %3 spil)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Provisional</source>
-        <translation type="unfinished"></translation>
+        <translation>Foreløbig</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Rated</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømt</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømmelsesafvigelse: %1 (lavere betyder mere pålidelig)</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>1500</source>
-        <translation type="unfinished"></translation>
+        <translation>1500</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>350</source>
-        <translation type="unfinished"></translation>
+        <translation>350</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Default rating: 1500 (Provisional, no games recorded yet)</source>
-        <translation type="unfinished"></translation>
+        <translation>Standardvurdering: 1500 (Foreløbig, ingen spil optaget endnu)</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Default RD: 350 (Provisional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Standard RD: 350 (foreløbig)</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+98"/>
+        <location line="+5" />
+        <location line="+98" />
         <source>Unlimited</source>
-        <translation type="unfinished"></translation>
+        <translation>Ubegrænset</translation>
     </message>
     <message>
-        <location line="-81"/>
-        <location line="+82"/>
+        <location line="-81" />
+        <location line="+82" />
         <source>Casual</source>
-        <translation type="unfinished"></translation>
+        <translation>Afslappet</translation>
     </message>
     <message>
-        <location line="-77"/>
+        <location line="-77" />
         <source>Sent / received</source>
-        <translation type="unfinished"></translation>
+        <translation>Sendt/modtaget</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Sendt</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Received</source>
-        <translation type="unfinished"></translation>
+        <translation>Modtaget</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Backgammon received</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon modtaget</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Backgammon sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon sendt</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+19" />
         <source>Reject the invitation (chess first, then Backgammon)</source>
-        <translation type="unfinished"></translation>
+        <translation>Afvis invitationen (først skak, derefter backgammon)</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+14" />
         <source>The rejection could not be sent. Please try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Afvisningen kunne ikke sendes. Prøv venligst igen.</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+29" />
         <source>Your open game</source>
-        <translation type="unfinished"></translation>
+        <translation>Dit åbne spil</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Waiting for opponent</source>
-        <translation type="unfinished"></translation>
+        <translation>Venter på modstanderen</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Annuller</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+1618"/>
+        <location line="+1" />
+        <location line="+1618" />
         <source>Cancel game</source>
-        <translation type="unfinished"></translation>
+        <translation>Annuller spillet</translation>
     </message>
     <message>
-        <location line="-1600"/>
+        <location line="-1600" />
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemte skakkontakter beholder alle gemte spillere, inklusive offlinekontakter. Tilgængelige eller inviterede spillere viser spillere klar til et spil og indgående eller udgående invitationer. Højreklik eller dobbeltklik på en spiller for handlinger.</translation>
     </message>
     <message>
-        <location line="+65"/>
+        <location line="+65" />
         <source>Watch</source>
-        <translation type="unfinished"></translation>
+        <translation>Hold øje med</translation>
     </message>
     <message>
-        <location line="+19"/>
-        <location line="+72"/>
+        <location line="+19" />
+        <location line="+72" />
         <source>%1 — %2 (Contact Match)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — %2 (Kontaktmatch)</translation>
     </message>
     <message>
-        <location line="-68"/>
-        <location line="+79"/>
+        <location line="-68" />
+        <location line="+79" />
         <source>Active match between %1 (%2) and %3 (%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktivt match mellem %1 (%2) og %3 (%4)</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-43" />
         <source>%1 — %2 (%3)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — %2 (%3)</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Backgammon match between %1 (%2) and %3 (%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-kamp mellem %1 (%2) og %3 (%4)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Backgammon matches cannot be watched</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon-kampe kan ikke ses</translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+55" />
         <source>White: %1 — Black: %2 (%3)</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid: %1 — Sort: %2 (%3)</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Your Backgammon match: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Din backgammon-kamp: %1</translation>
     </message>
     <message>
-        <location line="+76"/>
-        <location line="+49"/>
+        <location line="+76" />
+        <location line="+49" />
         <source>Connected to the official RetroChess lobby.</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbundet til den officielle RetroChess-lobby.</translation>
     </message>
     <message>
-        <location line="-32"/>
+        <location line="-32" />
         <source>Searching for official lobby 0174BD3E49231CDA…</source>
-        <translation type="unfinished"></translation>
+        <translation>Søger efter officiel lobby 0174BD3E49231CDA...</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+22" />
         <source>A PGP-linked GXS identity is required to join this lobby.</source>
-        <translation type="unfinished"></translation>
+        <translation>En PGP-linket GXS-identitet er påkrævet for at deltage i denne lobby.</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+14" />
         <source>The official lobby was found, but joining failed. Retrying…</source>
-        <translation type="unfinished"></translation>
+        <translation>Den officielle lobby blev fundet, men tilslutningen mislykkedes. Prøver igen...</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>The official lobby could not be opened.</source>
-        <translation type="unfinished"></translation>
+        <translation>Den officielle lobby kunne ikke åbnes.</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+54" />
         <source>FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. Longer matches count more. A match counts after both players exchange matching signed receipts.</source>
-        <translation type="unfinished"></translation>
+        <translation>FIBS-bedømmelser for Backgammon- og Long Nardy-kampe, synkroniseret via GXS-tunneler. Længere kampe tæller mere. En kamp tæller efter at begge spillere har udvekslet matchende underskrevne kvitteringer.</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Standard Glicko-2-klassificeringer synkroniseret via GXS-tunneler. Spil tæller, når begge spillere udveksler matchende underskrevne kvitteringer.</translation>
     </message>
     <message>
-        <location line="+150"/>
-        <location line="+276"/>
+        <location line="+150" />
+        <location line="+276" />
         <source>Waiting for opponent to accept rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Venter på, at modstanderen accepterer omkamp</translation>
     </message>
     <message>
-        <location line="-262"/>
-        <location line="+194"/>
+        <location line="-262" />
+        <location line="+194" />
         <source>Rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Omkamp</translation>
     </message>
     <message>
-        <location line="-194"/>
-        <location line="+194"/>
+        <location line="-194" />
+        <location line="+194" />
         <source>Your opponent requests a rematch. Accept?</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander anmoder om en omkamp. Acceptere?</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+184" />
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Identitetsnavn: %1&lt;br/&gt;Identitets-id: %2</translation>
     </message>
     <message>
-        <location line="+47"/>
+        <location line="+47" />
         <source>Review and replay this game</source>
-        <translation type="unfinished"></translation>
+        <translation>Gennemgå og gentag dette spil</translation>
     </message>
     <message>
-        <location line="+25"/>
+        <location line="+25" />
         <source>Double-click a saved game to replay every position.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobbeltklik på et gemt spil for at spille hver position igen.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>No saved games yet. Finished and interrupted games will appear here.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen gemte spil endnu. Færdige og afbrudte spil vises her.</translation>
     </message>
     <message>
-        <location line="+65"/>
-        <location line="+16"/>
+        <location line="+65" />
+        <location line="+16" />
         <source>Export chess game</source>
-        <translation type="unfinished"></translation>
+        <translation>Eksporter skakspil</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-14" />
         <source>Portable Game Notation (*.pgn)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bærbar spilnotation (*.pgn)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+15" />
         <source>The PGN file could not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>PGN-filen kunne ikke gemmes.</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Delete saved game</source>
-        <translation type="unfinished"></translation>
+        <translation>Slet gemt spil</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Delete the saved game between %1 and %2?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vil du slette det gemte spil mellem %1 og %2?</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Delete saved games</source>
-        <translation type="unfinished"></translation>
+        <translation>Slet gemte spil</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Delete the %1 selected saved games?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vil du slette de %1 valgte gemte spil?</translation>
     </message>
     <message>
-        <location line="+247"/>
-        <location line="+374"/>
-        <location line="+8"/>
+        <location line="+247" />
+        <location line="+374" />
+        <location line="+8" />
         <source>Show all chess players</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis alle skakspillere</translation>
     </message>
     <message>
-        <location line="-381"/>
-        <location line="+374"/>
-        <location line="+8"/>
+        <location line="-381" />
+        <location line="+374" />
+        <location line="+8" />
         <source>Show only online chess players</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis kun online skakspillere</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-238" />
         <source>Tree View Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Indstillinger for trævisning</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>Show Header</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis overskrift</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Show column …</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis kolonne...</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+31" />
         <source>Fit Splitter to Columns</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilpas splitter til kolonner</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+68" />
         <source>Cancel invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Annuller invitation</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Accept invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter invitationen</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Decline invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Afslå invitation</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Start private chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Start privat chat</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Remove chess contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Fjern skakkontakt</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Save chess contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Gem skakkontakt</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+24" />
         <source>Private chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Privat chat</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Please select or create an identity before starting a private chat.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg eller opret en identitet, før du starter en privat chat.</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Decryption failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dekryptering mislykkedes.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Signature mismatch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Signatur uoverensstemmelse.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Unknown key.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukendt nøgle.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Unknown hash.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukendt hash.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Unknown error.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukendt fejl.</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Cannot start private chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke starte privat chat</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Private chat could not be initiated: %1 (code %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Privat chat kunne ikke startes: %1 (kode %2)</translation>
     </message>
     <message>
-        <location line="+62"/>
+        <location line="+62" />
         <source>Add Chess Player</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilføj skakspiller</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Select GXS identities to add as chess contacts:</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg GXS-identiteter for at tilføje som skakkontakter:</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+68" />
         <source>Create lobby game</source>
-        <translation type="unfinished"></translation>
+        <translation>Opret lobbyspil</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Please select your chess identity in Chess profile before creating a game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg venligst din skakidentitet i skakprofilen, før du opretter et spil.</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../RetroChessPlugin.cpp" line="+158"/>
+        <location filename="../RetroChessPlugin.cpp" line="+158" />
         <source>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Version %1.%2.%3 (commit %4)&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Version %1.%2.%3 (commit %4)&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;br/&gt; *Bidragydere: Chozabu, Texas-C&lt;br/&gt;</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>&lt;br/&gt;The RetroChess plugin adds RetroChess to the private chat window of RetroShare.&lt;UL&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;br/&gt;RetroChess-pluginnet føjer RetroChess til RetroShares private chatvindue.&lt;UL&gt;</translation>
     </message>
     <message>
-        <location filename="../4connect/FourConnect.cpp" line="+99"/>
+        <location filename="../4connect/FourConnect.cpp" line="+99" />
         <source>Could not send acceptance</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke sende accept</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+12" />
         <source>Game start timed out</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet startede timeout</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Could not send move</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke sende flytningen</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Could not send invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationen kunne ikke sendes</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbind fire</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Could not open tunnel (error %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke åbne tunnelen (fejl %1)</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+17" />
         <source>Invitation expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Invitationen er udløbet</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+38" />
         <source>Connection to opponent lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbindelse til modstander mistet</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Opponent disconnected</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstander afbrudt</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+38" />
         <source>Your opponent resigned.</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander trak sig.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Your opponent left the game.</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander forlod spillet.</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Opponent left the match</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstanderen forlod kampen</translation>
     </message>
     <message>
-        <location line="+25"/>
+        <location line="+25" />
         <source>Invite to Connect Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviter til Connect Four</translation>
     </message>
     <message>
-        <location filename="../backgammon/RetroChessBackgammon.cpp" line="+70"/>
-        <location line="+89"/>
+        <location filename="../backgammon/RetroChessBackgammon.cpp" line="+70" />
+        <location line="+89" />
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon</translation>
     </message>
     <message>
-        <location line="-88"/>
+        <location line="-88" />
         <source>Could not send the invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke sende invitationen.</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+38" />
         <source>Invite to Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviter til backgammon</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Invite to Backgammon (use the Backgammon plugin)</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviter til Backgammon (brug Backgammon plugin)</translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+49" />
         <source>Long Nardy</source>
-        <translation type="unfinished"></translation>
+        <translation>Lange Nardy</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>%1, 1 point</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, 1 point</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1, %2 points</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 point</translation>
     </message>
     <message>
-        <location line="+113"/>
+        <location line="+113" />
         <source>You</source>
-        <translation type="unfinished"></translation>
+        <translation>Dig</translation>
     </message>
     <message>
-        <location filename="../gui/RetroChessDebugDialog.cpp" line="+104"/>
+        <location filename="../gui/RetroChessDebugDialog.cpp" line="+104" />
         <source>In</source>
-        <translation type="unfinished"></translation>
+        <translation>I</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Out</source>
-        <translation type="unfinished"></translation>
+        <translation>Ud</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Droppet</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Tunnel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnel</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Note</source>
-        <translation type="unfinished"></translation>
+        <translation>Bemærk</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukendt</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Down – looking for a route</source>
-        <translation type="unfinished"></translation>
+        <translation>Ned – leder efter en rute</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Can talk</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan tale</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Remotely closed</source>
-        <translation type="unfinished"></translation>
+        <translation>Fjernlukket</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Unknown (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukendt (%1)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>never</source>
-        <translation type="unfinished"></translation>
+        <translation>aldrig</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 s</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 s</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 min</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 min</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 h</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 t</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>%1 days</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 dage</translation>
     </message>
     <message>
-        <location filename="../gui/ChessPosition.cpp" line="+85"/>
+        <location filename="../gui/ChessPosition.cpp" line="+85" />
         <source>FEN must contain six fields</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN skal indeholde seks felter</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>FEN must contain eight ranks</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN skal indeholde otte rækker</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>FEN contains an invalid piece or rank</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN indeholder en ugyldig brik eller rang</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Every FEN rank must contain eight squares</source>
-        <translation type="unfinished"></translation>
+        <translation>Hver FEN-rang skal indeholde otte felter</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>FEN must contain one king of each colour</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN skal indeholde en konge af hver farve</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Invalid side-to-move field</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldigt side-til-flyt-felt</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Invalid castling rights</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldige rokaderettigheder</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Invalid en-passant square</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldig en-passant firkant</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Invalid FEN move counters</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldige FEN-bevægelsestællere</translation>
     </message>
     <message>
-        <location line="+101"/>
+        <location line="+101" />
         <source>Move contains an invalid square</source>
-        <translation type="unfinished"></translation>
+        <translation>Flyt indeholder en ugyldig firkant</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Source square is empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Kildefirkanten er tom</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Wrong side to move</source>
-        <translation type="unfinished"></translation>
+        <translation>Forkert side at flytte</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Destination contains a friendly piece</source>
-        <translation type="unfinished"></translation>
+        <translation>Destination indeholder et venligt stykke</translation>
     </message>
     <message>
-        <location line="+43"/>
+        <location line="+43" />
         <source>Piece cannot legally reach the destination</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykket kan ikke lovligt nå destinationen</translation>
     </message>
     <message>
-        <location line="+47"/>
+        <location line="+47" />
         <source>Move leaves the king in check</source>
-        <translation type="unfinished"></translation>
+        <translation>Move efterlader kongen i skak</translation>
     </message>
     <message>
-        <location filename="../gui/RetroChessSettings.cpp" line="+225"/>
+        <location filename="../gui/RetroChessSettings.cpp" line="+225" />
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standard</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Brown</source>
-        <translation type="unfinished"></translation>
+        <translation>Brun</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Green</source>
-        <translation type="unfinished"></translation>
+        <translation>Grøn</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Sky</source>
-        <translation type="unfinished"></translation>
+        <translation>Himmel</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Blue</source>
-        <translation type="unfinished"></translation>
+        <translation>Blå</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Dark blue</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørkeblå</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Checkers</source>
-        <translation type="unfinished"></translation>
+        <translation>Dam</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Purple</source>
-        <translation type="unfinished"></translation>
+        <translation>Lilla</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Rød</translation>
     </message>
     <message>
-        <location line="+451"/>
+        <location line="+451" />
         <source>Preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Forhåndsvisning</translation>
     </message>
 </context>
 <context>
     <name>RetroChessBackgammon</name>
     <message>
-        <location filename="../backgammon/RetroChessBackgammon.cpp" line="-160"/>
+        <location filename="../backgammon/RetroChessBackgammon.cpp" line="-160" />
         <source>Backgammon, 1 point</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 1 point</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Backgammon, 3 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 3 point</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Backgammon, 5 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 5 point</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Backgammon, 7 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Backgammon, 7 point</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Long Nardy, 1 point</source>
-        <translation type="unfinished"></translation>
+        <translation>Long Nardy, 1 point</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Long Nardy, 3 points</source>
-        <translation type="unfinished"></translation>
+        <translation>Long Nardy, 3 point</translation>
     </message>
 </context>
 <context>
     <name>RetroChessChatWidgetHolder</name>
     <message>
-        <location filename="../gui/RetroChessChatWidgetHolder.cpp" line="+93"/>
+        <location filename="../gui/RetroChessChatWidgetHolder.cpp" line="+93" />
         <source>Invite to Chess</source>
-        <translation type="unfinished"></translation>
+        <translation>Inviter til skak</translation>
     </message>
     <message>
-        <location line="+81"/>
-        <location line="+18"/>
-        <location line="+89"/>
-        <location line="+53"/>
-        <location line="+50"/>
-        <location line="+98"/>
+        <location line="+81" />
+        <location line="+18" />
+        <location line="+89" />
+        <location line="+53" />
+        <location line="+50" />
+        <location line="+98" />
         <source>Chess Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak status</translation>
     </message>
     <message>
-        <location line="-307"/>
-        <location line="+160"/>
+        <location line="-307" />
+        <location line="+160" />
         <source>%1 is currently busy and cannot accept a chess invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 er i øjeblikket optaget og kan ikke acceptere en skak-invitation.</translation>
     </message>
     <message>
-        <location line="-142"/>
+        <location line="-142" />
         <source>%1 inviting you to start Chess. Do you want to accept or decline the invitation?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 inviterer dig til at starte skak. Vil du acceptere eller afslå invitationen?</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+1"/>
+        <location line="+1" />
+        <location line="+1" />
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter</translation>
     </message>
     <message>
-        <location line="+87"/>
+        <location line="+87" />
         <source>%1 is inviting you to play chess. Do you want to accept?
 </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 inviterer dig til at spille skak. Vil du acceptere?
+</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+1"/>
+        <location line="+3" />
+        <location line="+1" />
         <source>Accept chess invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Accepter skak-invitationen</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+61" />
         <source>RetroChess invitation is being prepared...</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess invitation er ved at blive udarbejdet...</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+10"/>
-        <location line="+6"/>
-        <location line="+90"/>
+        <location line="+3" />
+        <location line="+10" />
+        <location line="+6" />
+        <location line="+90" />
         <source>RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
-        <location line="-104"/>
+        <location line="-104" />
         <source>Chess invite could not be sent. Please wait for the connection and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak-invitationen kunne ikke sendes. Vent venligst på forbindelsen, og prøv igen.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Chess invite queued for %1 — will send when connection is ready.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak-invitation i kø for %1 — sendes, når forbindelsen er klar.</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Chess invite queued — connecting to contact, will send automatically...</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak-invitation i kø — opretter forbindelse til kontakt, sender automatisk...</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <source>You&apos;re now inviting %1 to play Chess</source>
-        <translation type="unfinished"></translation>
+        <location line="+17" />
+        <source>You're now inviting %1 to play Chess</source>
+        <translation>Du inviterer nu %1 til at spille skak</translation>
     </message>
     <message>
-        <location line="+74"/>
+        <location line="+74" />
         <source>Connection to chess partner was lost. You can invite them again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbindelsen til skakpartneren gik tabt. Du kan invitere dem igen.</translation>
     </message>
     <message>
-        <location line="+25"/>
+        <location line="+25" />
         <source>%1 left the chess game. The game has ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 forlod skakspillet. Spillet er slut.</translation>
     </message>
 </context>
 <context>
     <name>RetroChessDebugDialog</name>
     <message>
-        <location filename="../gui/RetroChessDebugDialog.ui" line="+14"/>
+        <location filename="../gui/RetroChessDebugDialog.ui" line="+14" />
         <source>RetroChess – Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess – Debug</translation>
     </message>
     <message>
-        <location line="+25"/>
+        <location line="+25" />
         <source>Traffic</source>
-        <translation type="unfinished"></translation>
+        <translation>Trafik</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+26" />
         <source>Filter: name, tunnel, message, note…</source>
-        <translation type="unfinished"></translation>
+        <translation>Filter: navn, tunnel, besked, note...</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Show only one area of RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis kun ét område af RetroChess</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Failed sends, dropped or ignored packets, timeouts, tunnels going down, desynchronizations</source>
-        <translation type="unfinished"></translation>
+        <translation>Mislykkede afsendelser, droppede eller ignorerede pakker, timeouts, tunneler, der går ned, desynkroniseringer</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Only problems</source>
-        <translation type="unfinished"></translation>
+        <translation>Kun problemer</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Stop adding new lines; they are added when you uncheck it</source>
-        <translation type="unfinished"></translation>
+        <translation>Stop med at tilføje nye linjer; de tilføjes, når du fjerner markeringen</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Pause</source>
-        <translation type="unfinished"></translation>
+        <translation>Pause</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+20" />
         <source>Copy the shown lines, e.g. to send them to a developer</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopier de viste linjer, f.eks. at sende dem til en udvikler</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Copy all</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopier alle</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Forget all lines kept so far</source>
-        <translation type="unfinished"></translation>
+        <translation>Glem alle linjer holdt indtil videre</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Clear</source>
-        <translation type="unfinished"></translation>
+        <translation>Ryd</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+22" />
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tid</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>What</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvad</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Area</source>
-        <translation type="unfinished"></translation>
+        <translation>Område</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+78"/>
+        <location line="+5" />
+        <location line="+78" />
         <source>Peer</source>
-        <translation type="unfinished"></translation>
+        <translation>Peer</translation>
     </message>
     <message>
-        <location line="-73"/>
-        <location line="+68"/>
-        <location line="+128"/>
+        <location line="-73" />
+        <location line="+68" />
+        <location line="+128" />
         <source>Tunnel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnel</translation>
     </message>
     <message>
-        <location line="-191"/>
+        <location line="-191" />
         <source>Message</source>
-        <translation type="unfinished"></translation>
+        <translation>Besked</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytes</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Note</source>
-        <translation type="unfinished"></translation>
+        <translation>Bemærk</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Tunnels</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunneler</translation>
     </message>
     <message>
-        <location line="+21"/>
-        <source>GXS tunnels used by RetroChess. &quot;RetroChess&quot; says what the tunnel is used for. &quot;Pending&quot; packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
-        <translation type="unfinished"></translation>
+        <location line="+21" />
+        <source>GXS tunnels used by RetroChess. "RetroChess" says what the tunnel is used for. "Pending" packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
+        <translation>GXS tunneler brugt af RetroChess. "RetroChess" siger, hvad tunnelen bruges til. "Afventende" pakker blev sendt, men de er endnu ikke blevet bekræftet af den anden side. Bytetotaler inkluderer tunnelstyring og andre tjenester, der deler tunnelen.</translation>
     </message>
     <message>
-        <location line="+33"/>
-        <location line="+88"/>
+        <location line="+33" />
+        <location line="+88" />
         <source>Own identity</source>
-        <translation type="unfinished"></translation>
+        <translation>Egen identitet</translation>
     </message>
     <message>
-        <location line="-83"/>
+        <location line="-83" />
         <source>Side</source>
-        <translation type="unfinished"></translation>
+        <translation>Side</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>RetroChess</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Pending</source>
-        <translation type="unfinished"></translation>
+        <translation>Afventer</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Bytes out</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytes ud</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Bytes in</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytes ind</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Contacts &amp;&amp; games</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontakter &amp;&amp; spil</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+21" />
         <source>Every chess contact and every identity RetroChess has a tunnel, game or invitation with. Presence is checked with a probe over the tunnel; after 7 probes in a row without answer the contact is dormant and checked rarely.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hver skakkontakt og enhver identitet RetroChess har en tunnel, et spil eller en invitation med. Tilstedeværelse kontrolleres med en sonde over tunnelen; efter 7 prober i træk uden svar er kontakten i dvale og kontrolleres sjældent.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+23" />
         <source>Contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontakt</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Presence</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilstedeværelse</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Failures</source>
-        <translation type="unfinished"></translation>
+        <translation>Fejl</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Last seen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sidst set</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Next probe</source>
-        <translation type="unfinished"></translation>
+        <translation>Næste sonde</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Reply due</source>
-        <translation type="unfinished"></translation>
+        <translation>Svar forfalder</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Tunnel status</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnelstatus</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktivitet</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+37" />
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk</translation>
     </message>
     <message>
-        <location filename="../gui/RetroChessDebugDialog.cpp" line="+25"/>
+        <location filename="../gui/RetroChessDebugDialog.cpp" line="+25" />
         <source>All areas</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle områder</translation>
     </message>
     <message>
-        <location line="+136"/>
+        <location line="+136" />
         <source>%1 packets in, %2 out, %3 problems</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 pakker ind, %2 ud, %3 problemer</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+38" />
         <source>we opened it</source>
-        <translation type="unfinished"></translation>
+        <translation>vi åbnede den</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>opened by the peer</source>
-        <translation type="unfinished"></translation>
+        <translation>åbnet af jævnaldrende</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+2"/>
+        <location line="+5" />
+        <location line="+2" />
         <source>%1 bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 bytes</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>no GXS tunnels used by RetroChess or Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>ingen GXS-tunneler brugt af RetroChess eller Backgammon</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>tunnel statistics are unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>tunnelstatistikker er ikke tilgængelige</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+51" />
         <source>, dormant</source>
-        <translation type="unfinished"></translation>
+        <translation>, i dvale</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>, waiting for the peer to dial</source>
-        <translation type="unfinished"></translation>
+        <translation>, venter på, at peeren ringer op</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>never</source>
-        <translation type="unfinished"></translation>
+        <translation>aldrig</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>%1 ago</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 siden</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+1"/>
+        <location line="+1" />
+        <location line="+1" />
         <source>in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>i %1</translation>
     </message>
     <message>
-        <location line="-1"/>
+        <location line="-1" />
         <source>now / running</source>
-        <translation type="unfinished"></translation>
+        <translation>nu / kører</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>not a contact</source>
-        <translation type="unfinished"></translation>
+        <translation>ikke en kontakt</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>gone</source>
-        <translation type="unfinished"></translation>
+        <translation>væk</translation>
     </message>
     <message numerus="yes">
-        <location line="+4"/>
+        <location line="+4" />
         <source>, %n not acknowledged</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-        </translation>
+        <translation><numerusform>, %n ikke anerkendt</numerusform><numerusform>, %n ikke anerkendt</numerusform></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+12" />
         <source>no chess contacts, games or invitations, no Backgammon matches</source>
-        <translation type="unfinished"></translation>
+        <translation>ingen skakkontakter, spil eller invitationer, ingen backgammon-kampe</translation>
     </message>
 </context>
 <context>
     <name>RetroChessLeaderboard</name>
     <message>
-        <location filename="../gui/RetroChessLeaderboard.cpp" line="+548"/>
-        <location line="+21"/>
-        <location line="+3"/>
+        <location filename="../gui/RetroChessLeaderboard.cpp" line="+548" />
+        <location line="+21" />
+        <location line="+3" />
         <source>Rating</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømmelse</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <location line="+112"/>
-        <location line="+5"/>
-        <location line="+14"/>
-        <location line="+8"/>
+        <location line="-23" />
+        <location line="+112" />
+        <location line="+5" />
+        <location line="+14" />
+        <location line="+8" />
         <source>Provisional</source>
-        <translation type="unfinished"></translation>
+        <translation>Foreløbig</translation>
     </message>
     <message>
-        <location line="-139"/>
-        <location line="+112"/>
-        <location line="+5"/>
-        <location line="+14"/>
-        <location line="+8"/>
+        <location line="-139" />
+        <location line="+112" />
+        <location line="+5" />
+        <location line="+14" />
+        <location line="+8" />
         <source>Rated</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømt</translation>
     </message>
     <message>
-        <location line="-138"/>
-        <location line="+22"/>
+        <location line="-138" />
+        <location line="+22" />
         <source>RD</source>
-        <translation type="unfinished"></translation>
+        <translation>RD</translation>
     </message>
     <message>
-        <location line="-21"/>
-        <location line="+21"/>
+        <location line="-21" />
+        <location line="+21" />
         <source>Games</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-20" />
         <source>ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>ID:</translation>
     </message>
     <message>
-        <location line="+17"/>
-        <location line="+3"/>
+        <location line="+17" />
+        <location line="+3" />
         <source>#</source>
-        <translation type="unfinished"></translation>
+        <translation>#</translation>
     </message>
     <message>
-        <location line="-3"/>
-        <location line="+3"/>
+        <location line="-3" />
+        <location line="+3" />
         <source>Player</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller</translation>
     </message>
     <message>
-        <location line="-3"/>
+        <location line="-3" />
         <source>Experience</source>
-        <translation type="unfinished"></translation>
+        <translation>Erfaring</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Matches</source>
-        <translation type="unfinished"></translation>
+        <translation>Matcher</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+3"/>
+        <location line="+1" />
+        <location line="+3" />
         <source>W</source>
-        <translation type="unfinished"></translation>
+        <translation>W</translation>
     </message>
     <message>
-        <location line="-3"/>
-        <location line="+3"/>
+        <location line="-3" />
+        <location line="+3" />
         <source>L</source>
-        <translation type="unfinished"></translation>
+        <translation>L</translation>
     </message>
     <message>
-        <location line="-3"/>
-        <location line="+3"/>
+        <location line="-3" />
+        <location line="+3" />
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
-        <location line="-3"/>
-        <location line="+3"/>
+        <location line="-3" />
+        <location line="+3" />
         <source>Last played</source>
-        <translation type="unfinished"></translation>
+        <translation>Sidst spillet</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>D</source>
-        <translation type="unfinished"></translation>
+        <translation>D</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+63" />
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Identitetsnavn: %1&lt;br/&gt;Identitets-id: %2</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+42" />
         <source>FIBS rating: %1 (%2, %3 matches)</source>
-        <translation type="unfinished"></translation>
+        <translation>FIBS-bedømmelse: %1 (%2, %3 kampe)</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Experience: %1 points of rated matches (below 400 the rating moves faster)</source>
-        <translation type="unfinished"></translation>
+        <translation>Erfaring: %1 point af bedømte kampe (under 400 går vurderingen hurtigere)</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømmelse: %1 (%2, %3 spil)</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedømmelsesafvigelse: %1 (lavere betyder mere pålidelig)</translation>
     </message>
 </context>
 <context>
     <name>RetroChessSessionService</name>
     <message>
-        <location filename="../gui/RetroChessSessionService.cpp" line="+138"/>
+        <location filename="../gui/RetroChessSessionService.cpp" line="+138" />
         <source>Invalid JSON</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldig JSON</translation>
     </message>
     <message>
-        <location line="+25"/>
+        <location line="+25" />
         <source>Unknown packet type: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukendt pakketype: %1</translation>
     </message>
 </context>
 <context>
     <name>RetroChessSettingsDialog</name>
     <message>
-        <location filename="../gui/RetroChessSettings.cpp" line="-287"/>
+        <location filename="../gui/RetroChessSettings.cpp" line="-287" />
         <source>RetroChess Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess-indstillinger</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+14"/>
+        <location line="+7" />
+        <location line="+14" />
         <source>General</source>
-        <translation type="unfinished"></translation>
+        <translation>Generelt</translation>
     </message>
     <message>
-        <location line="-13"/>
-        <location line="+92"/>
+        <location line="-13" />
+        <location line="+92" />
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil</translation>
     </message>
     <message>
-        <location line="-91"/>
-        <location line="+141"/>
+        <location line="-91" />
+        <location line="+141" />
         <source>Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Tavler</translation>
     </message>
     <message>
-        <location line="-140"/>
-        <location line="+312"/>
+        <location line="-140" />
+        <location line="+312" />
         <source>Pieces</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykker</translation>
     </message>
     <message>
-        <location line="-311"/>
-        <location line="+242"/>
+        <location line="-311" />
+        <location line="+242" />
         <source>Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Lyde</translation>
     </message>
     <message>
-        <location line="-225"/>
+        <location line="-225" />
         <source>Date Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Datoformat</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>System Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Systemstandard</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>ISO 8601</source>
-        <translation type="unfinished"></translation>
+        <translation>ISO 8601</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Always Promote to Queen</source>
-        <translation type="unfinished"></translation>
+        <translation>Forfrem altid til dronning</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Confirm Resign or Draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekræft Udmeld eller Tegn</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>Debug</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Log tunnel activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Logtunnelaktivitet</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Writes every tunnel request, status change, close and packet sent/received by RetroChess to retrochess_tunnels.log in your RetroShare profile folder, plus a tunnel overview every minute.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skriver hver tunnelanmodning, statusændring, lukning og pakke sendt/modtaget af RetroChess til retrochess_tunnels.log i din RetroShare-profilmappe, plus en tunneloversigt hvert minut.</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Log chess activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Log skakaktivitet</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Writes leaderboard results and sync, invitations and toasters, games and moves, spectators, and leaderboard file load/save to retrochess_activity.log in your RetroShare profile folder.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skriver leaderboard-resultater og synkronisering, invitationer og brødristere, spil og træk, tilskuere og leaderboard-fil indlæs/gem til retrochess_activity.log i din RetroShare-profilmappe.</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Debug window…</source>
-        <translation type="unfinished"></translation>
+        <translation>Fejlfindingsvindue...</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Live traffic (works without the log files), tunnels, and chess contacts with their presence state, games and invitations.</source>
-        <translation type="unfinished"></translation>
+        <translation>Livetrafik (fungerer uden logfilerne), tunneler og skakkontakter med deres tilstedeværelsestilstand, spil og invitationer.</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+19" />
         <source>Enable the identities that can receive game requests. Choose the identity used for new connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktiver de identiteter, der kan modtage spilanmodninger. Vælg den identitet, der bruges til nye forbindelser.</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Preferred playing identity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Foretrukken spilleidentitet:</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+42" />
         <source>Choose a board theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg et bordtema.</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+103" />
         <source>Choose which RetroChess events are allowed to play a sound. Preview buttons play a sample.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg hvilke RetroChess-begivenheder, der må afspille en lyd. Preview-knapper afspiller et eksempel.</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+42" />
         <source>Piece move</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykke flytte</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>After a normal chess move</source>
-        <translation type="unfinished"></translation>
+        <translation>Efter et normalt skaktræk</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Piece capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykkefangst</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>After a piece is captured</source>
-        <translation type="unfinished"></translation>
+        <translation>Efter at et stykke er fanget</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Game result</source>
-        <translation type="unfinished"></translation>
+        <translation>Spil resultat</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>When a game ends with a win, draw, or defeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Når et spil ender med sejr, uafgjort eller nederlag</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Chess invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak invitation</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>When an invitation toaster is received</source>
-        <translation type="unfinished"></translation>
+        <translation>Når en invitation brødrister modtages</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+12" />
         <source>Choose a piece theme. Classic is the default.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg et stykke tema. Classic er standard.</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+28" />
         <source>Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>Klassisk</translation>
     </message>
 </context>
 <context>
     <name>RetroChessToasterNotify</name>
     <message>
-        <location filename="../gui/toaster/RetroChessToasterNotify.cpp" line="+78"/>
+        <location filename="../gui/toaster/RetroChessToasterNotify.cpp" line="+78" />
         <source>Chess invitations</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak invitationer</translation>
     </message>
 </context>
 <context>
     <name>RetroChessWindow</name>
     <message>
-        <location filename="../gui/chess.ui" line="+20"/>
+        <location filename="../gui/chess.ui" line="+20" />
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Form</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+54" />
         <source>Player1_avatar</source>
-        <translation type="unfinished"></translation>
+        <translation>Player1_avatar</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>Black:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sort:</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>m_player1_result</source>
-        <translation type="unfinished"></translation>
+        <translation>m_player1_result</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Player1</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller 1</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+23" />
         <source>StatusBar</source>
-        <translation type="unfinished"></translation>
+        <translation>StatusBar</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+28" />
         <source>White:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid:</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Player2_avatar</source>
-        <translation type="unfinished"></translation>
+        <translation>Player2_avatar</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Player2</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller 2</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>m_player2_result</source>
-        <translation type="unfinished"></translation>
+        <translation>m_player2_result</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+69" />
         <source>Moves:</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevægelser:</translation>
     </message>
     <message>
-        <location filename="../gui/chess.cpp" line="+318"/>
+        <location filename="../gui/chess.cpp" line="+318" />
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
-        <translation type="unfinished"></translation>
+        <translation>Ser: %1 (hvid) vs %2 (sort) [Tilskuertilstand]</translation>
     </message>
     <message>
-        <location line="+183"/>
+        <location line="+183" />
         <source>White</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Black</source>
-        <translation type="unfinished"></translation>
+        <translation>Sort</translation>
     </message>
     <message>
-        <location line="+56"/>
+        <location line="+56" />
         <source>Initial position</source>
-        <translation type="unfinished"></translation>
+        <translation>Udgangsstilling</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Previous move</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidligere træk</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Next move</source>
-        <translation type="unfinished"></translation>
+        <translation>Næste træk</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Latest position</source>
-        <translation type="unfinished"></translation>
+        <translation>Seneste stilling</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+27" />
         <source>Pieces captured by opponent</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykker erobret af modstanderen</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Pieces captured by you</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykker fanget af dig</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+1"/>
+        <location line="+30" />
+        <location line="+1" />
         <source>RetroChess settings</source>
-        <translation type="unfinished"></translation>
+        <translation>RetroChess indstillinger</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+19" />
         <source>Abort</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbryd</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+55"/>
-        <location line="+1672"/>
-        <location line="+23"/>
-        <location line="+30"/>
-        <location line="+55"/>
+        <location line="+1" />
+        <location line="+55" />
+        <location line="+1672" />
+        <location line="+23" />
+        <location line="+30" />
+        <location line="+55" />
         <source>Draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn</translation>
     </message>
     <message>
-        <location line="-1834"/>
-        <location line="+46"/>
+        <location line="-1834" />
+        <location line="+46" />
         <source>Resign</source>
-        <translation type="unfinished"></translation>
+        <translation>Sig op</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+1"/>
+        <location line="-43" />
+        <location line="+1" />
         <source>Debug</source>
-        <translation type="unfinished"></translation>
+        <translation>Debug</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location line="+21"/>
+        <location line="+14" />
+        <location line="+21" />
         <source>Abort game</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbryd spillet</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-20" />
         <source>Offer a draw or claim a rule-based draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilbyd lodtrækning eller kræve en regelbaseret lodtrækning</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Resign the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Opgiv spillet</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Flip Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Flipboard</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Flip board view</source>
-        <translation type="unfinished"></translation>
+        <translation>Flipboard udsigt</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Abort this game?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vil du afbryde dette spil?</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Are you sure you want to resign?</source>
-        <translation type="unfinished"></translation>
+        <translation>Er du sikker på, at du vil sige op?</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Are you sure you want to offer a draw?</source>
-        <translation type="unfinished"></translation>
+        <translation>Er du sikker på, at du vil tilbyde lodtrækning?</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+14" />
         <source>Draw offer sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Lodtrækningstilbud sendt</translation>
     </message>
     <message>
-        <location line="+124"/>
+        <location line="+124" />
         <source>Game window closed before completion</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillevinduet lukket før afslutning</translation>
     </message>
     <message>
-        <location line="+222"/>
+        <location line="+222" />
         <source>White: %1 — Black: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Hvid: %1 — Sort: %2</translation>
     </message>
     <message>
-        <location line="+922"/>
+        <location line="+922" />
         <source>Pawn promotion</source>
-        <translation type="unfinished"></translation>
+        <translation>Bonde forfremmelse</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Promote pawn to:</source>
-        <translation type="unfinished"></translation>
+        <translation>Fremme bonde til:</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Queen</source>
-        <translation type="unfinished"></translation>
+        <translation>Dronning</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Rook</source>
-        <translation type="unfinished"></translation>
+        <translation>Rook</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Bishop</source>
-        <translation type="unfinished"></translation>
+        <translation>Biskop</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Knight</source>
-        <translation type="unfinished"></translation>
+        <translation>Ridder</translation>
     </message>
     <message>
-        <location line="+358"/>
-        <location line="+16"/>
-        <location line="+37"/>
+        <location line="+358" />
+        <location line="+16" />
+        <location line="+37" />
         <source>Game over</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet er slut</translation>
     </message>
     <message>
-        <location line="-34"/>
-        <location line="+53"/>
-        <location line="+620"/>
+        <location line="-34" />
+        <location line="+53" />
+        <location line="+620" />
         <source>The game ended in a draw.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kampen endte uafgjort.</translation>
     </message>
     <message>
-        <location line="-673"/>
+        <location line="-673" />
         <source>The game is over.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet er slut.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Luk</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+13" />
         <source>Resignation</source>
-        <translation type="unfinished"></translation>
+        <translation>Resignation</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+30" />
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Du vandt!</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>You lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Du tabte</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+4" />
         <source>Congratulations — the game is over.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tillykke - spillet er slut.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>The game is over. Ready for another one?</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet er slut. Klar til endnu en?</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Chess lobby</source>
-        <translation type="unfinished"></translation>
+        <translation>Skak lobby</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Rematch</source>
-        <translation type="unfinished"></translation>
+        <translation>Omkamp</translation>
     </message>
     <message>
-        <location line="+36"/>
-        <location line="+3"/>
+        <location line="+36" />
+        <location line="+3" />
         <source>%1 won the game %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 vandt spillet %2</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Draw: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort: %1</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+605"/>
+        <location line="+2" />
+        <location line="+605" />
         <source>Game ended</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet sluttede</translation>
     </message>
     <message>
-        <location line="-457"/>
+        <location line="-457" />
         <source>Interrupted game restored</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbrudt spil gendannet</translation>
     </message>
     <message>
-        <location line="+211"/>
+        <location line="+211" />
         <source>Pieces captured by opponent (%1 %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykker fanget af modstanderen (%1 %2)</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+13"/>
+        <location line="+2" />
+        <location line="+13" />
         <source>point</source>
-        <translation type="unfinished"></translation>
+        <translation>punkt</translation>
     </message>
     <message>
-        <location line="-13"/>
-        <location line="+13"/>
+        <location line="-13" />
+        <location line="+13" />
         <source>points</source>
-        <translation type="unfinished"></translation>
+        <translation>point</translation>
     </message>
     <message>
-        <location line="-2"/>
+        <location line="-2" />
         <source>Pieces captured by you (%1 %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Stykker fanget af dig (%1 %2)</translation>
     </message>
     <message>
-        <location line="+179"/>
+        <location line="+179" />
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort ved dødvande opstår, når den spiller, hvis tur det er, ikke har nogen lovlige træk, men deres konge er ikke i skak.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Stalemate (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>dødvande (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort ved gentagelse opstår, når den samme position optræder tre gange i spillet med den samme spiller til at flytte og de samme mulige træk.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by repetition (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn ved gentagelse (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation type="unfinished"></translation>
+        <translation>Et træk efter 50-træks reglen sker, når der ikke er foretaget en capture, og ingen bonde er blevet flyttet i de sidste 50 træk.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by 50-move rule (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter 50-træks regel (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort sker, når ingen af spillerne har tilstrækkeligt materiale til at matte modstanderens konge.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by insufficient material (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter utilstrækkeligt materiale (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lodtrækning aftalt efter gensidig aftale mellem begge spillere.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Draw by agreement (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter aftale (½)</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Draw (½)</source>
-        <translation type="unfinished"></translation>
+        <translation>Uafgjort (½)</translation>
     </message>
     <message>
-        <location line="+20"/>
-        <location line="+717"/>
-        <location line="+1"/>
+        <location line="+20" />
+        <location line="+717" />
+        <location line="+1" />
         <source>Defeat</source>
-        <translation type="unfinished"></translation>
+        <translation>nederlag</translation>
     </message>
     <message>
-        <location line="-716"/>
+        <location line="-716" />
         <source>Checkmate</source>
-        <translation type="unfinished"></translation>
+        <translation>Skakmat</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Resigneret</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+589"/>
+        <location line="+2" />
+        <location line="+589" />
         <source>Time out</source>
-        <translation type="unfinished"></translation>
+        <translation>Time-out</translation>
     </message>
     <message>
-        <location line="-587"/>
+        <location line="-587" />
         <source>Abandoned</source>
-        <translation type="unfinished"></translation>
+        <translation>Forladt</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+3" />
         <source>Winner</source>
-        <translation type="unfinished"></translation>
+        <translation>Vinder</translation>
     </message>
     <message>
-        <location line="+135"/>
+        <location line="+135" />
         <source>FEN must contain exactly six fields.</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN skal indeholde præcis seks felter.</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Invalid board or side-to-move field.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldigt bord eller side-til-bevægelse-felt.</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+24" />
         <source>Every FEN rank must contain eight squares.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hver FEN-rang skal indeholde otte felter.</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>FEN must contain exactly one king of each color.</source>
-        <translation type="unfinished"></translation>
+        <translation>FEN skal indeholde præcis én konge af hver farve.</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Invalid FEN move counters.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldige FEN-bevægelsestællere.</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+31" />
         <source>Invalid FEN en-passant square.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldig FEN en-passant firkant.</translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+59" />
         <source>Boards out of sync: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Boards ude af synkronisering: %1</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Boards are out of sync — game paused</source>
-        <translation type="unfinished"></translation>
+        <translation>Boards er ude af synkronisering – spillet er sat på pause</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Chess synchronization error</source>
-        <translation type="unfinished"></translation>
+        <translation>Skaksynkroniseringsfejl</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Boards are out of sync and the game has been paused.
 
 %1
 
 Open Debug to save the report.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boards er ude af synkronisering, og spillet er sat på pause.
+
+%1
+
+Åbn Debug for at gemme rapporten.</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+33" />
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbindelsen til din modstander gik tabt. Dit træk vil blive sendt igen, når det er tilbage.</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+18" />
         <source>Could not reach your opponent. The last move has not been delivered.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kunne ikke nå din modstander. Det sidste træk er ikke leveret.</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Connection to your opponent is back.</source>
-        <translation type="unfinished"></translation>
+        <translation>Forbindelsen til din modstander er tilbage.</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+35" />
         <source>Malformed move packet</source>
-        <translation type="unfinished"></translation>
+        <translation>Forkert flyttepakke</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+16" />
         <source>Expected move sequence %1 but received %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Forventede træksekvens %1 men modtog %2</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Move packet contains an invalid square</source>
-        <translation type="unfinished"></translation>
+        <translation>Flyt-pakken indeholder en ugyldig firkant</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Received move %1%2 for the wrong piece or turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Modtaget træk %1%2 for den forkerte brik eller omgang</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+12" />
         <source>Received move %1 is rejected by ChessPosition: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Modtaget træk %1 er afvist af ChessPosition: %2</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+27" />
         <source>Received move %1%2 is illegal in the local position</source>
-        <translation type="unfinished"></translation>
+        <translation>Modtaget træk %1%2 er ulovligt i den lokale position</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>ChessPosition could not synchronize: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ChessPosition kunne ikke synkronisere: %1</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Position hash differs after move %1: local %2, remote %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Positions-hash afviger efter flytning %1: lokal %2, fjernbetjening %3</translation>
     </message>
     <message>
-        <location line="+48"/>
+        <location line="+48" />
         <source>Draw by threefold repetition</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn ved tredobbelt gentagelse</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Draw by the 50-move rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter 50-træks reglen</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Draw offered by a player</source>
-        <translation type="unfinished"></translation>
+        <translation>Lodtrækning tilbudt af en spiller</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Draw offer</source>
-        <translation type="unfinished"></translation>
+        <translation>Træk tilbud</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Your opponent offers a draw. Accept?</source>
-        <translation type="unfinished"></translation>
+        <translation>Din modstander tilbyder uafgjort. Acceptere?</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+10" />
         <source>Draw offer declined</source>
-        <translation type="unfinished"></translation>
+        <translation>Lodtrækningstilbud afvist</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Rematch request declined</source>
-        <translation type="unfinished"></translation>
+        <translation>Anmodning om omspil afvist</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location line="+3"/>
-        <location line="+2"/>
+        <location line="+10" />
+        <location line="+3" />
+        <location line="+2" />
         <source>Game aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Spillet blev afbrudt</translation>
     </message>
     <message>
-        <location line="-2"/>
+        <location line="-2" />
         <source>Opponent aborted the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstanderen afbrød spillet</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+2" />
         <source>Opponent aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstanderen afbrudt</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+6" />
         <source>Player resigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Spiller har sagt op</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+16" />
         <source>Draw agreed</source>
-        <translation type="unfinished"></translation>
+        <translation>Lodtrækning aftalt</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+14" />
         <source>on time</source>
-        <translation type="unfinished"></translation>
+        <translation>til tiden</translation>
     </message>
     <message>
-        <location line="+82"/>
+        <location line="+82" />
         <source>Draw by dead position</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter død position</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+9" />
         <source>Draw by fivefold repetition</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn ved femdobbelt gentagelse</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>Draw by the 75-move rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn efter 75-træks reglen</translation>
     </message>
     <message>
-        <location line="+5"/>
-        <location line="+3"/>
+        <location line="+5" />
+        <location line="+3" />
         <source>Check</source>
-        <translation type="unfinished"></translation>
+        <translation>Tjek</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source>Draw by stalemate</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegn ved dødvande</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+1"/>
+        <location line="+8" />
+        <location line="+1" />
         <source>Win</source>
-        <translation type="unfinished"></translation>
+        <translation>Vind</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+5" />
         <source>by checkmate</source>
-        <translation type="unfinished"></translation>
+        <translation>med skakmat</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+11" />
         <source>Opponent left the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Modstanderen forlod spillet</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+8" />
         <source>Distant Friend</source>
-        <translation type="unfinished"></translation>
+        <translation>Fjern ven</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+7" />
         <source> has left</source>
-        <translation type="unfinished"></translation>
+        <translation> har forladt</translation>
     </message>
     <message>
-        <location line="+62"/>
-        <source>Opponent&apos;s turn</source>
-        <translation type="unfinished"></translation>
+        <location line="+62" />
+        <source>Opponent's turn</source>
+        <translation>Modstanderens tur</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+1" />
         <source>Your turn</source>
-        <translation type="unfinished"></translation>
+        <translation>Din tur</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="+0" />
         <source>Waiting for opponent</source>
-        <translation type="unfinished"></translation>
+        <translation>Venter på modstanderen</translation>
     </message>
 </context>
 </TS>
