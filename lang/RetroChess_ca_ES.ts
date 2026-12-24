@@ -14,72 +14,72 @@
         <location line="+82"/>
         <location line="+79"/>
         <source>Checker colour</source>
-        <translation>Color de quadres</translation>
+        <translation>Color de les fitxes</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Accept: the game goes on at twice the stakes and the cube is yours</source>
-        <translation>Accepta: el joc continua amb el doble de l&apos;aposta i el cub és teu</translation>
+        <translation>Accepta: la partida continua amb el doble de l&apos;aposta i el cub és teu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Take</source>
-        <translation>Pren</translation>
+        <translation>Accepta</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Refuse: you lose this game at the current cube value</source>
-        <translation>Rebutjar: perds aquest joc amb el valor del cub actual</translation>
+        <translation>Rebutja: perds aquesta partida al valor actual del cub</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Drop</source>
-        <translation>Deixa caure</translation>
+        <translation>Abandona</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Points in this match</source>
-        <translation>Punts en aquest partit</translation>
+        <translation>Punts d&apos;aquest matx</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Connecting to opponent…</source>
-        <translation>S&apos;està connectant amb l&apos;oponent...</translation>
+        <translation>S&apos;està connectant amb el rival…</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Game log</source>
-        <translation>Registre del joc</translation>
+        <translation>Registre de la partida</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Offer to double the stakes before you roll. Your opponent takes (the cube becomes theirs) or drops (and loses the game at the current value).</source>
-        <translation>Ofereix-te a doblar les apostes abans de tirar. El teu oponent agafa (el cub es converteix en seu) o deixa caure (i perd el joc amb el valor actual).</translation>
+        <translation>Ofereix doblar l&apos;aposta abans de tirar. El rival accepta (el cub passa a ser seu) o abandona (i perd la partida al valor actual).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Double</source>
-        <translation>Doble</translation>
+        <translation>Dobla</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>End turn: play the moves you made</source>
-        <translation>Final del torn: juga els moviments que has fet</translation>
+        <translation>Acaba el torn: juga els moviments que has fet</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>End turn</source>
-        <translation>Torn final</translation>
+        <translation>Acaba el torn</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Undo: take back the last checker you moved</source>
-        <translation>Desfés: recupera l&apos;últim marcador que has mogut</translation>
+        <translation>Desfés: torna enrere l&apos;última fitxa que has mogut</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation>Desfer</translation>
+        <translation>Desfés</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -90,78 +90,78 @@
     <message>
         <location line="+27"/>
         <source>Backgammon settings</source>
-        <translation>Configuració de backgammon</translation>
+        <translation>Configuració del Backgammon</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Accept</source>
-        <translation>Acceptar</translation>
+        <translation>Accepta</translation>
     </message>
     <message>
         <location line="+13"/>
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-4"/>
         <source>Decline</source>
-        <translation>Declinar</translation>
+        <translation>Rebutja</translation>
     </message>
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="+308"/>
         <source>Connection to your opponent was lost</source>
-        <translation>S&apos;ha perdut la connexió amb el teu oponent</translation>
+        <translation>S&apos;ha perdut la connexió amb el rival</translation>
     </message>
     <message>
         <location line="+79"/>
         <source>Your opponent resigned — you won the match!</source>
-        <translation>El teu oponent va dimitir: has guanyat el partit!</translation>
+        <translation>El rival s&apos;ha rendit — has guanyat el matx!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left — you won the match!</source>
-        <translation>El teu oponent va marxar: has guanyat el partit!</translation>
+        <translation>El rival ha marxat — has guanyat el matx!</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitation declined</source>
-        <translation>S&apos;ha rebutjat la invitació</translation>
+        <translation>Invitació rebutjada</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your opponent left</source>
-        <translation>El teu oponent va marxar</translation>
+        <translation>El rival ha marxat</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>%1 has your invitation. Waiting for an answer…</source>
-        <translation>%1 té la teva invitació. Esperant una resposta...</translation>
+        <translation>%1 té la teva invitació. S&apos;espera una resposta…</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not verify your opponent&apos;s dice seed. The game was not started.</source>
-        <translation>No s&apos;ha pogut verificar la llavor de daus del teu oponent. El joc no va començar.</translation>
+        <translation>No s&apos;ha pogut verificar la llavor dels daus del rival. La partida no ha començat.</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>Looking for %1 on the network…</source>
-        <translation>Buscant %1 a la xarxa...</translation>
+        <translation>S&apos;està buscant %1 a la xarxa…</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>%1 is online, sending the invitation…</source>
-        <translation>%1 està en línia, enviant la invitació...</translation>
+        <translation>%1 està en línia, s&apos;envia la invitació…</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 could not be reached. They may be offline, or their RetroShare is not connected to the network yet.</source>
-        <translation>No s&apos;ha pogut contactar amb %1. Pot ser que estiguin fora de línia o que el seu RetroShare encara no estigui connectat a la xarxa.</translation>
+        <translation>No s&apos;ha pogut contactar amb %1. Pot estar fora de línia o el seu RetroShare encara no està connectat a la xarxa.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 is online but did not receive the invitation. They may not have the Backgammon plugin installed or enabled.</source>
-        <translation>%1 està en línia però no ha rebut la invitació. És possible que no tinguin el connector de Backgammon instal·lat o habilitat.</translation>
+        <translation>%1 està en línia però no ha rebut la invitació. Potser no té el connector Backgammon instal·lat o activat.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>%1 did not answer your invitation.</source>
-        <translation>%1 no ha contestat la teva invitació.</translation>
+        <translation>%1 no ha respost la teva invitació.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -176,19 +176,19 @@
     <message>
         <location line="+21"/>
         <source>The game did not start in time</source>
-        <translation>El partit no va començar a temps</translation>
+        <translation>La partida no ha començat a temps</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not start the game</source>
-        <translation>No s&apos;ha pogut iniciar el joc</translation>
+        <translation>No s&apos;ha pogut començar la partida</translation>
     </message>
     <message numerus="yes">
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184"/>
         <source>First to %n point(s)</source>
         <translation>
-            <numerusform>Primer a %n punt(s)</numerusform>
-            <numerusform>Primer a %n punt(s)</numerusform>
+            <numerusform>Primer a %n punt</numerusform>
+            <numerusform>Primer a %n punts</numerusform>
         </translation>
     </message>
     <message>
@@ -210,39 +210,39 @@
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>Blanc</translation>
+        <translation>Blanques</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Negre</translation>
+        <translation>Negres</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+224"/>
         <source>You</source>
-        <translation>tu</translation>
+        <translation>Tu</translation>
     </message>
     <message>
         <location line="-219"/>
         <location line="+36"/>
         <source>Long Nardy</source>
-        <translation>Long Nardy</translation>
+        <translation>Nardy llarg</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>%1 vs %2 — %3</source>
-        <translation>%1 vs %2 — %3</translation>
+        <translation>%1 contra %2 — %3</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Resign</source>
-        <translation>Dimitir</translation>
+        <translation>Rendeix-te</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation>Tancar</translation>
+        <translation>Tanca</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -254,8 +254,8 @@
         <location line="+320"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n punt(s)</numerusform>
-            <numerusform>%n punt(s)</numerusform>
+            <numerusform>%n punt</numerusform>
+            <numerusform>%n punts</numerusform>
         </translation>
     </message>
     <message>
@@ -266,42 +266,42 @@
     <message>
         <location line="+9"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Esperant que el teu oponent accepti</translation>
+        <translation>S&apos;espera que el rival accepti</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invites you to play %1 to %2</source>
-        <translation>Et convida a jugar %1 a %2</translation>
+        <translation>Et convida a jugar a %1, %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starting the game…</source>
-        <translation>Començant el joc...</translation>
+        <translation>S&apos;està començant la partida…</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Waiting for %1 to take or drop your double</source>
-        <translation>Esperant que %1 agafi o deixi el teu doble</translation>
+        <translation>S&apos;espera que %1 accepti o rebutgi el teu doblatge</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles: take or drop?</source>
-        <translation>%1 dobles: agafar o deixar?</translation>
+        <translation>%1 dobla: acceptes o abandones?</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: roll the dice</source>
-        <translation>El teu torn: tira els daus</translation>
+        <translation>Et toca: tira els daus</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is rolling</source>
-        <translation>%1 està rodant</translation>
+        <translation>%1 està tirant</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: move your checkers</source>
-        <translation>El teu torn: mou les teves fitxes</translation>
+        <translation>Et toca: mou les fitxes</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -311,52 +311,52 @@
     <message>
         <location line="+6"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>S&apos;ha perdut la connexió; s&apos;està tornant a connectar...</translation>
+        <translation>Connexió perduda — s&apos;està tornant a connectar…</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You play %1.</source>
-        <translation>Jugues a %1.</translation>
+        <translation>Jugues amb les %1.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>white</source>
-        <translation>blanc</translation>
+        <translation>blanques</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>black</source>
-        <translation>negre</translation>
+        <translation>negres</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>— Game %1 —</source>
-        <translation>— Joc %1 —</translation>
+        <translation>— Partida %1 —</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Crawford game: no doubling</source>
-        <translation>Joc Crawford: sense doblar</translation>
+        <translation>Partida Crawford: no es pot doblar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opening roll: %1 %2, %3 %4. %5 starts.</source>
-        <translation>Rot d&apos;obertura: %1 %2, %3 %4. %5 comença.</translation>
+        <translation>Tirada inicial: %1 %2, %3 %4. Comença %5.</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>%1 rolled %2-%3</source>
-        <translation>%1 enrotllat %2-%3</translation>
+        <translation>%1 ha tret %2-%3</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 cannot move</source>
-        <translation>%1 no es pot moure</translation>
+        <translation>%1 no pot moure</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>double dropped</source>
-        <translation>doble caiguda</translation>
+        <translation>doblatge rebutjat</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -366,7 +366,7 @@
     <message>
         <location line="+2"/>
         <source>mars</source>
-        <translation>mart</translation>
+        <translation>mars</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -377,19 +377,19 @@
         <location line="+1"/>
         <source>%1 won the game: %n point(s)</source>
         <translation>
-            <numerusform>%1 ha guanyat la partida: %n punt(s)</numerusform>
-            <numerusform>%1 ha guanyat la partida: %n punt(s)</numerusform>
+            <numerusform>%1 ha guanyat la partida: %n punt</numerusform>
+            <numerusform>%1 ha guanyat la partida: %n punts</numerusform>
         </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You won the match %1–%2!</source>
-        <translation>Has guanyat el partit %1–%2!</translation>
+        <translation>Has guanyat el matx per %1–%2!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost the match %1–%2</source>
-        <translation>Has perdut el partit %1–%2</translation>
+        <translation>Has perdut el matx per %1–%2</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -399,22 +399,22 @@
     <message>
         <location line="+13"/>
         <source>You double to %1</source>
-        <translation>Dobleixes a %1</translation>
+        <translation>Dobles a %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>You take, the cube is at %1</source>
-        <translation>Prens, el cub està a %1</translation>
+        <translation>Acceptes, el cub és a %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You drop</source>
-        <translation>Tu caus</translation>
+        <translation>Abandones</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Your opponent sent a move that is not legal. The game was stopped.</source>
-        <translation>El teu oponent va enviar una jugada que no és legal. El joc es va aturar.</translation>
+        <translation>El rival ha enviat una jugada no permesa. S&apos;ha aturat la partida.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -424,22 +424,22 @@
     <message>
         <location line="+18"/>
         <source>%1 doubles to %2</source>
-        <translation>%1 es duplica a %2</translation>
+        <translation>%1 dobla a %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles to %2. Take and play on for %2 points, or drop and lose %3?</source>
-        <translation>%1 es duplica a %2. Prendre i jugar per %2 punts, o deixar anar i perdre %3?</translation>
+        <translation>%1 dobla a %2. Acceptes i continues jugant per %2 punts, o abandones i en perds %3?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 takes, the cube is at %2</source>
-        <translation>%1 pren, el cub està a %2</translation>
+        <translation>%1 accepta, el cub és a %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 drops</source>
-        <translation>%1 baixa</translation>
+        <translation>%1 abandona</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -454,28 +454,28 @@
     <message>
         <location line="+2"/>
         <source>Game over</source>
-        <translation>S&apos;ha acabat el joc</translation>
+        <translation>Final de la partida</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No game</source>
-        <translation>Cap joc</translation>
+        <translation>Cap partida</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Resign this match?</source>
-        <translation>Renuncieu a aquest partit?</translation>
+        <translation>Vols rendir-te en aquest matx?</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+15"/>
         <source>You resigned</source>
-        <translation>Vas dimitir</translation>
+        <translation>T&apos;has rendit</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Leaving now resigns the match. Leave anyway?</source>
-        <translation>Sortir ara renúncia al partit. Marxar igualment?</translation>
+        <translation>Si surts ara, et rendeixes en el matx. Vols sortir igualment?</translation>
     </message>
 </context>
 <context>
@@ -483,7 +483,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonResultDialog.ui" line="+20"/>
         <source>Game over</source>
-        <translation>S&apos;ha acabat el joc</translation>
+        <translation>Final de la partida</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -493,17 +493,17 @@
     <message>
         <location line="+3"/>
         <source>Close this message and look at the board</source>
-        <translation>Tanca aquest missatge i mira la pissarra</translation>
+        <translation>Tanca aquest missatge i mira el tauler</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Close game</source>
-        <translation>Joc tancat</translation>
+        <translation>Tanca la partida</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Close the game window</source>
-        <translation>Tanca la finestra del joc</translation>
+        <translation>Tanca la finestra de la partida</translation>
     </message>
 </context>
 <context>
@@ -511,17 +511,17 @@
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="-265"/>
         <source>The tunnel service is not available.</source>
-        <translation>El servei de túnel no està disponible.</translation>
+        <translation>El servei de túnels no està disponible.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not open a tunnel to this identity (error %1).</source>
-        <translation>No s&apos;ha pogut obrir un túnel a aquesta identitat (error %1).</translation>
+        <translation>No s&apos;ha pogut obrir un túnel cap a aquesta identitat (error %1).</translation>
     </message>
     <message>
         <location line="+403"/>
         <source>Invitation: connecting</source>
-        <translation>Invitació: connexió</translation>
+        <translation>Invitació: connectant</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -541,22 +541,22 @@
     <message>
         <location line="+2"/>
         <source>Playing, reconnecting</source>
-        <translation>Jugant, reconnectant</translation>
+        <translation>En joc, tornant a connectar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Playing, game %1</source>
-        <translation>Jugant, joc %1</translation>
+        <translation>En joc, partida %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Match over</source>
-        <translation>S&apos;ha acabat el partit</translation>
+        <translation>Matx acabat</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Idle (kept for a rematch)</source>
-        <translation>Inactiu (mantingut per a una represa)</translation>
+        <translation>Inactiu (es conserva per a una revenja)</translation>
     </message>
 </context>
 <context>
@@ -564,7 +564,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsDialog.ui" line="+20"/>
         <source>Backgammon Settings</source>
-        <translation>Configuració de backgammon</translation>
+        <translation>Configuració del Backgammon</translation>
     </message>
 </context>
 <context>
@@ -580,7 +580,7 @@
         <location line="+97"/>
         <location line="+7"/>
         <source>Board</source>
-        <translation>Junta</translation>
+        <translation>Tauler</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -603,27 +603,27 @@
     <message>
         <location line="+6"/>
         <source>Open the game window when an invitation arrives</source>
-        <translation>Obre la finestra del joc quan arribi una invitació</translation>
+        <translation>Obre la finestra de la partida quan arribi una invitació</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>When off, invitations wait in &quot;Your games&quot; on the Backgammon page</source>
-        <translation>Quan està desactivat, les invitacions esperen a &quot;Els teus jocs&quot; a la pàgina de Backgammon</translation>
+        <translation>Si està desactivat, les invitacions esperen a «Les teves partides» a la pàgina del Backgammon</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Only accept invitations from my contacts</source>
-        <translation>Només accepto invitacions dels meus contactes</translation>
+        <translation>Accepta només invitacions dels meus contactes</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations from identities that are not in your contacts are ignored. Banned identities are always ignored.</source>
-        <translation>S&apos;ignoren les invitacions d&apos;identitats que no es troben als vostres contactes. Les identitats prohibides sempre s&apos;ignoren.</translation>
+        <translation>Les invitacions d&apos;identitats que no són als teus contactes s&apos;ignoren. Les identitats bandejades s&apos;ignoren sempre.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Show a toaster for new invitations</source>
-        <translation>Mostra una torradora per a noves invitacions</translation>
+        <translation>Mostra un avís emergent per a les invitacions noves</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -633,22 +633,22 @@
     <message>
         <location line="+32"/>
         <source>Game window background in the board&apos;s colours</source>
-        <translation>Fons de la finestra del joc amb els colors del tauler</translation>
+        <translation>Fons de la finestra amb els colors del tauler</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Fill the game window around the board with a colour that suits the board: green for the wooden boards, dark red for Marrakesh, ...</source>
-        <translation>Omple la finestra del joc al voltant del tauler amb un color que s&apos;adapti al tauler: verd per als taulers de fusta, vermell fosc per a Marràqueix, ...</translation>
+        <translation>Omple la finestra al voltant del tauler amb un color que hi combini: verd per als taulers de fusta, vermell fosc per a Marràqueix, ...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open games change colour right away.</source>
-        <translation>Els jocs oberts canvien de color immediatament.</translation>
+        <translation>Les partides obertes canvien de color de seguida.</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Play sounds</source>
-        <translation>Reproduir sons</translation>
+        <translation>Reprodueix sons</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -668,37 +668,37 @@
     <message>
         <location line="+36"/>
         <source>Log tunnel activity</source>
-        <translation>Registra l&apos;activitat del túnel</translation>
+        <translation>Registra l&apos;activitat dels túnels</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tunnel requests, status changes, packets sent and received, reconnections and closed tunnels (backgammon_tunnels.log)</source>
-        <translation>Sol·licituds de túnels, canvis d&apos;estat, paquets enviats i rebuts, reconnexions i túnels tancats (backgammon_tunnels.log)</translation>
+        <translation>Peticions de túnel, canvis d&apos;estat, paquets enviats i rebuts, reconnexions i túnels tancats (backgammon_tunnels.log)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Log game activity</source>
-        <translation>Registra l&apos;activitat del joc</translation>
+        <translation>Registra l&apos;activitat de les partides</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations (also the ones refused, and why), match start and end, dice, turns and doubles (backgammon_activity.log)</source>
-        <translation>Invitacions (també les rebutjades, i per què), inici i final del partit, daus, torns i dobles (backgammon_activity.log)</translation>
+        <translation>Invitacions (també les rebutjades i el motiu), inici i final dels matxs, daus, torns i doblatges (backgammon_activity.log)</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Debug window…</source>
-        <translation>Finestra de depuració...</translation>
+        <translation>Finestra de depuració…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Open the RetroChess debug window: Backgammon packets, tunnels and matches next to the chess ones. Works without logging.</source>
-        <translation>Obriu la finestra de depuració de RetroChess: paquets de backgammon, túnels i partits al costat dels d&apos;escacs. Funciona sense registre.</translation>
+        <translation>Obre la finestra de depuració de RetroChess: paquets, túnels i matxs de Backgammon al costat dels d&apos;escacs. Funciona sense registre.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open log folder</source>
-        <translation>Obre la carpeta de registre</translation>
+        <translation>Obre la carpeta dels registres</translation>
     </message>
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsWidget.cpp" line="+113"/>
@@ -727,17 +727,17 @@
     <message>
         <location line="+1"/>
         <source>Match starts</source>
-        <translation>Comença el partit</translation>
+        <translation>Comença el matx</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation declined or opponent left</source>
-        <translation>S&apos;ha rebutjat la invitació o l&apos;oponent ha marxat</translation>
+        <translation>Invitació rebutjada o el rival ha marxat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dice rolled</source>
-        <translation>Daus llançats</translation>
+        <translation>Daus tirats</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -747,52 +747,52 @@
     <message>
         <location line="+1"/>
         <source>Opponent plays a turn</source>
-        <translation>L&apos;adversari juga un torn</translation>
+        <translation>El rival juga un torn</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No legal move (dance)</source>
-        <translation>Cap moviment legal (ball)</translation>
+        <translation>Cap jugada permesa (ball)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resignation</source>
-        <translation>Resignació</translation>
+        <translation>Rendició</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game won</source>
-        <translation>Partit guanyat</translation>
+        <translation>Partida guanyada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game lost</source>
-        <translation>Partit perdut</translation>
+        <translation>Partida perduda</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match won</source>
-        <translation>Partit guanyat</translation>
+        <translation>Matx guanyat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match lost</source>
-        <translation>Partit perdut</translation>
+        <translation>Matx perdut</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double offered</source>
-        <translation>Doble oferta</translation>
+        <translation>Doblatge ofert</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double taken</source>
-        <translation>Doble presa</translation>
+        <translation>Doblatge acceptat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double dropped</source>
-        <translation>Doble caiguda</translation>
+        <translation>Doblatge rebutjat</translation>
     </message>
 </context>
 <context>
@@ -801,17 +801,17 @@
         <location filename="../backgammon/gui/toaster/BackgammonToaster.ui" line="+177"/>
         <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="+45"/>
         <source>Accept</source>
-        <translation>Acceptar</translation>
+        <translation>Accepta</translation>
     </message>
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="-8"/>
         <source>Backgammon invitation</source>
-        <translation>Invitació de backgammon</translation>
+        <translation>Invitació al Backgammon</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Long Nardy</source>
-        <translation>Long Nardy</translation>
+        <translation>Nardy llarg</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -821,14 +821,14 @@
     <message>
         <location line="+1"/>
         <source>%1 invites you to play %2 to %3.</source>
-        <translation>%1 et convida a jugar %2 a %3.</translation>
+        <translation>%1 et convida a jugar a %2, %3.</translation>
     </message>
     <message numerus="yes">
         <location line="+2"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n punt(s)</numerusform>
-            <numerusform>%n punt(s)</numerusform>
+            <numerusform>%n punt</numerusform>
+            <numerusform>%n punts</numerusform>
         </translation>
     </message>
     <message>
@@ -839,7 +839,7 @@
     <message>
         <location line="+1"/>
         <source>Close preview</source>
-        <translation>Tanca la vista prèvia</translation>
+        <translation>Tanca la previsualització</translation>
     </message>
 </context>
 <context>
@@ -847,7 +847,7 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToasterNotify.cpp" line="+46"/>
         <source>Backgammon invitations</source>
-        <translation>Invitacions de backgammon</translation>
+        <translation>Invitacions al Backgammon</translation>
     </message>
 </context>
 <context>
@@ -856,17 +856,17 @@
         <location filename="../backgammon/gui/BoardWidget.cpp" line="+402"/>
         <location line="+567"/>
         <source>Double</source>
-        <translation>Doble</translation>
+        <translation>Dobla</translation>
     </message>
     <message>
         <location line="-561"/>
         <source>You can double before rolling when the cube is in the middle or yours (not in the Crawford game).</source>
-        <translation>Podeu doblar abans de rodar quan el cub estigui al mig o al vostre (no al joc de Crawford).</translation>
+        <translation>Pots doblar abans de tirar quan el cub és al mig o és teu (excepte a la partida Crawford).</translation>
     </message>
     <message>
         <location line="+556"/>
         <source>Roll</source>
-        <translation>Rotlla</translation>
+        <translation>Tira</translation>
     </message>
 </context>
 <context>
@@ -884,17 +884,17 @@
     <message>
         <location line="+6"/>
         <source>Copy FEN</source>
-        <translation>Copia FEN</translation>
+        <translation>Copia el FEN</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy report</source>
-        <translation>Còpia l&apos;informe</translation>
+        <translation>Copia l&apos;informe</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Save report</source>
-        <translation>Guarda l&apos;informe</translation>
+        <translation>Desa l&apos;informe</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -914,7 +914,7 @@
     <message>
         <location line="+31"/>
         <source>Position hash: %1</source>
-        <translation>Hash de posició: %1</translation>
+        <translation>Hash de la posició: %1</translation>
     </message>
 </context>
 <context>
@@ -922,7 +922,7 @@
     <message>
         <location filename="../gui/ChessGameReviewDialog.cpp" line="+85"/>
         <source>Review: %1 vs %2</source>
-        <translation>Ressenya: %1 vs %2</translation>
+        <translation>Revisió: %1 contra %2</translation>
     </message>
     <message>
         <location line="+108"/>
@@ -930,8 +930,8 @@
 Black: %2
 Result: %3
 %4</source>
-        <translation>Blanc: %1
-Negre: %2
+        <translation>Blanques: %1
+Negres: %2
 Resultat: %3
 %4</translation>
     </message>
@@ -943,12 +943,12 @@ Resultat: %3
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>Blanc</translation>
+        <translation>Blanques</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Negre</translation>
+        <translation>Negres</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -958,18 +958,18 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Previous move</source>
-        <translation>Moviment anterior</translation>
+        <translation>Jugada anterior</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+94"/>
         <source>Play</source>
-        <translation>Jugar</translation>
+        <translation>Reprodueix</translation>
     </message>
     <message>
         <location line="-93"/>
         <source>Next move</source>
-        <translation>Següent moviment</translation>
+        <translation>Jugada següent</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -984,22 +984,22 @@ Resultat: %3
     <message>
         <location line="+63"/>
         <source>Checkmate</source>
-        <translation>escac i mat</translation>
+        <translation>Escac i mat</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Resigned</source>
-        <translation>Resignat</translation>
+        <translation>S&apos;ha rendit</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Time out</source>
-        <translation>Temps mort</translation>
+        <translation>Temps esgotat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Abandoned</source>
-        <translation>Abandonat</translation>
+        <translation>Abandonada</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1009,62 +1009,62 @@ Resultat: %3
     <message>
         <location line="+70"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Un empat per impasse es produeix quan el jugador del qual és el torn no té moviments legals, però el seu rei no està en escac.</translation>
+        <translation>Hi ha taules per ofegat quan el jugador que té el torn no té cap jugada legal, però el seu rei no està en escac.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>estancament (½)</translation>
+        <translation>Ofegat (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Un empat per repetició es produeix quan la mateixa posició apareix tres vegades en el joc amb el mateix jugador a moure i els mateixos moviments possibles.</translation>
+        <translation>Hi ha taules per repetició quan la mateixa posició apareix tres vegades a la partida amb el mateix jugador al torn i les mateixes jugades possibles.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Dibuixa per repetició (½)</translation>
+        <translation>Taules per repetició (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Un empat per la regla dels 50 moviments es produeix quan no s&apos;ha fet cap captura i no s&apos;ha mogut cap peó en els darrers 50 moviments.</translation>
+        <translation>Hi ha taules per la regla de les 50 jugades quan en les últimes 50 jugades no s&apos;ha capturat cap peça ni s&apos;ha mogut cap peó.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Dibuixa per regla de 50 moviments (½)</translation>
+        <translation>Taules per la regla de les 50 jugades (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Es produeix un empat quan cap dels jugadors té material suficient per fer escac i mat al Rei oponent.</translation>
+        <translation>Hi ha taules quan cap jugador no té prou material per fer mat al rei rival.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Dibuixa amb material insuficient (½)</translation>
+        <translation>Taules per material insuficient (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Sorteig acordat de comú acord entre ambdós jugadors.</translation>
+        <translation>Taules per acord mutu entre els dos jugadors.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Sorteig per conveni (½)</translation>
+        <translation>Taules per acord (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The game ended in a draw.</source>
-        <translation>El partit va acabar amb empat.</translation>
+        <translation>La partida ha acabat en taules.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw (½)</source>
-        <translation>Sorteig (½)</translation>
+        <translation>Taules (½)</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -1074,7 +1074,7 @@ Resultat: %3
     <message>
         <location line="+7"/>
         <source>Game ended</source>
-        <translation>Partit acabat</translation>
+        <translation>Partida acabada</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1088,7 +1088,7 @@ Resultat: %3
         <location filename="../gui/ChessGameSetupDialog.cpp" line="+60"/>
         <location line="+8"/>
         <source>Game Setup</source>
-        <translation>Configuració del joc</translation>
+        <translation>Configuració de la partida</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -1103,37 +1103,37 @@ Resultat: %3
     <message>
         <location line="+4"/>
         <source>Your side</source>
-        <translation>El teu costat</translation>
+        <translation>El teu bàndol</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>White</source>
-        <translation>Blanc</translation>
+        <translation>Blanques</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Negre</translation>
+        <translation>Negres</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Random side</source>
-        <translation>Costat aleatori</translation>
+        <translation>Bàndol aleatori</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create lobby game</source>
-        <translation>Crea un joc de lobby</translation>
+        <translation>Crea una partida al vestíbul</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Take all the time you need</source>
-        <translation>Preneu-vos tot el temps que necessiteu</translation>
+        <translation>Pren-te tot el temps que necessitis</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Minutes per side</source>
-        <translation>Minuts per costat</translation>
+        <translation>Minuts per bàndol</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -1146,27 +1146,27 @@ Resultat: %3
     <message>
         <location filename="../gui/ChessSpectatorsWidget.cpp" line="+36"/>
         <source>Nobody is watching through you.</source>
-        <translation>Ningú et mira.</translation>
+        <translation>Ningú no mira a través teu.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Show spectators connected through you. Viewers connected through your opponent are not included.</source>
-        <translation>Mostra als espectadors connectats a través teu. Els espectadors connectats a través del teu oponent no estan inclosos.</translation>
+        <translation>Mostra els espectadors connectats a través teu. Els connectats a través del rival no s&apos;hi inclouen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Watching your game</source>
-        <translation>Veient el teu joc</translation>
+        <translation>Miren la teva partida</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Spectators connected through you</source>
-        <translation>Els espectadors connectats a través teu</translation>
+        <translation>Espectadors connectats a través teu</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Watchers</source>
-        <translation>Vigilants</translation>
+        <translation>Espectadors</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -1179,7 +1179,7 @@ Resultat: %3
     <message>
         <location filename="../gui/toaster/ChessToaster.ui" line="+177"/>
         <source>Accept Chess invite</source>
-        <translation>Accepta la invitació d&apos;escacs</translation>
+        <translation>Accepta la invitació als escacs</translation>
     </message>
     <message>
         <location filename="../gui/toaster/ChessToaster.cpp" line="+34"/>
@@ -1194,17 +1194,17 @@ Resultat: %3
     <message>
         <location line="+4"/>
         <source>Player wants to join</source>
-        <translation>El jugador vol unir-se</translation>
+        <translation>Un jugador vol unir-s&apos;hi</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 wants to join your unlimited game.</source>
-        <translation>%1 vol unir-se al teu joc il·limitat.</translation>
+        <translation>%1 vol unir-se a la teva partida il·limitada.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 wants to join your %2 game.</source>
-        <translation>%1 vol unir-se al teu joc %2.</translation>
+        <translation>%1 vol unir-se a la teva partida %2.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1216,7 +1216,7 @@ Resultat: %3
         <location line="+4"/>
         <location line="+16"/>
         <source>Close preview</source>
-        <translation>Tanca la vista prèvia</translation>
+        <translation>Tanca la previsualització</translation>
     </message>
     <message>
         <location line="-18"/>
@@ -1226,7 +1226,7 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>%1 offers a %2 game.</source>
-        <translation>%1 ofereix un joc %2.</translation>
+        <translation>%1 ofereix una partida %2.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1236,7 +1236,7 @@ Resultat: %3
     <message>
         <location line="+13"/>
         <source>Chess invitation</source>
-        <translation>Invitació d&apos;escacs</translation>
+        <translation>Invitació als escacs</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1246,7 +1246,7 @@ Resultat: %3
     <message>
         <location line="+2"/>
         <source>Accept chess invite</source>
-        <translation>Accepta la invitació d&apos;escacs</translation>
+        <translation>Accepta la invitació als escacs</translation>
     </message>
 </context>
 <context>
@@ -1255,17 +1255,17 @@ Resultat: %3
         <location filename="../4connect/FourConnect.cpp" line="+264"/>
         <location line="+54"/>
         <source>Connect Four</source>
-        <translation>Connecta Quatre</translation>
+        <translation>Quatre en ratlla</translation>
     </message>
     <message>
         <location line="-36"/>
         <source>Opponent · Yellow</source>
-        <translation>Adversari · Groc</translation>
+        <translation>Rival · Groc</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent · Red</source>
-        <translation>Adversari · Vermell</translation>
+        <translation>Rival · Vermell</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1280,32 +1280,32 @@ Resultat: %3
     <message>
         <location line="+19"/>
         <source>Resign this game?</source>
-        <translation>Renuncieu a aquest joc?</translation>
+        <translation>Vols rendir-te en aquesta partida?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Leaving now resigns the game. Leave anyway?</source>
-        <translation>Sortir ara renúncia al joc. Marxar igualment?</translation>
+        <translation>Si surts ara, et rendeixes. Vols sortir igualment?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You resigned.</source>
-        <translation>Vas dimitir.</translation>
+        <translation>T&apos;has rendit.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Decline</source>
-        <translation>Declinar</translation>
+        <translation>Rebutja</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Resign</source>
-        <translation>Dimitir</translation>
+        <translation>Rendeix-te</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Close</source>
-        <translation>Tancar</translation>
+        <translation>Tanca</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -1315,37 +1315,37 @@ Resultat: %3
     <message>
         <location line="+5"/>
         <source>Connecting to opponent…</source>
-        <translation>S&apos;està connectant amb l&apos;oponent...</translation>
+        <translation>S&apos;està connectant amb el rival…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Esperant que el teu oponent accepti</translation>
+        <translation>S&apos;espera que el rival accepti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited you to play Connect Four</source>
-        <translation>T&apos;ha convidat a jugar a Connect Four</translation>
+        <translation>T&apos;ha convidat a jugar al Quatre en ratlla</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Confirming game start…</source>
-        <translation>S&apos;està confirmant l&apos;inici del joc...</translation>
+        <translation>S&apos;està confirmant l&apos;inici de la partida…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your turn — choose a column</source>
-        <translation>El teu torn: tria una columna</translation>
+        <translation>Et toca — tria una columna</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent’s turn</source>
-        <translation>El torn de l&apos;oponent</translation>
+        <translation>Torn del rival</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>S&apos;ha perdut la connexió; s&apos;està tornant a connectar...</translation>
+        <translation>Connexió perduda — s&apos;està tornant a connectar…</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -1360,42 +1360,42 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Draw</source>
-        <translation>Dibuixa</translation>
+        <translation>Taules</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Connect Four — %1</source>
-        <translation>Connecta quatre — %1</translation>
+        <translation>Quatre en ratlla — %1</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Game over</source>
-        <translation>S&apos;ha acabat el joc</translation>
+        <translation>Final de la partida</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>%1. Col %2, %3</source>
-        <translation>%1. Col %2, %3</translation>
+        <translation>%1. Col. %2, %3</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Four in a row — well played.</source>
-        <translation>Quatre seguits, ben jugat.</translation>
+        <translation>Quatre en ratlla — ben jugat.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent connected four.</source>
-        <translation>El teu oponent va connectar quatre.</translation>
+        <translation>El rival ha fet quatre en ratlla.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>The board is full.</source>
-        <translation>La pissarra està plena.</translation>
+        <translation>El tauler és ple.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Accept</source>
-        <translation>Acceptar</translation>
+        <translation>Accepta</translation>
     </message>
 </context>
 <context>
@@ -1404,12 +1404,12 @@ Resultat: %3
         <location filename="../4connect/FourResultDialog.ui" line="+20"/>
         <location line="+47"/>
         <source>Game over</source>
-        <translation>S&apos;ha acabat el joc</translation>
+        <translation>Final de la partida</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Close game</source>
-        <translation>Joc tancat</translation>
+        <translation>Tanca la partida</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1427,7 +1427,7 @@ Resultat: %3
     <message>
         <location line="+70"/>
         <source>RetroChess</source>
-        <translation>Escacs retro</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -1438,22 +1438,22 @@ Resultat: %3
     <message>
         <location line="+26"/>
         <source>font-size: 18pt; font-weight: bold;</source>
-        <translation>mida de la lletra: 18pt; pes del tipus de lletra: negreta;</translation>
+        <translation>font-size: 18pt; font-weight: bold;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Official RetroChess Room</source>
-        <translation>Sala Oficial RetroChess</translation>
+        <translation>Sala oficial de RetroChess</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Meet RetroChess players and arrange games in the official RetroShare chat room.</source>
-        <translation>Coneix els jugadors de RetroChess i organitza jocs a la sala de xat oficial de RetroShare.</translation>
+        <translation>Coneix jugadors de RetroChess i organitza partides a la sala de xat oficial de RetroShare.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Searching for the official room…</source>
-        <translation>S&apos;està buscant la sala oficial...</translation>
+        <translation>S&apos;està cercant la sala oficial…</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -1475,7 +1475,7 @@ Resultat: %3
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Show only online players&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mostra només jugadors en línia&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mostra només els jugadors en línia&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -1504,7 +1504,7 @@ Resultat: %3
         <location line="+158"/>
         <location filename="../gui/NEMainpage.cpp" line="+2181"/>
         <source>Last seen</source>
-        <translation>Darrerament vist</translation>
+        <translation>Vist per última vegada</translation>
     </message>
     <message>
         <location line="-149"/>
@@ -1514,19 +1514,19 @@ Resultat: %3
     <message>
         <location line="+8"/>
         <source>Open Game Setup to create a lobby game seek</source>
-        <translation>Obriu la configuració del joc per crear una cerca de jocs de lobby</translation>
+        <translation>Obre la configuració de la partida per oferir una partida al vestíbul</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/NEMainpage.cpp" line="-679"/>
         <location line="+1003"/>
         <source>Create game</source>
-        <translation>Crea un joc</translation>
+        <translation>Crea una partida</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Tell other chess players that you are not available for a new game.</source>
-        <translation>Digues als altres jugadors d&apos;escacs que no estàs disponible per a una partida nova.</translation>
+        <translation>Avisa els altres jugadors d&apos;escacs que no estàs disponible per a una partida nova.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1568,7 +1568,7 @@ Resultat: %3
     <message>
         <location line="+5"/>
         <source>Rating</source>
-        <translation>Valoració</translation>
+        <translation>Puntuació</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1589,23 +1589,23 @@ Resultat: %3
     <message>
         <location line="+20"/>
         <source>Active Games</source>
-        <translation>Jocs actius</translation>
+        <translation>Partides actives</translation>
     </message>
     <message>
         <location line="+29"/>
         <location filename="../gui/NEMainpage.cpp" line="-581"/>
         <source>Game ID</source>
-        <translation>ID del joc</translation>
+        <translation>ID de la partida</translation>
     </message>
     <message>
         <location line="+174"/>
         <source>Close</source>
-        <translation>Tancar</translation>
+        <translation>Tanca</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Game History</source>
-        <translation>Història del joc</translation>
+        <translation>Historial de partides</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1618,7 +1618,7 @@ Resultat: %3
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
         <location line="+1392"/>
         <source>Review</source>
-        <translation>Revisió</translation>
+        <translation>Revisa</translation>
     </message>
     <message>
         <location line="-49"/>
@@ -1640,12 +1640,12 @@ Resultat: %3
     <message>
         <location line="+5"/>
         <source>White</source>
-        <translation>Blanc</translation>
+        <translation>Blanques</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Black</source>
-        <translation>Negre</translation>
+        <translation>Negres</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1655,12 +1655,12 @@ Resultat: %3
     <message>
         <location line="+10"/>
         <source>Moves</source>
-        <translation>Es mou</translation>
+        <translation>Jugades</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Leaderboard</source>
-        <translation>Tauler de classificació</translation>
+        <translation>Classificació</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1670,7 +1670,7 @@ Resultat: %3
     <message>
         <location line="+10"/>
         <source>Each game has its own leaderboard</source>
-        <translation>Cada joc té la seva pròpia taula de classificació</translation>
+        <translation>Cada joc té la seva pròpia classificació</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1687,7 +1687,7 @@ Resultat: %3
     <message>
         <location line="+23"/>
         <source>Standard Glicko-2 rating. A game is counted after both players publish the same signed result.</source>
-        <translation>Classificació estàndard de Glicko-2. Una partida es compta després que els dos jugadors publiquen el mateix resultat signat.</translation>
+        <translation>Puntuació Glicko-2 estàndard. Una partida compta quan tots dos jugadors publiquen el mateix resultat signat.</translation>
     </message>
     <message>
         <location line="+80"/>
@@ -1702,12 +1702,12 @@ Resultat: %3
     <message>
         <location line="+5"/>
         <source>Backgammon settings...</source>
-        <translation>Configuració del backgammon...</translation>
+        <translation>Configuració del Backgammon...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Board, sounds, invitations and debug settings of Backgammon</source>
-        <translation>Tauler, sons, invitacions i configuració de depuració de Backgammon</translation>
+        <translation>Configuració del tauler, els sons, les invitacions i la depuració del Backgammon</translation>
     </message>
     <message>
         <location filename="../gui/NEMainpage.cpp" line="-819"/>
@@ -1720,12 +1720,12 @@ Resultat: %3
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
-        <translation>Porta aquesta finestra de joc activa al davant</translation>
+        <translation>Porta aquesta finestra de partida activa al davant</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>Watch Game</source>
-        <translation>Veure el joc</translation>
+        <translation>Mira la partida</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1739,14 +1739,14 @@ Resultat: %3
         <location line="-821"/>
         <location line="+5"/>
         <source>Show Game</source>
-        <translation>Mostra joc</translation>
+        <translation>Mostra la partida</translation>
     </message>
     <message>
         <location line="-4"/>
         <location line="+838"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
-        <translation>Porta aquest partit de Backgammon al davant</translation>
+        <translation>Porta aquest matx de Backgammon al davant</translation>
     </message>
     <message>
         <location line="-772"/>
@@ -1757,17 +1757,17 @@ Resultat: %3
         <location line="+1717"/>
         <location line="+50"/>
         <source>Chess invitation</source>
-        <translation>Invitació d&apos;escacs</translation>
+        <translation>Invitació als escacs</translation>
     </message>
     <message>
         <location line="-2280"/>
         <source>Invitation declined.</source>
-        <translation>S&apos;ha rebutjat la invitació.</translation>
+        <translation>Invitació rebutjada.</translation>
     </message>
     <message>
         <location line="+165"/>
         <source>Delete (%1 games)</source>
-        <translation>Suprimeix (%1 jocs)</translation>
+        <translation>Suprimeix (%1 partides)</translation>
     </message>
     <message>
         <location line="+93"/>
@@ -1777,7 +1777,7 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Open game</source>
-        <translation>Joc obert</translation>
+        <translation>Partida oberta</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1792,7 +1792,7 @@ Resultat: %3
     <message>
         <location line="+2"/>
         <source>Checking...</source>
-        <translation>S&apos;està comprovant...</translation>
+        <translation>Comprovant...</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1807,17 +1807,17 @@ Resultat: %3
     <message>
         <location line="+37"/>
         <source>Accept</source>
-        <translation>Acceptar</translation>
+        <translation>Accepta</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Invited to play %1. Click to accept.</source>
-        <translation>Convidat a jugar a %1. Feu clic per acceptar.</translation>
+        <translation>T&apos;han convidat a jugar a %1. Fes clic per acceptar.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited by player. Click to accept and start the game.</source>
-        <translation>Convidat pel jugador. Feu clic per acceptar i començar el joc.</translation>
+        <translation>T&apos;ha convidat un jugador. Fes clic per acceptar i començar la partida.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1827,12 +1827,12 @@ Resultat: %3
     <message>
         <location line="+2"/>
         <source>Backgammon invitation sent (%1). Click to cancel it.</source>
-        <translation>Invitació de backgammon enviada (%1). Feu clic per cancel·lar-lo.</translation>
+        <translation>Invitació al Backgammon enviada (%1). Fes clic per cancel·lar-la.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to cancel invitation</source>
-        <translation>Feu clic per cancel·lar la invitació</translation>
+        <translation>Fes clic per cancel·lar la invitació</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -1843,7 +1843,7 @@ Resultat: %3
     <message>
         <location line="-1851"/>
         <source>Play</source>
-        <translation>Jugar</translation>
+        <translation>Reprodueix</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1853,7 +1853,7 @@ Resultat: %3
     <message>
         <location line="+2"/>
         <source>Invite</source>
-        <translation>Convidar</translation>
+        <translation>Convida</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1864,18 +1864,18 @@ Resultat: %3
     <message>
         <location line="-1796"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
-        <translation>Seleccioneu la vostra identitat d&apos;escacs al perfil d&apos;escacs abans de convidar jugadors.</translation>
+        <translation>Tria la teva identitat d&apos;escacs al perfil d&apos;escacs abans de convidar jugadors.</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+1874"/>
         <source>The chess invitation could not be sent.</source>
-        <translation>No s&apos;ha pogut enviar la invitació d&apos;escacs.</translation>
+        <translation>No s&apos;ha pogut enviar la invitació als escacs.</translation>
     </message>
     <message>
         <location line="-1841"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Valoració: %1 (%2, %3 jocs)</translation>
+        <translation>Puntuació: %1 (%2, %3 partides)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1885,12 +1885,12 @@ Resultat: %3
     <message>
         <location line="+0"/>
         <source>Rated</source>
-        <translation>Valorat</translation>
+        <translation>Puntuat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Desviació de valoració: %1 (menor significa més fiable)</translation>
+        <translation>Desviació de la puntuació: %1 (més baixa vol dir més fiable)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1905,12 +1905,12 @@ Resultat: %3
     <message>
         <location line="+2"/>
         <source>Default rating: 1500 (Provisional, no games recorded yet)</source>
-        <translation>Valoració per defecte: 1500 (provisional, encara no s&apos;ha registrat cap joc)</translation>
+        <translation>Puntuació per defecte: 1500 (Provisional, encara no hi ha partides)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Default RD: 350 (Provisional)</source>
-        <translation>RD predeterminat: 350 (provisional)</translation>
+        <translation>RD per defecte: 350 (Provisional)</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1922,12 +1922,12 @@ Resultat: %3
         <location line="-81"/>
         <location line="+82"/>
         <source>Casual</source>
-        <translation>Casual</translation>
+        <translation>Amistosa</translation>
     </message>
     <message>
         <location line="-77"/>
         <source>Sent / received</source>
-        <translation>Enviat/rebut</translation>
+        <translation>Enviat / rebut</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1952,22 +1952,22 @@ Resultat: %3
     <message>
         <location line="+19"/>
         <source>Reject the invitation (chess first, then Backgammon)</source>
-        <translation>Rebutja la invitació (primer escacs i després Backgammon)</translation>
+        <translation>Rebutja la invitació (primer escacs, després Backgammon)</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The rejection could not be sent. Please try again.</source>
-        <translation>No s&apos;ha pogut enviar el rebuig. Si us plau, torna-ho a provar.</translation>
+        <translation>No s&apos;ha pogut enviar el rebuig. Torna-ho a provar.</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Your open game</source>
-        <translation>El teu joc obert</translation>
+        <translation>La teva partida oberta</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for opponent</source>
-        <translation>Esperant el rival</translation>
+        <translation>S&apos;espera un rival</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -1978,12 +1978,12 @@ Resultat: %3
         <location line="+1"/>
         <location line="+1619"/>
         <source>Cancel game</source>
-        <translation>Cancel·la el joc</translation>
+        <translation>Cancel·la la partida</translation>
     </message>
     <message>
         <location line="-1601"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
-        <translation>Els contactes d&apos;escacs desats mantenen tots els jugadors desats, inclosos els contactes fora de línia. Jugadors disponibles o convidats mostra jugadors preparats per a un joc i invitacions entrants o sortints. Feu clic amb el botó dret o doble clic en un jugador per a accions.</translation>
+        <translation>Els contactes d&apos;escacs desats conserven tots els jugadors desats, inclosos els que estan fora de línia. Els jugadors disponibles o convidats mostren els que estan a punt per jugar i les invitacions rebudes o enviades. Fes clic amb el botó dret o doble clic en un jugador per veure les accions.</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -1994,13 +1994,13 @@ Resultat: %3
         <location line="+19"/>
         <location line="+73"/>
         <source>%1 — %2 (Contact Match)</source>
-        <translation>%1 — %2 (Contacteu la coincidència)</translation>
+        <translation>%1 — %2 (matx entre contactes)</translation>
     </message>
     <message>
         <location line="-69"/>
         <location line="+80"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
-        <translation>Coincidència activa entre %1 (%2) i %3 (%4)</translation>
+        <translation>Matx actiu entre %1 (%2) i %3 (%4)</translation>
     </message>
     <message>
         <location line="-43"/>
@@ -2010,22 +2010,22 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Backgammon match between %1 (%2) and %3 (%4)</source>
-        <translation>Partit de backgammon entre %1 (%2) i %3 (%4)</translation>
+        <translation>Matx de Backgammon entre %1 (%2) i %3 (%4)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon matches cannot be watched</source>
-        <translation>Els partits de backgammon no es poden veure</translation>
+        <translation>Els matxs de Backgammon no es poden mirar</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>White: %1 — Black: %2 (%3)</source>
-        <translation>Blanc: %1 — Negre: %2 (%3)</translation>
+        <translation>Blanques: %1 — Negres: %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your Backgammon match: %1</source>
-        <translation>La teva partida de Backgammon: %1</translation>
+        <translation>El teu matx de Backgammon: %1</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -2036,38 +2036,38 @@ Resultat: %3
     <message>
         <location line="-32"/>
         <source>Searching for official lobby 0174BD3E49231CDA…</source>
-        <translation>S&apos;està cercant el vestíbul oficial 0174BD3E49231CDA...</translation>
+        <translation>S&apos;està cercant el vestíbul oficial 0174BD3E49231CDA…</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>A PGP-linked GXS identity is required to join this lobby.</source>
-        <translation>Es requereix una identitat GXS enllaçada a PGP per unir-se a aquest lobby.</translation>
+        <translation>Cal una identitat GXS vinculada a PGP per entrar en aquest vestíbul.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The official lobby was found, but joining failed. Retrying…</source>
-        <translation>Es va trobar el lobby oficial, però la incorporació va fallar. S&apos;està tornant a provar...</translation>
+        <translation>S&apos;ha trobat el vestíbul oficial, però no s&apos;hi ha pogut entrar. Es torna a provar…</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>The official lobby could not be opened.</source>
-        <translation>No es va poder obrir el vestíbul oficial.</translation>
+        <translation>No s&apos;ha pogut obrir el vestíbul oficial.</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. Longer matches count more. A match counts after both players exchange matching signed receipts.</source>
-        <translation>Classificacions FIBS per a partits de Backgammon i Long Nardy, sincronitzats mitjançant túnels GXS. Els partits més llargs compten més. Un partit compta després que els dos jugadors intercanvien els rebuts signats coincidents.</translation>
+        <translation>Puntuacions FIBS per als matxs de Backgammon i nardy llarg, sincronitzades mitjançant túnels GXS. Els matxs més llargs compten més. Un matx compta quan tots dos jugadors intercanvien rebuts signats coincidents.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts.</source>
-        <translation>Classificacions estàndard de Glicko-2 sincronitzades mitjançant túnels GXS. Els jocs compten després que els dos jugadors intercanvien els rebuts signats coincidents.</translation>
+        <translation>Puntuacions Glicko-2 estàndard sincronitzades mitjançant túnels GXS. Les partides compten quan tots dos jugadors intercanvien rebuts signats coincidents.</translation>
     </message>
     <message>
         <location line="+150"/>
         <location line="+276"/>
         <source>Waiting for opponent to accept rematch</source>
-        <translation>Esperant que l&apos;oponent accepti la represa</translation>
+        <translation>S&apos;espera que el rival accepti la revenja</translation>
     </message>
     <message>
         <location line="-262"/>
@@ -2079,38 +2079,38 @@ Resultat: %3
         <location line="-194"/>
         <location line="+194"/>
         <source>Your opponent requests a rematch. Accept?</source>
-        <translation>El teu oponent demana una represa. Acceptar?</translation>
+        <translation>El rival demana una revenja. L&apos;acceptes?</translation>
     </message>
     <message>
         <location line="+184"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Nom d&apos;identitat: %1&lt;br/&gt;Identificador: %2</translation>
+        <translation>Nom de la identitat: %1&lt;br/&gt;ID de la identitat: %2</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Review and replay this game</source>
-        <translation>Revisa i torna a jugar aquest joc</translation>
+        <translation>Revisa i reprodueix aquesta partida</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Double-click a saved game to replay every position.</source>
-        <translation>Fes doble clic en una partida desada per reproduir totes les posicions.</translation>
+        <translation>Fes doble clic en una partida desada per reproduir-ne totes les posicions.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No saved games yet. Finished and interrupted games will appear here.</source>
-        <translation>Encara no hi ha jocs desats. Els jocs acabats i interromputs apareixeran aquí.</translation>
+        <translation>Encara no hi ha partides desades. Les partides acabades i interrompudes apareixeran aquí.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+16"/>
         <source>Export chess game</source>
-        <translation>Exportar joc d&apos;escacs</translation>
+        <translation>Exporta la partida d&apos;escacs</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Portable Game Notation (*.pgn)</source>
-        <translation>Notació de joc portàtil (*.pgn)</translation>
+        <translation>Portable Game Notation (*.pgn)</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -2154,7 +2154,7 @@ Resultat: %3
     <message>
         <location line="-238"/>
         <source>Tree View Options</source>
-        <translation>Opcions de visualització d&apos;arbre</translation>
+        <translation>Opcions de la vista d&apos;arbre</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -2164,7 +2164,7 @@ Resultat: %3
     <message>
         <location line="+8"/>
         <source>Show column …</source>
-        <translation>Mostra la columna...</translation>
+        <translation>Mostra la columna …</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -2189,7 +2189,7 @@ Resultat: %3
     <message>
         <location line="+3"/>
         <source>Start private chat</source>
-        <translation>Inicia el xat privat</translation>
+        <translation>Inicia un xat privat</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -2209,17 +2209,17 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Please select or create an identity before starting a private chat.</source>
-        <translation>Seleccioneu o creeu una identitat abans d&apos;iniciar un xat privat.</translation>
+        <translation>Selecciona o crea una identitat abans d&apos;iniciar un xat privat.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Decryption failed.</source>
-        <translation>No s&apos;ha pogut desxifrar.</translation>
+        <translation>Ha fallat el desxifratge.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Signature mismatch.</source>
-        <translation>Desajust de signatura.</translation>
+        <translation>La signatura no coincideix.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2254,17 +2254,17 @@ Resultat: %3
     <message>
         <location line="+5"/>
         <source>Select GXS identities to add as chess contacts:</source>
-        <translation>Seleccioneu identitats GXS per afegir com a contactes d&apos;escacs:</translation>
+        <translation>Selecciona les identitats GXS que vols afegir com a contactes d&apos;escacs:</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Create lobby game</source>
-        <translation>Crea un joc de lobby</translation>
+        <translation>Crea una partida al vestíbul</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select your chess identity in Chess profile before creating a game.</source>
-        <translation>Seleccioneu la vostra identitat d&apos;escacs al perfil d&apos;escacs abans de crear una partida.</translation>
+        <translation>Tria la teva identitat d&apos;escacs al perfil d&apos;escacs abans de crear una partida.</translation>
     </message>
 </context>
 <context>
@@ -2272,7 +2272,7 @@ Resultat: %3
     <message>
         <location filename="../RetroChessPlugin.cpp" line="+158"/>
         <source>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</source>
-        <translation>&lt;h3&gt;Complement de RetroShare RetroChess&lt;/h3&gt;</translation>
+        <translation>&lt;h3&gt;Connector RetroChess per a RetroShare&lt;/h3&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2282,12 +2282,12 @@ Resultat: %3
     <message>
         <location line="+4"/>
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
-        <translation>&lt;br/&gt; *Col·laboradors: Chozabu, Texas-C&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;  *Col·laboradors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;El connector RetroChess afegeix jocs d&apos;escacs i backgammon en línia a RetroShare.&lt;UL&gt;</translation>
+        <translation>&lt;br/&gt;El connector RetroChess afegeix partides d&apos;escacs i backgammon en línia a RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
@@ -2297,12 +2297,12 @@ Resultat: %3
     <message>
         <location line="+12"/>
         <source>Game start timed out</source>
-        <translation>S&apos;ha esgotat el temps d&apos;inici del joc</translation>
+        <translation>S&apos;ha esgotat el temps per començar la partida</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Could not send move</source>
-        <translation>No s&apos;ha pogut enviar el moviment</translation>
+        <translation>No s&apos;ha pogut enviar la jugada</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2312,7 +2312,7 @@ Resultat: %3
     <message>
         <location line="+9"/>
         <source>Connect Four</source>
-        <translation>Connecta Quatre</translation>
+        <translation>Quatre en ratlla</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2327,32 +2327,32 @@ Resultat: %3
     <message>
         <location line="+38"/>
         <source>Connection to opponent lost</source>
-        <translation>S&apos;ha perdut la connexió amb l&apos;oponent</translation>
+        <translation>S&apos;ha perdut la connexió amb el rival</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opponent disconnected</source>
-        <translation>Oponent desconnectat</translation>
+        <translation>El rival s&apos;ha desconnectat</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Your opponent resigned.</source>
-        <translation>El teu oponent va dimitir.</translation>
+        <translation>El rival s&apos;ha rendit.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left the game.</source>
-        <translation>El teu oponent va abandonar el joc.</translation>
+        <translation>El rival ha abandonat la partida.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Opponent left the match</source>
-        <translation>L&apos;adversari va abandonar el partit</translation>
+        <translation>El rival ha abandonat el matx</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Invite to Connect Four</source>
-        <translation>Convida a Connect Four</translation>
+        <translation>Convida al Quatre en ratlla</translation>
     </message>
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="+71"/>
@@ -2373,12 +2373,12 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Invite to Backgammon (use the Backgammon plugin)</source>
-        <translation>Convida a Backgammon (utilitza el connector Backgammon)</translation>
+        <translation>Convida al Backgammon (fes servir el connector Backgammon)</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Long Nardy</source>
-        <translation>Long Nardy</translation>
+        <translation>Nardy llarg</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2393,22 +2393,22 @@ Resultat: %3
     <message>
         <location line="+138"/>
         <source>You</source>
-        <translation>tu</translation>
+        <translation>Tu</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+104"/>
         <source>In</source>
-        <translation>En</translation>
+        <translation>Entrada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Out</source>
-        <translation>Fora</translation>
+        <translation>Sortida</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dropped</source>
-        <translation>Caigut</translation>
+        <translation>Descartat</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2428,17 +2428,17 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Down – looking for a route</source>
-        <translation>Avall: buscant una ruta</translation>
+        <translation>Caigut – s&apos;està buscant una ruta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Can talk</source>
-        <translation>Pot parlar</translation>
+        <translation>Es pot comunicar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remotely closed</source>
-        <translation>Tancat a distància</translation>
+        <translation>Tancat per l&apos;altra banda</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2473,67 +2473,67 @@ Resultat: %3
     <message>
         <location filename="../gui/ChessPosition.cpp" line="+85"/>
         <source>FEN must contain six fields</source>
-        <translation>FEN ha de contenir sis camps</translation>
+        <translation>El FEN ha de contenir sis camps</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>FEN must contain eight ranks</source>
-        <translation>FEN ha de contenir vuit rangs</translation>
+        <translation>El FEN ha de contenir vuit files</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>FEN contains an invalid piece or rank</source>
-        <translation>FEN conté una peça o un rang no vàlid</translation>
+        <translation>El FEN conté una peça o fila no vàlida</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Every FEN rank must contain eight squares</source>
-        <translation>Cada rang FEN ha de contenir vuit caselles</translation>
+        <translation>Cada fila del FEN ha de contenir vuit caselles</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain one king of each colour</source>
-        <translation>FEN ha de contenir un rei de cada color</translation>
+        <translation>El FEN ha de contenir un rei de cada color</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Invalid side-to-move field</source>
-        <translation>Camp lateral per moure no vàlid</translation>
+        <translation>El camp del bàndol que té el torn no és vàlid</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid castling rights</source>
-        <translation>Drets d&apos;enroc no vàlids</translation>
+        <translation>Els drets d&apos;enroc no són vàlids</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid en-passant square</source>
-        <translation>Plaça en-passant no vàlida</translation>
+        <translation>La casella d&apos;al pas no és vàlida</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters</source>
-        <translation>Comptadors de moviment FEN no vàlids</translation>
+        <translation>Els comptadors de jugades del FEN no són vàlids</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Move contains an invalid square</source>
-        <translation>El moviment conté un quadrat no vàlid</translation>
+        <translation>La jugada conté una casella no vàlida</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Source square is empty</source>
-        <translation>El quadrat de la font està buit</translation>
+        <translation>La casella d&apos;origen és buida</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wrong side to move</source>
-        <translation>Cara equivocada per moure&apos;s</translation>
+        <translation>No és el torn d&apos;aquest bàndol</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Destination contains a friendly piece</source>
-        <translation>La destinació conté una peça amigable</translation>
+        <translation>A la casella de destinació hi ha una peça pròpia</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -2543,7 +2543,7 @@ Resultat: %3
     <message>
         <location line="+47"/>
         <source>Move leaves the king in check</source>
-        <translation>El moviment deixa el rei en escac</translation>
+        <translation>La jugada deixa el rei en escac</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="+225"/>
@@ -2578,12 +2578,12 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Checkers</source>
-        <translation>Dames</translation>
+        <translation>Quadres</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Purple</source>
-        <translation>Lila</translation>
+        <translation>Porpra</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2593,7 +2593,7 @@ Resultat: %3
     <message>
         <location line="+451"/>
         <source>Preview</source>
-        <translation>Vista prèvia</translation>
+        <translation>Previsualització</translation>
     </message>
 </context>
 <context>
@@ -2621,12 +2621,12 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Long Nardy, 1 point</source>
-        <translation>Long Nardy, 1 punt</translation>
+        <translation>Nardy llarg, 1 punt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 3 points</source>
-        <translation>Long Nardy, 3 punts</translation>
+        <translation>Nardy llarg, 3 punts</translation>
     </message>
 </context>
 <context>
@@ -2650,18 +2650,18 @@ Resultat: %3
         <location line="-307"/>
         <location line="+160"/>
         <source>%1 is currently busy and cannot accept a chess invitation.</source>
-        <translation>%1 està ocupat actualment i no pot acceptar una invitació d&apos;escacs.</translation>
+        <translation>%1 està ocupat i no pot acceptar una invitació als escacs.</translation>
     </message>
     <message>
         <location line="-142"/>
         <source>%1 inviting you to start Chess. Do you want to accept or decline the invitation?</source>
-        <translation>%1 et convida a començar els escacs. Vols acceptar o rebutjar la invitació?</translation>
+        <translation>%1 et convida a començar una partida d&apos;escacs. Vols acceptar o rebutjar la invitació?</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>Accept</source>
-        <translation>Acceptar</translation>
+        <translation>Accepta</translation>
     </message>
     <message>
         <location line="+87"/>
@@ -2674,7 +2674,7 @@ Resultat: %3
         <location line="+3"/>
         <location line="+1"/>
         <source>Accept chess invite</source>
-        <translation>Accepta la invitació d&apos;escacs</translation>
+        <translation>Accepta la invitació als escacs</translation>
     </message>
     <message>
         <location line="+61"/>
@@ -2687,37 +2687,37 @@ Resultat: %3
         <location line="+6"/>
         <location line="+90"/>
         <source>RetroChess</source>
-        <translation>Escacs retro</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="-104"/>
         <source>Chess invite could not be sent. Please wait for the connection and try again.</source>
-        <translation>No s&apos;ha pogut enviar la invitació d&apos;escacs. Espereu la connexió i torneu-ho a provar.</translation>
+        <translation>No s&apos;ha pogut enviar la invitació als escacs. Espera la connexió i torna-ho a provar.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Chess invite queued for %1 — will send when connection is ready.</source>
-        <translation>Invitació d&apos;escacs a la cua per a %1: s&apos;enviarà quan la connexió estigui a punt.</translation>
+        <translation>Invitació als escacs per a %1 a la cua — s&apos;enviarà quan la connexió estigui a punt.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Chess invite queued — connecting to contact, will send automatically...</source>
-        <translation>Invitació d&apos;escacs a la cua: connectant-vos al contacte, s&apos;enviarà automàticament...</translation>
+        <translation>Invitació als escacs a la cua — s&apos;està connectant amb el contacte, s&apos;enviarà automàticament...</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You&apos;re now inviting %1 to play Chess</source>
-        <translation>Ara estàs convidant %1 a jugar als escacs</translation>
+        <translation>Ara convides %1 a jugar als escacs</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Connection to chess partner was lost. You can invite them again.</source>
-        <translation>S&apos;ha perdut la connexió amb el company d&apos;escacs. Els pots tornar a convidar.</translation>
+        <translation>S&apos;ha perdut la connexió amb el company d&apos;escacs. El pots tornar a convidar.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>%1 left the chess game. The game has ended.</source>
-        <translation>%1 va deixar la partida d&apos;escacs. El joc ha acabat.</translation>
+        <translation>%1 ha abandonat la partida d&apos;escacs. La partida ha acabat.</translation>
     </message>
 </context>
 <context>
@@ -2725,7 +2725,7 @@ Resultat: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.ui" line="+14"/>
         <source>RetroChess – Debug</source>
-        <translation>RetroChess - Depuració</translation>
+        <translation>RetroChess – Depuració</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -2735,7 +2735,7 @@ Resultat: %3
     <message>
         <location line="+26"/>
         <source>Filter: name, tunnel, message, note…</source>
-        <translation>Filtre: nom, túnel, missatge, nota...</translation>
+        <translation>Filtre: nom, túnel, missatge, nota…</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2745,7 +2745,7 @@ Resultat: %3
     <message>
         <location line="+7"/>
         <source>Failed sends, dropped or ignored packets, timeouts, tunnels going down, desynchronizations</source>
-        <translation>Enviaments fallits, paquets abandonats o ignorats, temps d&apos;espera, túnels que cauen, desincronitzacions</translation>
+        <translation>Enviaments fallits, paquets descartats o ignorats, temps esgotats, túnels que cauen, dessincronitzacions</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2755,7 +2755,7 @@ Resultat: %3
     <message>
         <location line="+7"/>
         <source>Stop adding new lines; they are added when you uncheck it</source>
-        <translation>Deixeu d&apos;afegir línies noves; s&apos;afegeixen quan ho desmarqueu</translation>
+        <translation>Deixa d&apos;afegir línies noves; s&apos;afegiran quan ho desmarquis</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2765,7 +2765,7 @@ Resultat: %3
     <message>
         <location line="+20"/>
         <source>Copy the shown lines, e.g. to send them to a developer</source>
-        <translation>Copieu les línies mostrades, p. per enviar-los a un desenvolupador</translation>
+        <translation>Copia les línies mostrades, p. ex. per enviar-les a un desenvolupador</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2775,12 +2775,12 @@ Resultat: %3
     <message>
         <location line="+7"/>
         <source>Forget all lines kept so far</source>
-        <translation>Oblida&apos;t de totes les línies mantingudes fins ara</translation>
+        <translation>Oblida totes les línies conservades fins ara</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Clear</source>
-        <translation>Clar</translation>
+        <translation>Neteja</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -2801,7 +2801,7 @@ Resultat: %3
         <location line="+5"/>
         <location line="+78"/>
         <source>Peer</source>
-        <translation>Peer</translation>
+        <translation>Parell</translation>
     </message>
     <message>
         <location line="-73"/>
@@ -2833,7 +2833,7 @@ Resultat: %3
     <message>
         <location line="+21"/>
         <source>GXS tunnels used by RetroChess. &quot;RetroChess&quot; says what the tunnel is used for. &quot;Pending&quot; packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
-        <translation>Túnels GXS utilitzats per RetroChess. &quot;RetroChess&quot; diu per a què serveix el túnel. Els paquets &quot;pendents&quot; s&apos;han enviat, però l&apos;altra part encara no els ha reconegut. Els totals de bytes inclouen la gestió del túnel i altres serveis que comparteixen el túnel.</translation>
+        <translation>Túnels GXS que fa servir RetroChess. «RetroChess» indica per a què s&apos;usa el túnel. Els paquets «Pendents» s&apos;han enviat però l&apos;altra banda encara no els ha confirmat. Els totals de bytes inclouen la gestió del túnel i altres serveis que el comparteixen.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -2844,7 +2844,7 @@ Resultat: %3
     <message>
         <location line="-83"/>
         <source>Side</source>
-        <translation>lateral</translation>
+        <translation>Bàndol</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2854,32 +2854,32 @@ Resultat: %3
     <message>
         <location line="+5"/>
         <source>RetroChess</source>
-        <translation>Escacs retro</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Pending</source>
-        <translation>Pendent</translation>
+        <translation>Pendents</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes out</source>
-        <translation>Bytes fora</translation>
+        <translation>Bytes enviats</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes in</source>
-        <translation>Bytes entrats</translation>
+        <translation>Bytes rebuts</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Contacts &amp;&amp; games</source>
-        <translation>Contactes i jocs</translation>
+        <translation>Contactes &amp;&amp; partides</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Every chess contact and every identity RetroChess has a tunnel, game or invitation with. Presence is checked with a probe over the tunnel; after 7 probes in a row without answer the contact is dormant and checked rarely.</source>
-        <translation>Cada contacte d&apos;escacs i cada identitat RetroChess té un túnel, joc o invitació. La presència es comprova amb una sonda sobre el túnel; després de 7 sondes seguides sense resposta, el contacte està latent i es verifica poques vegades.</translation>
+        <translation>Tots els contactes d&apos;escacs i totes les identitats amb què RetroChess té un túnel, una partida o una invitació. La presència es comprova amb una consulta pel túnel; després de 7 consultes seguides sense resposta, el contacte queda inactiu i es comprova poques vegades.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -2894,22 +2894,22 @@ Resultat: %3
     <message>
         <location line="+5"/>
         <source>Failures</source>
-        <translation>Falles</translation>
+        <translation>Errors</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last seen</source>
-        <translation>Darrerament vist</translation>
+        <translation>Vist per última vegada</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Next probe</source>
-        <translation>Següent sonda</translation>
+        <translation>Consulta següent</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Reply due</source>
-        <translation>Resposta deguda</translation>
+        <translation>Resposta esperada</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2924,7 +2924,7 @@ Resultat: %3
     <message>
         <location line="+37"/>
         <source>Close</source>
-        <translation>Tancar</translation>
+        <translation>Tanca</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+25"/>
@@ -2934,17 +2934,17 @@ Resultat: %3
     <message>
         <location line="+136"/>
         <source>%1 packets in, %2 out, %3 problems</source>
-        <translation>%1 paquets entrats, %2 sortits, %3 problemes</translation>
+        <translation>%1 paquets rebuts, %2 enviats, %3 problemes</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>we opened it</source>
-        <translation>el vam obrir</translation>
+        <translation>l&apos;hem obert nosaltres</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>opened by the peer</source>
-        <translation>obert pel parell</translation>
+        <translation>l&apos;ha obert el parell</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2955,22 +2955,22 @@ Resultat: %3
     <message>
         <location line="+6"/>
         <source>no GXS tunnels used by RetroChess or Backgammon</source>
-        <translation>no hi ha túnels GXS utilitzats per RetroChess o Backgammon</translation>
+        <translation>RetroChess i Backgammon no fan servir cap túnel GXS</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>tunnel statistics are unavailable</source>
-        <translation>les estadístiques del túnel no estan disponibles</translation>
+        <translation>les estadístiques dels túnels no estan disponibles</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>, dormant</source>
-        <translation>, latent</translation>
+        <translation>, inactiu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>, waiting for the peer to dial</source>
-        <translation>, esperant que el peer marqui</translation>
+        <translation>, s&apos;espera que el parell es connecti</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2986,35 +2986,35 @@ Resultat: %3
         <location line="+1"/>
         <location line="+1"/>
         <source>in %1</source>
-        <translation>a %1</translation>
+        <translation>d&apos;aquí a %1</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>now / running</source>
-        <translation>ara / corrent</translation>
+        <translation>ara / en marxa</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>not a contact</source>
-        <translation>no un contacte</translation>
+        <translation>no és un contacte</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>gone</source>
-        <translation>anat</translation>
+        <translation>desaparegut</translation>
     </message>
     <message numerus="yes">
         <location line="+4"/>
         <source>, %n not acknowledged</source>
         <translation>
-            <numerusform>, %n no reconegut</numerusform>
-            <numerusform>, %n no reconegut</numerusform>
+            <numerusform>, %n sense confirmar</numerusform>
+            <numerusform>, %n sense confirmar</numerusform>
         </translation>
     </message>
     <message>
         <location line="+12"/>
         <source>no chess contacts, games or invitations, no Backgammon matches</source>
-        <translation>sense contactes d&apos;escacs, jocs o invitacions, sense partits de Backgammon</translation>
+        <translation>cap contacte, partida o invitació d&apos;escacs, cap matx de Backgammon</translation>
     </message>
 </context>
 <context>
@@ -3024,7 +3024,7 @@ Resultat: %3
         <location line="+21"/>
         <location line="+3"/>
         <source>Rating</source>
-        <translation>Valoració</translation>
+        <translation>Puntuació</translation>
     </message>
     <message>
         <location line="-23"/>
@@ -3042,7 +3042,7 @@ Resultat: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Rated</source>
-        <translation>Valorat</translation>
+        <translation>Puntuat</translation>
     </message>
     <message>
         <location line="-138"/>
@@ -3054,7 +3054,7 @@ Resultat: %3
         <location line="-21"/>
         <location line="+21"/>
         <source>Games</source>
-        <translation>Jocs</translation>
+        <translation>Partides</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -3081,19 +3081,19 @@ Resultat: %3
     <message>
         <location line="+0"/>
         <source>Matches</source>
-        <translation>Partits</translation>
+        <translation>Matxs</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>W</source>
-        <translation>W</translation>
+        <translation>V</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>L</source>
-        <translation>L</translation>
+        <translation>D</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -3105,37 +3105,37 @@ Resultat: %3
         <location line="-3"/>
         <location line="+3"/>
         <source>Last played</source>
-        <translation>Última jugada</translation>
+        <translation>Última partida</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>D</source>
-        <translation>D</translation>
+        <translation>T</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Nom d&apos;identitat: %1&lt;br/&gt;Identificador: %2</translation>
+        <translation>Nom de la identitat: %1&lt;br/&gt;ID de la identitat: %2</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>FIBS rating: %1 (%2, %3 matches)</source>
-        <translation>Classificació FIBS: %1 (%2, %3 coincidències)</translation>
+        <translation>Puntuació FIBS: %1 (%2, %3 matxs)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Experience: %1 points of rated matches (below 400 the rating moves faster)</source>
-        <translation>Experiència: %1 punts de coincidències puntuades (per sota de 400 la qualificació es mou més ràpidament)</translation>
+        <translation>Experiència: %1 punts de matxs puntuats (per sota de 400 la puntuació canvia més de pressa)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Valoració: %1 (%2, %3 jocs)</translation>
+        <translation>Puntuació: %1 (%2, %3 partides)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Desviació de valoració: %1 (menor significa més fiable)</translation>
+        <translation>Desviació de la puntuació: %1 (més baixa vol dir més fiable)</translation>
     </message>
 </context>
 <context>
@@ -3191,12 +3191,12 @@ Resultat: %3
     <message>
         <location line="-225"/>
         <source>Date Format</source>
-        <translation>Format de data</translation>
+        <translation>Format de la data</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>System Default</source>
-        <translation>Sistema per defecte</translation>
+        <translation>Per defecte del sistema</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3211,12 +3211,12 @@ Resultat: %3
     <message>
         <location line="+11"/>
         <source>Always Promote to Queen</source>
-        <translation>Ascens sempre a reina</translation>
+        <translation>Promou sempre a dama</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Confirm Resign or Draw</source>
-        <translation>Confirmeu la dimissió o sorteig</translation>
+        <translation>Confirma la rendició o les taules</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3226,37 +3226,37 @@ Resultat: %3
     <message>
         <location line="+2"/>
         <source>Log tunnel activity</source>
-        <translation>Registra l&apos;activitat del túnel</translation>
+        <translation>Registra l&apos;activitat dels túnels</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes every tunnel request, status change, close and packet sent/received by RetroChess to retrochess_tunnels.log in your RetroShare profile folder, plus a tunnel overview every minute.</source>
-        <translation>Escriu cada sol·licitud de túnel, canvi d&apos;estat, tancament i paquet enviat/rebut per RetroChess a retrochess_tunnels.log a la carpeta de perfil de RetroShare, a més d&apos;una visió general del túnel cada minut.</translation>
+        <translation>Escriu cada petició de túnel, canvi d&apos;estat, tancament i paquet enviat o rebut per RetroChess a retrochess_tunnels.log a la carpeta del teu perfil de RetroShare, a més d&apos;un resum dels túnels cada minut.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Log chess activity</source>
-        <translation>Registre de l&apos;activitat d&apos;escacs</translation>
+        <translation>Registra l&apos;activitat d&apos;escacs</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes leaderboard results and sync, invitations and toasters, games and moves, spectators, and leaderboard file load/save to retrochess_activity.log in your RetroShare profile folder.</source>
-        <translation>Escriu els resultats i la sincronització de la classificació, les invitacions i les torradores, els jocs i els moviments, els espectadors i la càrrega/desa del fitxer de la classificació a retrochess_activity.log a la carpeta de perfil de RetroShare.</translation>
+        <translation>Escriu els resultats i la sincronització de la classificació, les invitacions i els avisos, les partides i jugades, els espectadors i la càrrega i el desament del fitxer de classificació a retrochess_activity.log a la carpeta del teu perfil de RetroShare.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Debug window…</source>
-        <translation>Finestra de depuració...</translation>
+        <translation>Finestra de depuració…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Live traffic (works without the log files), tunnels, and chess contacts with their presence state, games and invitations.</source>
-        <translation>Trànsit en directe (funciona sense els fitxers de registre), túnels i contactes d&apos;escacs amb el seu estat de presència, jocs i invitacions.</translation>
+        <translation>Trànsit en directe (funciona sense els fitxers de registre), túnels i contactes d&apos;escacs amb la seva presència, partides i invitacions.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Enable the identities that can receive game requests. Choose the identity used for new connections.</source>
-        <translation>Activa les identitats que poden rebre sol·licituds de joc. Trieu la identitat utilitzada per a les connexions noves.</translation>
+        <translation>Activa les identitats que poden rebre peticions de partida. Tria la identitat per a les connexions noves.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3266,12 +3266,12 @@ Resultat: %3
     <message>
         <location line="+42"/>
         <source>Choose a board theme.</source>
-        <translation>Trieu un tema de tauler.</translation>
+        <translation>Tria un tema per al tauler.</translation>
     </message>
     <message>
         <location line="+103"/>
         <source>Choose which RetroChess events are allowed to play a sound. Preview buttons play a sample.</source>
-        <translation>Trieu quins esdeveniments de RetroChess poden reproduir un so. Els botons de vista prèvia reprodueixen una mostra.</translation>
+        <translation>Tria quins esdeveniments de RetroChess poden reproduir un so. Els botons de previsualització en reprodueixen una mostra.</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -3281,7 +3281,7 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>After a normal chess move</source>
-        <translation>Després d&apos;un moviment normal d&apos;escacs</translation>
+        <translation>Després d&apos;una jugada normal</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3296,27 +3296,27 @@ Resultat: %3
     <message>
         <location line="+3"/>
         <source>Game result</source>
-        <translation>Resultat del joc</translation>
+        <translation>Resultat de la partida</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When a game ends with a win, draw, or defeat</source>
-        <translation>Quan un partit acaba amb una victòria, empat o derrota</translation>
+        <translation>Quan una partida acaba en victòria, taules o derrota</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Chess invitation</source>
-        <translation>Invitació d&apos;escacs</translation>
+        <translation>Invitació als escacs</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When an invitation toaster is received</source>
-        <translation>Quan es rep una torradora d&apos;invitació</translation>
+        <translation>Quan es rep un avís d&apos;invitació</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose a piece theme. Classic is the default.</source>
-        <translation>Trieu un tema de peça. El clàssic és el predeterminat.</translation>
+        <translation>Tria un tema per a les peces. El clàssic és el predeterminat.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -3329,7 +3329,7 @@ Resultat: %3
     <message>
         <location filename="../gui/toaster/RetroChessToasterNotify.cpp" line="+78"/>
         <source>Chess invitations</source>
-        <translation>Invitacions d&apos;escacs</translation>
+        <translation>Invitacions als escacs</translation>
     </message>
 </context>
 <context>
@@ -3347,7 +3347,7 @@ Resultat: %3
     <message>
         <location line="+13"/>
         <source>Black:</source>
-        <translation>Negre:</translation>
+        <translation>Negres:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3357,17 +3357,17 @@ Resultat: %3
     <message>
         <location line="+7"/>
         <source>Player1</source>
-        <translation>Jugador 1</translation>
+        <translation>Player1</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>StatusBar</source>
-        <translation>Barra d&apos;estat</translation>
+        <translation>StatusBar</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>White:</source>
-        <translation>Blanc:</translation>
+        <translation>Blanques:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3377,7 +3377,7 @@ Resultat: %3
     <message>
         <location line="+7"/>
         <source>Player2</source>
-        <translation>Jugador 2</translation>
+        <translation>Player2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3387,22 +3387,22 @@ Resultat: %3
     <message>
         <location line="+69"/>
         <source>Moves:</source>
-        <translation>Moviments:</translation>
+        <translation>Jugades:</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+327"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
-        <translation>Mirant: %1 (Blanc) vs %2 (Negre) [Mode Espectador]</translation>
+        <translation>Mirant: %1 (Blanques) contra %2 (Negres) [Mode espectador]</translation>
     </message>
     <message>
         <location line="+183"/>
         <source>White</source>
-        <translation>Blanc</translation>
+        <translation>Blanques</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Negre</translation>
+        <translation>Negres</translation>
     </message>
     <message>
         <location line="+56"/>
@@ -3412,12 +3412,12 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Previous move</source>
-        <translation>Moviment anterior</translation>
+        <translation>Jugada anterior</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Next move</source>
-        <translation>Següent moviment</translation>
+        <translation>Jugada següent</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3427,12 +3427,12 @@ Resultat: %3
     <message>
         <location line="+27"/>
         <source>Pieces captured by opponent</source>
-        <translation>Peces capturades per l&apos;oponent</translation>
+        <translation>Peces capturades pel rival</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pieces captured by you</source>
-        <translation>Peces capturades per tu</translation>
+        <translation>Peces que has capturat</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -3443,7 +3443,7 @@ Resultat: %3
     <message>
         <location line="+19"/>
         <source>Abort</source>
-        <translation>Avortar</translation>
+        <translation>Cancel·la</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+271"/>
@@ -3453,13 +3453,13 @@ Resultat: %3
         <location line="+52"/>
         <location line="+56"/>
         <source>Draw</source>
-        <translation>Dibuixa</translation>
+        <translation>Taules</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1994"/>
         <location line="+66"/>
         <source>Resign</source>
-        <translation>Dimitir</translation>
+        <translation>Rendeix-te</translation>
     </message>
     <message>
         <location line="-63"/>
@@ -3472,27 +3472,27 @@ Resultat: %3
         <location line="+37"/>
         <location line="+3406"/>
         <source>Abort game</source>
-        <translation>Avorta el joc</translation>
+        <translation>Cancel·la la partida</translation>
     </message>
     <message>
         <location line="-3442"/>
         <source>Offer a draw or claim a rule-based draw</source>
-        <translation>Oferir un sorteig o reclamar un sorteig basat en regles</translation>
+        <translation>Ofereix taules o reclama-les segons les regles</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resign the game</source>
-        <translation>Renuncia al joc</translation>
+        <translation>Rendeix-te en la partida</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Flip Board</source>
-        <translation>Flip Board</translation>
+        <translation>Gira el tauler</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Flip board view</source>
-        <translation>Vista de tauler de volta</translation>
+        <translation>Gira la vista del tauler</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3504,43 +3504,43 @@ Resultat: %3
         <location line="-290"/>
         <location line="+274"/>
         <source>Your opponent is not responding. You can claim the win or keep waiting.</source>
-        <translation>El teu rival no respon. Pots reclamar la victòria o continuar esperant.</translation>
+        <translation>El rival no respon. Pots reclamar la victòria o continuar esperant.</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>Abort this game?</source>
-        <translation>Avortar aquest joc?</translation>
+        <translation>Vols cancel·lar aquesta partida?</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+3404"/>
         <source>You can only abort until both players have moved. Use Resign instead.</source>
-        <translation>Només pots cancel·lar fins que tots dos jugadors hagin mogut. En lloc d&apos;això, rendeix-te.</translation>
+        <translation>Només pots cancel·lar fins que tots dos jugadors hagin mogut. En lloc d&apos;això, fes servir Rendeix-te.</translation>
     </message>
     <message>
         <location line="-3396"/>
         <source>Are you sure you want to resign?</source>
-        <translation>Estàs segur que vols dimitir?</translation>
+        <translation>Segur que vols rendir-te?</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Are you sure you want to offer a draw?</source>
-        <translation>Esteu segur que voleu oferir un sorteig?</translation>
+        <translation>Segur que vols oferir taules?</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Draw offer sent</source>
-        <translation>Oferta del sorteig enviada</translation>
+        <translation>Oferta de taules enviada</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-221"/>
         <source>Game window closed before completion</source>
-        <translation>Finestra de joc tancada abans de finalitzar</translation>
+        <translation>La finestra de la partida s&apos;ha tancat abans d&apos;acabar</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+480"/>
         <source>White: %1 — Black: %2</source>
-        <translation>Blanc: %1 — Negre: %2</translation>
+        <translation>Blanques: %1 — Negres: %2</translation>
     </message>
     <message>
         <location line="+922"/>
@@ -3550,12 +3550,12 @@ Resultat: %3
     <message>
         <location line="+2"/>
         <source>Promote pawn to:</source>
-        <translation>Promociona el peó a:</translation>
+        <translation>Promou el peó a:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Queen</source>
-        <translation>Reina</translation>
+        <translation>Dama</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3565,41 +3565,41 @@ Resultat: %3
     <message>
         <location line="+1"/>
         <source>Bishop</source>
-        <translation>Bisbe</translation>
+        <translation>Alfil</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Knight</source>
-        <translation>Cavaller</translation>
+        <translation>Cavall</translation>
     </message>
     <message>
         <location line="+364"/>
         <location line="+16"/>
         <location line="+36"/>
         <source>Game over</source>
-        <translation>S&apos;ha acabat el joc</translation>
+        <translation>Final de la partida</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+52"/>
         <location line="+622"/>
         <source>The game ended in a draw.</source>
-        <translation>El partit va acabar amb empat.</translation>
+        <translation>La partida ha acabat en taules.</translation>
     </message>
     <message>
         <location line="-674"/>
         <source>The game is over.</source>
-        <translation>El joc s&apos;ha acabat.</translation>
+        <translation>La partida ha acabat.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Close</source>
-        <translation>Tancar</translation>
+        <translation>Tanca</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-6"/>
         <source>Resignation</source>
-        <translation>Resignació</translation>
+        <translation>Rendició</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1677"/>
@@ -3629,12 +3629,12 @@ Resultat: %3
     <message>
         <location line="+4"/>
         <source>Congratulations — the game is over.</source>
-        <translation>Felicitats, el joc s&apos;ha acabat.</translation>
+        <translation>Enhorabona — la partida ha acabat.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The game is over. Ready for another one?</source>
-        <translation>El joc s&apos;ha acabat. Preparat per a un altre?</translation>
+        <translation>La partida ha acabat. A punt per a una altra?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3650,29 +3650,29 @@ Resultat: %3
         <location line="+37"/>
         <location line="+3"/>
         <source>%1 won the game %2</source>
-        <translation>%1 va guanyar el joc %2</translation>
+        <translation>%1 ha guanyat la partida %2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw: %1</source>
-        <translation>Sorteig: %1</translation>
+        <translation>Taules: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+617"/>
         <location line="+561"/>
         <source>Game ended</source>
-        <translation>Partit acabat</translation>
+        <translation>Partida acabada</translation>
     </message>
     <message>
         <location line="-1030"/>
         <source>Interrupted game restored</source>
-        <translation>S&apos;ha restaurat el joc interromput</translation>
+        <translation>S&apos;ha restaurat la partida interrompuda</translation>
     </message>
     <message>
         <location line="+211"/>
         <source>Pieces captured by opponent (%1 %2)</source>
-        <translation>Peces capturades per l&apos;oponent (%1 %2)</translation>
+        <translation>Peces capturades pel rival (%1 %2)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3689,62 +3689,62 @@ Resultat: %3
     <message>
         <location line="-2"/>
         <source>Pieces captured by you (%1 %2)</source>
-        <translation>Peces capturades per tu (%1 %2)</translation>
+        <translation>Peces que has capturat (%1 %2)</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Un empat per impasse es produeix quan el jugador del qual és el torn no té moviments legals, però el seu rei no està en escac.</translation>
+        <translation>Hi ha taules per ofegat quan el jugador que té el torn no té cap jugada legal, però el seu rei no està en escac.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>estancament (½)</translation>
+        <translation>Ofegat (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Un empat per repetició es produeix quan la mateixa posició apareix tres vegades en el joc amb el mateix jugador a moure i els mateixos moviments possibles.</translation>
+        <translation>Hi ha taules per repetició quan la mateixa posició apareix tres vegades a la partida amb el mateix jugador al torn i les mateixes jugades possibles.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Dibuixa per repetició (½)</translation>
+        <translation>Taules per repetició (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Un empat per la regla dels 50 moviments es produeix quan no s&apos;ha fet cap captura i no s&apos;ha mogut cap peó en els darrers 50 moviments.</translation>
+        <translation>Hi ha taules per la regla de les 50 jugades quan en les últimes 50 jugades no s&apos;ha capturat cap peça ni s&apos;ha mogut cap peó.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Dibuixa per regla de 50 moviments (½)</translation>
+        <translation>Taules per la regla de les 50 jugades (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Es produeix un empat quan cap dels jugadors té material suficient per fer escac i mat al Rei oponent.</translation>
+        <translation>Hi ha taules quan cap jugador no té prou material per fer mat al rei rival.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Dibuixa amb material insuficient (½)</translation>
+        <translation>Taules per material insuficient (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Sorteig acordat de comú acord entre ambdós jugadors.</translation>
+        <translation>Taules per acord mutu entre els dos jugadors.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Sorteig per conveni (½)</translation>
+        <translation>Taules per acord (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw (½)</source>
-        <translation>Sorteig (½)</translation>
+        <translation>Taules (½)</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3756,23 +3756,23 @@ Resultat: %3
     <message>
         <location line="-761"/>
         <source>Checkmate</source>
-        <translation>escac i mat</translation>
+        <translation>Escac i mat</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Resigned</source>
-        <translation>Resignat</translation>
+        <translation>S&apos;ha rendit</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+632"/>
         <source>Time out</source>
-        <translation>Temps mort</translation>
+        <translation>Temps esgotat</translation>
     </message>
     <message>
         <location line="-625"/>
         <source>Abandoned</source>
-        <translation>Abandonat</translation>
+        <translation>Abandonada</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3782,47 +3782,47 @@ Resultat: %3
     <message>
         <location line="+135"/>
         <source>FEN must contain exactly six fields.</source>
-        <translation>FEN ha de contenir exactament sis camps.</translation>
+        <translation>El FEN ha de contenir exactament sis camps.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid board or side-to-move field.</source>
-        <translation>Tauler o camp lateral per moure&apos;s no vàlid.</translation>
+        <translation>El tauler o el camp del bàndol que té el torn no és vàlid.</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Every FEN rank must contain eight squares.</source>
-        <translation>Cada rang FEN ha de contenir vuit caselles.</translation>
+        <translation>Cada fila del FEN ha de contenir vuit caselles.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain exactly one king of each color.</source>
-        <translation>FEN ha de contenir exactament un rei de cada color.</translation>
+        <translation>El FEN ha de contenir exactament un rei de cada color.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters.</source>
-        <translation>Comptadors de moviment FEN no vàlids.</translation>
+        <translation>Els comptadors de jugades del FEN no són vàlids.</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Invalid FEN en-passant square.</source>
-        <translation>FEN en-passant plaça no vàlida.</translation>
+        <translation>La casella d&apos;al pas del FEN no és vàlida.</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Boards out of sync: %1</source>
-        <translation>Taulers fora de sincronització: %1</translation>
+        <translation>Taulers dessincronitzats: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Boards are out of sync — game paused</source>
-        <translation>Els taulers no estan sincronitzats: el joc s&apos;ha posat en pausa</translation>
+        <translation>Els taulers estan dessincronitzats — partida en pausa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chess synchronization error</source>
-        <translation>Error de sincronització d&apos;escacs</translation>
+        <translation>Error de sincronització dels escacs</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3831,56 +3831,56 @@ Resultat: %3
 %1
 
 Open Debug to save the report.</source>
-        <translation>Els taulers no estan sincronitzats i el joc s&apos;ha posat en pausa.
+        <translation>Els taulers estan dessincronitzats i la partida s&apos;ha posat en pausa.
 
 %1
 
-Obriu Debug per desar l&apos;informe.</translation>
+Obre la Depuració per desar l&apos;informe.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
-        <translation>S&apos;ha perdut la connexió amb el teu oponent. El vostre moviment es tornarà a enviar quan torni.</translation>
+        <translation>S&apos;ha perdut la connexió amb el rival. La teva jugada es tornarà a enviar quan es recuperi.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
-        <translation>No s&apos;ha pogut arribar al teu oponent. L&apos;últim moviment no s&apos;ha fet.</translation>
+        <translation>No s&apos;ha pogut contactar amb el rival. L&apos;última jugada no s&apos;ha lliurat.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Connection to your opponent is back.</source>
-        <translation>La connexió amb el teu oponent ha tornat.</translation>
+        <translation>S&apos;ha recuperat la connexió amb el rival.</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Malformed move packet</source>
-        <translation>Paquet de moviment mal format</translation>
+        <translation>Paquet de jugada malformat</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Expected move sequence %1 but received %2</source>
-        <translation>Seqüència de moviment esperada %1 però rebuda %2</translation>
+        <translation>S&apos;esperava la jugada número %1, però s&apos;ha rebut la %2</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Move packet contains an invalid square</source>
-        <translation>El paquet de moviment conté un quadrat no vàlid</translation>
+        <translation>El paquet de jugada conté una casella no vàlida</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Received move %1%2 for the wrong piece or turn</source>
-        <translation>S&apos;ha rebut el moviment %1%2 per a la peça o el torn equivocat</translation>
+        <translation>S&apos;ha rebut la jugada %1%2 per a una peça o un torn equivocats</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Received move %1 is rejected by ChessPosition: %2</source>
-        <translation>ChessPosition rebutja el moviment rebut %1: %2</translation>
+        <translation>ChessPosition ha rebutjat la jugada rebuda %1: %2</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Received move %1%2 is illegal in the local position</source>
-        <translation>El moviment rebut %1%2 és il·legal a la posició local</translation>
+        <translation>La jugada rebuda %1%2 no és legal en la posició local</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -3890,74 +3890,74 @@ Obriu Debug per desar l&apos;informe.</translation>
     <message>
         <location line="+8"/>
         <source>Position hash differs after move %1: local %2, remote %3</source>
-        <translation>L&apos;hash de posició difereix després del moviment %1: local %2, remot %3</translation>
+        <translation>El hash de la posició és diferent després de la jugada %1: local %2, remot %3</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+12"/>
         <source>Draw by threefold repetition</source>
-        <translation>Dibuixa per tres repeticions</translation>
+        <translation>Taules per triple repetició</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 50-move rule</source>
-        <translation>Dibuixa segons la regla dels 50 moviments</translation>
+        <translation>Taules per la regla de les 50 jugades</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+62"/>
         <source>Draw offered by a player</source>
-        <translation>Sorteig ofert per un jugador</translation>
+        <translation>Un jugador ha ofert taules</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Draw offer</source>
-        <translation>Sorteig oferta</translation>
+        <translation>Oferta de taules</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent offers a draw. Accept?</source>
-        <translation>El teu oponent ofereix un empat. Acceptar?</translation>
+        <translation>El rival ofereix taules. Les acceptes?</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Draw offer declined</source>
-        <translation>S&apos;ha rebutjat l&apos;oferta del sorteig</translation>
+        <translation>Oferta de taules rebutjada</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Rematch request declined</source>
-        <translation>S&apos;ha rebutjat la sol·licitud de recuperació</translation>
+        <translation>Petició de revenja rebutjada</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-9"/>
         <location filename="../gui/chess.cpp" line="+10"/>
         <location line="+12"/>
         <source>Game aborted</source>
-        <translation>Joc avortat</translation>
+        <translation>Partida cancel·lada</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+0"/>
         <source>Opponent aborted the game</source>
-        <translation>L&apos;adversari va avortar el joc</translation>
+        <translation>El rival ha cancel·lat la partida</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-1"/>
         <source>Opponent aborted</source>
-        <translation>L&apos;oponent ha avortat</translation>
+        <translation>El rival ha cancel·lat</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+29"/>
         <source>Player resigned</source>
-        <translation>El jugador va dimitir</translation>
+        <translation>El jugador s&apos;ha rendit</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+13"/>
         <source>Draw agreed</source>
-        <translation>El sorteig va estar d&apos;acord</translation>
+        <translation>Taules acordades</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>on time</source>
-        <translation>a temps</translation>
+        <translation>per temps</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3977,39 +3977,39 @@ Obriu Debug per desar l&apos;informe.</translation>
     <message>
         <location line="+1"/>
         <source>Your opponent claimed the win, but this could not be confirmed. The game is not rated.</source>
-        <translation>El teu rival ha reclamat la victòria, però no s&apos;ha pogut confirmar. La partida no puntua.</translation>
+        <translation>El rival ha reclamat la victòria, però no s&apos;ha pogut confirmar. La partida no puntua.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Draw by dead position</source>
-        <translation>Dibuixa per posició morta</translation>
+        <translation>Taules per posició morta</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Draw by fivefold repetition</source>
-        <translation>Dibuixa per cinc vegades la repetició</translation>
+        <translation>Taules per quíntuple repetició</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 75-move rule</source>
-        <translation>Empat segons la regla dels 75 moviments</translation>
+        <translation>Taules per la regla de les 75 jugades</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+132"/>
         <location line="+3"/>
         <source>Check</source>
-        <translation>Comproveu</translation>
+        <translation>Escac</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-4"/>
         <source>Draw by stalemate</source>
-        <translation>Dibuix per estancament</translation>
+        <translation>Taules per ofegat</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+15"/>
         <location line="+1"/>
         <source>Win</source>
-        <translation>Guanyar</translation>
+        <translation>Victòria</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-12"/>
@@ -4019,12 +4019,12 @@ Obriu Debug per desar l&apos;informe.</translation>
     <message>
         <location line="+3"/>
         <source>Opponent left the game</source>
-        <translation>L&apos;adversari va abandonar el joc</translation>
+        <translation>El rival ha abandonat la partida</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+25"/>
         <source>Distant Friend</source>
-        <translation>Amic llunyà</translation>
+        <translation>Amic distant</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4034,7 +4034,7 @@ Obriu Debug per desar l&apos;informe.</translation>
     <message>
         <location line="+69"/>
         <source>Opponent&apos;s turn</source>
-        <translation>El torn de l&apos;oponent</translation>
+        <translation>Torn del rival</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4044,7 +4044,7 @@ Obriu Debug per desar l&apos;informe.</translation>
     <message>
         <location line="+0"/>
         <source>Waiting for opponent</source>
-        <translation>Esperant el rival</translation>
+        <translation>S&apos;espera un rival</translation>
     </message>
 </context>
 </TS>

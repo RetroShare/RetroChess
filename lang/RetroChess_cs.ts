@@ -14,27 +14,27 @@
         <location line="+82"/>
         <location line="+79"/>
         <source>Checker colour</source>
-        <translation>Kontrolní barva</translation>
+        <translation>Barva kamenů</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Accept: the game goes on at twice the stakes and the cube is yours</source>
-        <translation>Přijměte: hra pokračuje při dvojnásobné sázce a kostka je vaše</translation>
+        <translation>Přijmout: hra pokračuje s dvojnásobnou sázkou a kostka je vaše</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Take</source>
-        <translation>Vezměte</translation>
+        <translation>Přijmout</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Refuse: you lose this game at the current cube value</source>
-        <translation>Odmítnout: tuto hru prohrajete s aktuální hodnotou kostky</translation>
+        <translation>Odmítnout: tuto hru prohrajete za aktuální hodnotu kostky</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Drop</source>
-        <translation>Drop</translation>
+        <translation>Vzdát</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -54,38 +54,38 @@
     <message>
         <location line="+28"/>
         <source>Offer to double the stakes before you roll. Your opponent takes (the cube becomes theirs) or drops (and loses the game at the current value).</source>
-        <translation>Před hodem nabídněte zdvojnásobení sázek. Váš soupeř bere (kostka se stane jejich) nebo klesá (a prohrává hru na aktuální hodnotě).</translation>
+        <translation>Nabídněte zdvojnásobení sázky před hodem. Soupeř přijme (kostka je jeho), nebo se vzdá (a prohraje hru za aktuální hodnotu).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Double</source>
-        <translation>Dvojité</translation>
+        <translation>Zdvojnásobit</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>End turn: play the moves you made</source>
-        <translation>Konec tahu: hrajte pohyby, které jste provedli</translation>
+        <translation>Ukončit tah: zahrát provedené posuny</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>End turn</source>
-        <translation>Konec zatáčky</translation>
+        <translation>Ukončit tah</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Undo: take back the last checker you moved</source>
-        <translation>Vrátit zpět: vzít zpět poslední šachovnici, kterou jste přesunuli</translation>
+        <translation>Zpět: vrátit poslední posunutý kámen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation>Vrátit zpět</translation>
+        <translation>Zpět</translation>
     </message>
     <message>
         <location line="+26"/>
         <location line="+3"/>
         <source>Roll the dice</source>
-        <translation>Hoďte kostkou</translation>
+        <translation>Hodit kostkami</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -106,17 +106,17 @@
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="+308"/>
         <source>Connection to your opponent was lost</source>
-        <translation>Spojení s vaším protivníkem bylo ztraceno</translation>
+        <translation>Spojení se soupeřem bylo přerušeno</translation>
     </message>
     <message>
         <location line="+79"/>
         <source>Your opponent resigned — you won the match!</source>
-        <translation>Váš soupeř odstoupil – vyhráli jste zápas!</translation>
+        <translation>Soupeř se vzdal — vyhráli jste zápas!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left — you won the match!</source>
-        <translation>Váš soupeř odešel – vyhráli jste zápas!</translation>
+        <translation>Soupeř odešel — vyhráli jste zápas!</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -126,42 +126,42 @@
     <message>
         <location line="+3"/>
         <source>Your opponent left</source>
-        <translation>Váš soupeř odešel</translation>
+        <translation>Soupeř odešel</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>%1 has your invitation. Waiting for an answer…</source>
-        <translation>%1 má vaše pozvání. Čekání na odpověď…</translation>
+        <translation>%1 má vaši pozvánku. Čeká se na odpověď…</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not verify your opponent&apos;s dice seed. The game was not started.</source>
-        <translation>Nepodařilo se ověřit výchozí kostky vašeho soupeře. Hra nebyla zahájena.</translation>
+        <translation>Nepodařilo se ověřit soupeřův základ pro kostky. Hra nebyla zahájena.</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>Looking for %1 on the network…</source>
-        <translation>Hledání %1 v síti…</translation>
+        <translation>Hledá se %1 v síti…</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>%1 is online, sending the invitation…</source>
-        <translation>%1 je online, odesílá pozvánku…</translation>
+        <translation>%1 je online, pozvánka se odesílá…</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 could not be reached. They may be offline, or their RetroShare is not connected to the network yet.</source>
-        <translation>%1 nelze dosáhnout. Mohou být offline nebo jejich RetroShare ještě není připojeno k síti.</translation>
+        <translation>%1 není dostupný. Možná je offline, nebo jeho RetroShare ještě není připojen k síti.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 is online but did not receive the invitation. They may not have the Backgammon plugin installed or enabled.</source>
-        <translation>%1 je online, ale neobdržela pozvánku. Nemusí mít nainstalovaný nebo povolený zásuvný modul Backgammon.</translation>
+        <translation>%1 je online, ale pozvánku nedostal. Možná nemá nainstalovaný nebo povolený doplněk Backgammon.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>%1 did not answer your invitation.</source>
-        <translation>%1 neodpověděl na vaše pozvání.</translation>
+        <translation>%1 na vaši pozvánku neodpověděl.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -181,15 +181,15 @@
     <message>
         <location line="+11"/>
         <source>Could not start the game</source>
-        <translation>Hru nelze spustit</translation>
+        <translation>Hru se nepodařilo zahájit</translation>
     </message>
     <message numerus="yes">
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184"/>
         <source>First to %n point(s)</source>
         <translation>
-            <numerusform>První až %n bodů</numerusform>
-            <numerusform>První až %n bodů</numerusform>
-            <numerusform>První až %n bodů</numerusform>
+            <numerusform>První do %n bodu</numerusform>
+            <numerusform>První do %n bodů</numerusform>
+            <numerusform>První do %n bodů</numerusform>
         </translation>
     </message>
     <message>
@@ -206,39 +206,39 @@
     <message>
         <location line="-450"/>
         <source>%1 · %2 pips</source>
-        <translation>%1 · %2 pecek</translation>
+        <translation>%1 · %2 pipů</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>Bílá</translation>
+        <translation>Bílý</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Černá</translation>
+        <translation>Černý</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+224"/>
         <source>You</source>
-        <translation>vy</translation>
+        <translation>Vy</translation>
     </message>
     <message>
         <location line="-219"/>
         <location line="+36"/>
         <source>Long Nardy</source>
-        <translation>Dlouhý Nardy</translation>
+        <translation>Dlouhé nardy</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>%1 vs %2 — %3</source>
-        <translation>%1 vs %2 — %3</translation>
+        <translation>%1 proti %2 — %3</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Resign</source>
-        <translation>Odstoupit</translation>
+        <translation>Vzdát se</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -255,70 +255,70 @@
         <location line="+320"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n bodů</numerusform>
-            <numerusform>%n bodů</numerusform>
+            <numerusform>%n bod</numerusform>
+            <numerusform>%n body</numerusform>
             <numerusform>%n bodů</numerusform>
         </translation>
     </message>
     <message>
         <location line="-319"/>
         <source>%1 with %2</source>
-        <translation>%1 s %2</translation>
+        <translation>%1 s hráčem %2</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Čekání, až soupeř přijme</translation>
+        <translation>Čeká se, až soupeř přijme</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invites you to play %1 to %2</source>
-        <translation>Zve vás ke hře %1 až %2</translation>
+        <translation>Zve vás ke hře %1, %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starting the game…</source>
-        <translation>Spouštění hry…</translation>
+        <translation>Hra se spouští…</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Waiting for %1 to take or drop your double</source>
-        <translation>Čekání na %1, aby si vzal nebo upustil svého dvojníka</translation>
+        <translation>Čeká se, zda %1 zdvojnásobení přijme, nebo se vzdá</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles: take or drop?</source>
-        <translation>%1 zdvojnásobí: vzít nebo upustit?</translation>
+        <translation>%1 zdvojnásobuje: přijmout, nebo vzdát?</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: roll the dice</source>
-        <translation>Váš tah: hoďte kostkou</translation>
+        <translation>Jste na tahu: hoďte kostkami</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is rolling</source>
-        <translation>%1 běží</translation>
+        <translation>%1 hází</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: move your checkers</source>
-        <translation>Váš tah: posuňte své dáma</translation>
+        <translation>Jste na tahu: posuňte kameny</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is playing</source>
-        <translation>Hraje se %1</translation>
+        <translation>%1 hraje</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>Připojení ztraceno – opětovné připojení…</translation>
+        <translation>Spojení přerušeno — obnovuje se…</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You play %1.</source>
-        <translation>Hrajete %1.</translation>
+        <translation>Vaše barva: %1.</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -338,37 +338,37 @@
     <message>
         <location line="+2"/>
         <source>Crawford game: no doubling</source>
-        <translation>Hra Crawford: žádné zdvojnásobení</translation>
+        <translation>Crawfordova hra: bez zdvojnásobení</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opening roll: %1 %2, %3 %4. %5 starts.</source>
-        <translation>Otevírací role: %1 %2, %3 %4. %5 začíná.</translation>
+        <translation>Úvodní hod: %1 %2, %3 %4. Začíná %5.</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>%1 rolled %2-%3</source>
-        <translation>%1 válcované %2-%3</translation>
+        <translation>%1 hodil %2-%3</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 cannot move</source>
-        <translation>%1 se nemůže pohybovat</translation>
+        <translation>%1 nemůže táhnout</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>double dropped</source>
-        <translation>dvakrát klesl</translation>
+        <translation>zdvojnásobení odmítnuto</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>backgammon</source>
-        <translation>vrhcáby</translation>
+        <translation>backgammon</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>mars</source>
-        <translation>Mars</translation>
+        <translation>mars</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -379,9 +379,9 @@
         <location line="+1"/>
         <source>%1 won the game: %n point(s)</source>
         <translation>
-            <numerusform>%1 vyhrál zápas: %n bod(ů)</numerusform>
-            <numerusform>%1 vyhrál zápas: %n bod(ů)</numerusform>
-            <numerusform>%1 vyhrál zápas: %n bod(ů)</numerusform>
+            <numerusform>%1 vyhrál hru: %n bod</numerusform>
+            <numerusform>%1 vyhrál hru: %n body</numerusform>
+            <numerusform>%1 vyhrál hru: %n bodů</numerusform>
         </translation>
     </message>
     <message>
@@ -402,22 +402,22 @@
     <message>
         <location line="+13"/>
         <source>You double to %1</source>
-        <translation>Zdvojnásobíte na %1</translation>
+        <translation>Zdvojnásobujete na %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>You take, the cube is at %1</source>
-        <translation>Vezmi, kostka je na %1</translation>
+        <translation>Přijímáte, kostka je na %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You drop</source>
-        <translation>Spadneš</translation>
+        <translation>Vzdáváte se</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Your opponent sent a move that is not legal. The game was stopped.</source>
-        <translation>Váš soupeř poslal tah, který není legální. Hra byla zastavena.</translation>
+        <translation>Soupeř poslal nepovolený tah. Hra byla zastavena.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -427,22 +427,22 @@
     <message>
         <location line="+18"/>
         <source>%1 doubles to %2</source>
-        <translation>%1 se zdvojnásobí na %2</translation>
+        <translation>%1 zdvojnásobuje na %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles to %2. Take and play on for %2 points, or drop and lose %3?</source>
-        <translation>%1 se zdvojnásobí na %2. Berte a hrajte o %2 bodů, nebo prohrajete %3?</translation>
+        <translation>%1 zdvojnásobuje na %2. Přijmout a hrát dál o %2 bodů, nebo se vzdát a prohrát %3?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 takes, the cube is at %2</source>
-        <translation>%1 trvá, kostka je na %2</translation>
+        <translation>%1 přijímá, kostka je na %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 drops</source>
-        <translation>%1 kapky</translation>
+        <translation>%1 se vzdává</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -452,7 +452,7 @@
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation>Prohrál jsi</translation>
+        <translation>Prohráli jste</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -467,18 +467,18 @@
     <message>
         <location line="+29"/>
         <source>Resign this match?</source>
-        <translation>Odstoupit od tohoto zápasu?</translation>
+        <translation>Vzdát tento zápas?</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+15"/>
         <source>You resigned</source>
-        <translation>Dal jsi výpověď</translation>
+        <translation>Vzdali jste se</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Leaving now resigns the match. Leave anyway?</source>
-        <translation>Odchod nyní odstupuje ze zápasu. Přesto odejít?</translation>
+        <translation>Pokud nyní odejdete, vzdáte zápas. Přesto odejít?</translation>
     </message>
 </context>
 <context>
@@ -496,7 +496,7 @@
     <message>
         <location line="+3"/>
         <source>Close this message and look at the board</source>
-        <translation>Zavřete tuto zprávu a podívejte se na nástěnku</translation>
+        <translation>Zavřít tuto zprávu a podívat se na desku</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -506,7 +506,7 @@
     <message>
         <location line="+3"/>
         <source>Close the game window</source>
-        <translation>Zavřete okno hry</translation>
+        <translation>Zavřít okno hry</translation>
     </message>
 </context>
 <context>
@@ -514,17 +514,17 @@
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="-265"/>
         <source>The tunnel service is not available.</source>
-        <translation>Služba tunelu není k dispozici.</translation>
+        <translation>Služba tunelů není dostupná.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not open a tunnel to this identity (error %1).</source>
-        <translation>Nelze otevřít tunel k této identitě (chyba %1).</translation>
+        <translation>Tunel k této identitě se nepodařilo otevřít (chyba %1).</translation>
     </message>
     <message>
         <location line="+403"/>
         <source>Invitation: connecting</source>
-        <translation>Pozvánka: připojení</translation>
+        <translation>Pozvánka: připojování</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -539,27 +539,27 @@
     <message>
         <location line="+1"/>
         <source>Starting</source>
-        <translation>Spuštění</translation>
+        <translation>Spouští se</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Playing, reconnecting</source>
-        <translation>Hraní, opětovné připojení</translation>
+        <translation>Hraje se, obnovuje se spojení</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Playing, game %1</source>
-        <translation>Hraní, hra %1</translation>
+        <translation>Hraje se, hra %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Match over</source>
-        <translation>Konec zápasu</translation>
+        <translation>Zápas skončil</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Idle (kept for a rematch)</source>
-        <translation>Nečinný (nechán pro odvetný zápas)</translation>
+        <translation>Nečinné (ponecháno pro odvetu)</translation>
     </message>
 </context>
 <context>
@@ -576,14 +576,14 @@
         <location filename="../backgammon/gui/BackgammonSettingsWidget.ui" line="+39"/>
         <location line="+33"/>
         <source>General</source>
-        <translation>Generál</translation>
+        <translation>Obecné</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+97"/>
         <location line="+7"/>
         <source>Board</source>
-        <translation>deska</translation>
+        <translation>Deska</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -596,7 +596,7 @@
         <location line="+272"/>
         <location line="+7"/>
         <source>Debug</source>
-        <translation>Ladit</translation>
+        <translation>Ladění</translation>
     </message>
     <message>
         <location line="-254"/>
@@ -606,27 +606,27 @@
     <message>
         <location line="+6"/>
         <source>Open the game window when an invitation arrives</source>
-        <translation>Když přijde pozvánka, otevřete okno hry</translation>
+        <translation>Otevřít okno hry, když přijde pozvánka</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>When off, invitations wait in &quot;Your games&quot; on the Backgammon page</source>
-        <translation>Když je vypnuto, pozvánky čekají v části „Vaše hry“ na stránce Backgammon</translation>
+        <translation>Je-li vypnuto, pozvánky čekají v části „Vaše hry“ na stránce Backgammon</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Only accept invitations from my contacts</source>
-        <translation>Přijímejte pouze pozvánky od mých kontaktů</translation>
+        <translation>Přijímat pozvánky jen od mých kontaktů</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations from identities that are not in your contacts are ignored. Banned identities are always ignored.</source>
-        <translation>Pozvánky od identit, které nejsou ve vašich kontaktech, jsou ignorovány. Zakázané identity jsou vždy ignorovány.</translation>
+        <translation>Pozvánky od identit, které nejsou ve vašich kontaktech, se ignorují. Zakázané identity se ignorují vždy.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Show a toaster for new invitations</source>
-        <translation>Ukažte toustovač pro nové pozvánky</translation>
+        <translation>Zobrazit vyskakovací oznámení u nových pozvánek</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -636,57 +636,57 @@
     <message>
         <location line="+32"/>
         <source>Game window background in the board&apos;s colours</source>
-        <translation>Pozadí herního okna v barvách desky</translation>
+        <translation>Pozadí okna hry v barvách desky</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Fill the game window around the board with a colour that suits the board: green for the wooden boards, dark red for Marrakesh, ...</source>
-        <translation>Vyplňte herní okénko kolem hrací desky barvou, která se k hrací desce hodí: zelená pro dřevěné desky, tmavě červená pro Marrakesh, ...</translation>
+        <translation>Vyplnit okno kolem desky barvou, která se k ní hodí: zelená pro dřevěné desky, tmavě červená pro Marrákeš, ...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open games change colour right away.</source>
-        <translation>Otevřené hry okamžitě změní barvu.</translation>
+        <translation>Otevřené hry změní barvu okamžitě.</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Play sounds</source>
-        <translation>Přehrát zvuky</translation>
+        <translation>Přehrávat zvuky</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Volume:</source>
-        <translation>Objem:</translation>
+        <translation>Hlasitost:</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Play a sound when (double-click an entry to hear it):</source>
-        <translation>Přehrát zvuk, když (poklepáním na záznam jej uslyšíte):</translation>
+        <translation>Přehrát zvuk, když (dvojitým kliknutím na položku si ho poslechnete):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>No sound plays while RetroShare&apos;s sounds are muted.</source>
-        <translation>Když jsou zvuky RetroShare ztlumené, nehraje se žádný zvuk.</translation>
+        <translation>Dokud jsou zvuky RetroShare ztlumené, nepřehraje se žádný zvuk.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Log tunnel activity</source>
-        <translation>Zaznamenat aktivitu tunelu</translation>
+        <translation>Zaznamenávat aktivitu tunelů</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tunnel requests, status changes, packets sent and received, reconnections and closed tunnels (backgammon_tunnels.log)</source>
-        <translation>Požadavky na tunely, změny stavu, odeslané a přijaté pakety, opětovné připojení a uzavřené tunely (backgammon_tunnels.log)</translation>
+        <translation>Požadavky na tunely, změny stavu, odeslané a přijaté pakety, obnovená spojení a zavřené tunely (backgammon_tunnels.log)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Log game activity</source>
-        <translation>Log herní aktivity</translation>
+        <translation>Zaznamenávat aktivitu her</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations (also the ones refused, and why), match start and end, dice, turns and doubles (backgammon_activity.log)</source>
-        <translation>Pozvánky (i ty odmítnuté a proč), začátek a konec zápasu, kostky, tahy a čtyřhry (backgammon_activity.log)</translation>
+        <translation>Pozvánky (i odmítnuté a proč), začátek a konec zápasů, kostky, tahy a zdvojnásobení (backgammon_activity.log)</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -696,22 +696,22 @@
     <message>
         <location line="+3"/>
         <source>Open the RetroChess debug window: Backgammon packets, tunnels and matches next to the chess ones. Works without logging.</source>
-        <translation>Otevřete okno ladění RetroChess: Backgammonové balíčky, tunely a zápasy vedle šachových. Funguje bez protokolování.</translation>
+        <translation>Otevře okno ladění RetroChess: pakety, tunely a zápasy backgammonu vedle šachových. Funguje i bez zaznamenávání.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open log folder</source>
-        <translation>Otevřete složku protokolu</translation>
+        <translation>Otevřít složku se záznamy</translation>
     </message>
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsWidget.cpp" line="+113"/>
         <source>Logs are written to the console only.</source>
-        <translation>Protokoly se zapisují pouze do konzole.</translation>
+        <translation>Záznamy se zapisují pouze do konzole.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Log files are written to %1</source>
-        <translation>Soubory protokolu se zapisují do %1</translation>
+        <translation>Soubory záznamů se zapisují do %1</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -740,62 +740,62 @@
     <message>
         <location line="+1"/>
         <source>Dice rolled</source>
-        <translation>Kostky vrženy</translation>
+        <translation>Kostky hozeny</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You move a checker</source>
-        <translation>Přesuneš dámu</translation>
+        <translation>Posunete kámen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Opponent plays a turn</source>
-        <translation>Soupeř hraje tah</translation>
+        <translation>Soupeř odehraje tah</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No legal move (dance)</source>
-        <translation>Žádný legální pohyb (tanec)</translation>
+        <translation>Žádný povolený tah (tanec)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resignation</source>
-        <translation>Rezignace</translation>
+        <translation>Vzdání se</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game won</source>
-        <translation>Vyhraná hra</translation>
+        <translation>Hra vyhrána</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game lost</source>
-        <translation>Hra prohraná</translation>
+        <translation>Hra prohrána</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match won</source>
-        <translation>Vyhraný zápas</translation>
+        <translation>Zápas vyhrán</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match lost</source>
-        <translation>Zápas prohraný</translation>
+        <translation>Zápas prohrán</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double offered</source>
-        <translation>Dvojité nabízeno</translation>
+        <translation>Zdvojnásobení nabídnuto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double taken</source>
-        <translation>Dvakrát vzato</translation>
+        <translation>Zdvojnásobení přijato</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double dropped</source>
-        <translation>Double spadl</translation>
+        <translation>Zdvojnásobení odmítnuto</translation>
     </message>
 </context>
 <context>
@@ -814,7 +814,7 @@
     <message>
         <location line="+4"/>
         <source>Long Nardy</source>
-        <translation>Dlouhý Nardy</translation>
+        <translation>Dlouhé nardy</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -824,21 +824,21 @@
     <message>
         <location line="+1"/>
         <source>%1 invites you to play %2 to %3.</source>
-        <translation>%1 vás zve ke hře %2 až %3.</translation>
+        <translation>%1 vás zve ke hře %2, %3.</translation>
     </message>
     <message numerus="yes">
         <location line="+2"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n bodů</numerusform>
-            <numerusform>%n bodů</numerusform>
+            <numerusform>%n bod</numerusform>
+            <numerusform>%n body</numerusform>
             <numerusform>%n bodů</numerusform>
         </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Someone invites you to play Backgammon.</source>
-        <translation>Někdo vás zve ke hře Backgammon.</translation>
+        <translation>Někdo vás zve na backgammon.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -860,17 +860,17 @@
         <location filename="../backgammon/gui/BoardWidget.cpp" line="+402"/>
         <location line="+567"/>
         <source>Double</source>
-        <translation>Dvojité</translation>
+        <translation>Zdvojnásobit</translation>
     </message>
     <message>
         <location line="-561"/>
         <source>You can double before rolling when the cube is in the middle or yours (not in the Crawford game).</source>
-        <translation>Když je kostka uprostřed nebo je vaše, můžete před hodem zdvojnásobit (ne ve hře Crawford).</translation>
+        <translation>Před hodem můžete zdvojnásobit, když je kostka uprostřed nebo vaše (ne v Crawfordově hře).</translation>
     </message>
     <message>
         <location line="+556"/>
         <source>Roll</source>
-        <translation>Roll</translation>
+        <translation>Hodit</translation>
     </message>
 </context>
 <context>
@@ -878,32 +878,32 @@
     <message>
         <location filename="../gui/ChessDebugWidget.cpp" line="+48"/>
         <source>RetroChess Debug</source>
-        <translation>RetroChess Debug</translation>
+        <translation>Ladění RetroChess</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>FEN position</source>
-        <translation>Poloha FEN</translation>
+        <translation>Pozice FEN</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Copy FEN</source>
-        <translation>Zkopírujte FEN</translation>
+        <translation>Kopírovat FEN</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy report</source>
-        <translation>Zkopírujte zprávu</translation>
+        <translation>Kopírovat hlášení</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Save report</source>
-        <translation>Uložit zprávu</translation>
+        <translation>Uložit hlášení</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Save chess debug report</source>
-        <translation>Uložit zprávu o ladění šachů</translation>
+        <translation>Uložit šachové hlášení o ladění</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -913,7 +913,7 @@
     <message>
         <location line="+4"/>
         <source>Save failed</source>
-        <translation>Uložení se nezdařilo</translation>
+        <translation>Uložení selhalo</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -926,7 +926,7 @@
     <message>
         <location filename="../gui/ChessGameReviewDialog.cpp" line="+85"/>
         <source>Review: %1 vs %2</source>
-        <translation>Recenze: %1 vs %2</translation>
+        <translation>Přehled: %1 proti %2</translation>
     </message>
     <message>
         <location line="+108"/>
@@ -934,8 +934,8 @@
 Black: %2
 Result: %3
 %4</source>
-        <translation>Bílá: %1
-Černá: %2
+        <translation>Bílý: %1
+Černý: %2
 Výsledek: %3
 %4</translation>
     </message>
@@ -947,12 +947,12 @@ Výsledek: %3
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>Bílá</translation>
+        <translation>Bílý</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Černá</translation>
+        <translation>Černý</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -968,7 +968,7 @@ Výsledek: %3
         <location line="+1"/>
         <location line="+94"/>
         <source>Play</source>
-        <translation>hrát</translation>
+        <translation>Přehrát</translation>
     </message>
     <message>
         <location line="-93"/>
@@ -983,102 +983,102 @@ Výsledek: %3
     <message>
         <location line="+92"/>
         <source>Pause</source>
-        <translation>Pauza</translation>
+        <translation>Pozastavit</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Checkmate</source>
-        <translation>Mat</translation>
+        <translation>Šach mat</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Resigned</source>
-        <translation>Odstoupil</translation>
+        <translation>Vzdal se</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Time out</source>
-        <translation>Časový limit</translation>
+        <translation>Čas vypršel</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Abandoned</source>
-        <translation>Opuštěný</translation>
+        <translation>Opustil hru</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Defeat</source>
-        <translation>Porážka</translation>
+        <translation>Prohra</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Remíza v patové situaci nastane, když hráč, který je na řadě, nemá žádné povolené tahy, ale jeho král není v šachu.</translation>
+        <translation>Remíza patem nastane, když hráč na tahu nemá žádný povolený tah, ale jeho král není v šachu.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>Patová situace (½)</translation>
+        <translation>Pat (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>K remíze opakováním dochází, když se ve hře objeví třikrát stejná pozice se stejným hráčem na tah a stejnými možnými tahy.</translation>
+        <translation>Remíza opakováním nastane, když se v partii třikrát objeví stejná pozice se stejným hráčem na tahu a stejnými možnými tahy.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Kreslit opakováním (½)</translation>
+        <translation>Remíza opakováním (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>K remíze podle pravidla 50 tahů dojde, když nebylo provedeno žádné zachycení a žádný pěšec nebyl tažen v posledních 50 tahech.</translation>
+        <translation>Remíza podle pravidla 50 tahů nastane, když se v posledních 50 tazích nebralo ani netáhlo pěšcem.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Kresli podle pravidla 50 tahů (½)</translation>
+        <translation>Remíza podle pravidla 50 tahů (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Remíza nastane, když ani jeden z hráčů nemá dostatek materiálu, aby dal mat soupeři králi.</translation>
+        <translation>Remíza nastane, když žádný z hráčů nemá dost materiálu na mat soupeřovu králi.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Kreslit nedostatečným materiálem (½)</translation>
+        <translation>Remíza pro nedostatek materiálu (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Losování dohodnuto po vzájemné dohodě obou hráčů.</translation>
+        <translation>Remíza vzájemnou dohodou obou hráčů.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Slosování po dohodě (½)</translation>
+        <translation>Remíza dohodou (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The game ended in a draw.</source>
-        <translation>Utkání skončilo remízou.</translation>
+        <translation>Partie skončila remízou.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw (½)</source>
-        <translation>Kreslit (½)</translation>
+        <translation>Remíza (½)</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Winner</source>
-        <translation>vítěz</translation>
+        <translation>Vítěz</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Game ended</source>
-        <translation>Hra skončila</translation>
+        <translation>Partie skončila</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1097,12 +1097,12 @@ Výsledek: %3
     <message>
         <location line="+12"/>
         <source>Unlimited</source>
-        <translation>Neomezené</translation>
+        <translation>Bez omezení</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Real time</source>
-        <translation>v reálném čase</translation>
+        <translation>Reálný čas</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1112,12 +1112,12 @@ Výsledek: %3
     <message>
         <location line="+6"/>
         <source>White</source>
-        <translation>Bílá</translation>
+        <translation>Bílý</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Černá</translation>
+        <translation>Černý</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1127,22 +1127,22 @@ Výsledek: %3
     <message>
         <location line="+27"/>
         <source>Create lobby game</source>
-        <translation>Vytvořte lobby hru</translation>
+        <translation>Vytvořit hru v lobby</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Take all the time you need</source>
-        <translation>Vezměte si všechen čas, který potřebujete</translation>
+        <translation>Vezměte si tolik času, kolik potřebujete</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Minutes per side</source>
-        <translation>Minuty na stranu</translation>
+        <translation>Minut na hráče</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Increment in seconds</source>
-        <translation>Přírůstek v sekundách</translation>
+        <translation>Přídavek v sekundách</translation>
     </message>
 </context>
 <context>
@@ -1155,22 +1155,22 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>Show spectators connected through you. Viewers connected through your opponent are not included.</source>
-        <translation>Ukažte divákům připojené skrze vás. Diváci připojení přes vašeho soupeře nejsou zahrnuti.</translation>
+        <translation>Zobrazit diváky připojené přes vás. Diváci připojení přes soupeře nejsou zahrnuti.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Watching your game</source>
-        <translation>Sledování vaší hry</translation>
+        <translation>Sledují vaši partii</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Spectators connected through you</source>
-        <translation>Diváci připojeni přes vás</translation>
+        <translation>Diváci připojení přes vás</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Watchers</source>
-        <translation>Strážci</translation>
+        <translation>Diváci</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -1183,7 +1183,7 @@ Výsledek: %3
     <message>
         <location filename="../gui/toaster/ChessToaster.ui" line="+177"/>
         <source>Accept Chess invite</source>
-        <translation>Přijměte pozvání na šachy</translation>
+        <translation>Přijmout pozvánku na šachy</translation>
     </message>
     <message>
         <location filename="../gui/toaster/ChessToaster.cpp" line="+34"/>
@@ -1203,12 +1203,12 @@ Výsledek: %3
     <message>
         <location line="+2"/>
         <source>%1 wants to join your unlimited game.</source>
-        <translation>%1 se chce připojit k vaší neomezené hře.</translation>
+        <translation>%1 se chce připojit k vaší neomezené partii.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 wants to join your %2 game.</source>
-        <translation>%1 se chce připojit k vaší hře %2.</translation>
+        <translation>%1 se chce připojit k vaší partii %2.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1230,12 +1230,12 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>%1 offers a %2 game.</source>
-        <translation>%1 nabízí hru %2.</translation>
+        <translation>%1 nabízí partii %2.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept challenge</source>
-        <translation>Přijměte výzvu</translation>
+        <translation>Přijmout výzvu</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1245,12 +1245,12 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>%1 is inviting you to play chess.</source>
-        <translation>%1 vás zve ke hře šachů.</translation>
+        <translation>%1 vás zve na partii šachů.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Accept chess invite</source>
-        <translation>Přijměte pozvání na šachy</translation>
+        <translation>Přijmout pozvánku na šachy</translation>
     </message>
 </context>
 <context>
@@ -1259,7 +1259,7 @@ Výsledek: %3
         <location filename="../4connect/FourConnect.cpp" line="+264"/>
         <location line="+54"/>
         <source>Connect Four</source>
-        <translation>Připojte čtyři</translation>
+        <translation>Čtyři v řadě</translation>
     </message>
     <message>
         <location line="-36"/>
@@ -1274,27 +1274,27 @@ Výsledek: %3
     <message>
         <location line="+3"/>
         <source>You · Red</source>
-        <translation>Vy · Červená</translation>
+        <translation>Vy · Červený</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You · Yellow</source>
-        <translation>Vy · Žlutá</translation>
+        <translation>Vy · Žlutý</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Resign this game?</source>
-        <translation>Odstoupit od této hry?</translation>
+        <translation>Vzdát tuto hru?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Leaving now resigns the game. Leave anyway?</source>
-        <translation>Opuštěním nyní odstoupíte ze hry. Přesto odejít?</translation>
+        <translation>Pokud nyní odejdete, vzdáte hru. Přesto odejít?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You resigned.</source>
-        <translation>Dal jsi výpověď.</translation>
+        <translation>Vzdali jste se.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1304,7 +1304,7 @@ Výsledek: %3
     <message>
         <location line="+0"/>
         <source>Resign</source>
-        <translation>Odstoupit</translation>
+        <translation>Vzdát se</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1324,32 +1324,32 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Čekání, až soupeř přijme</translation>
+        <translation>Čeká se, až soupeř přijme</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited you to play Connect Four</source>
-        <translation>Zve vás ke hře Connect Four</translation>
+        <translation>Pozval vás ke hře Čtyři v řadě</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Confirming game start…</source>
-        <translation>Potvrzení spuštění hry…</translation>
+        <translation>Potvrzuje se začátek hry…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your turn — choose a column</source>
-        <translation>Jste na řadě – vyberte sloupec</translation>
+        <translation>Jste na tahu — vyberte sloupec</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent’s turn</source>
-        <translation>Na řadě je soupeř</translation>
+        <translation>Na tahu je soupeř</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>Připojení ztraceno – opětovné připojení…</translation>
+        <translation>Spojení přerušeno — obnovuje se…</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -1359,17 +1359,17 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation>Prohrál jsi</translation>
+        <translation>Prohráli jste</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw</source>
-        <translation>Kreslit</translation>
+        <translation>Remíza</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Connect Four — %1</source>
-        <translation>Connect Four — %1</translation>
+        <translation>Čtyři v řadě — %1</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -1379,17 +1379,17 @@ Výsledek: %3
     <message>
         <location line="+21"/>
         <source>%1. Col %2, %3</source>
-        <translation>%1. Sloupec %2, %3</translation>
+        <translation>%1. Sloup. %2, %3</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Four in a row — well played.</source>
-        <translation>Čtyři v řadě – dobře zahrané.</translation>
+        <translation>Čtyři v řadě — dobře zahráno.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent connected four.</source>
-        <translation>Váš soupeř připojil čtyři.</translation>
+        <translation>Soupeř spojil čtyři.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1418,7 +1418,7 @@ Výsledek: %3
     <message>
         <location line="+10"/>
         <source>Rematch</source>
-        <translation>Rematch</translation>
+        <translation>Odveta</translation>
     </message>
 </context>
 <context>
@@ -1431,33 +1431,33 @@ Výsledek: %3
     <message>
         <location line="+70"/>
         <source>RetroChess</source>
-        <translation>Retrošachy</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+44"/>
         <location filename="../gui/NEMainpage.cpp" line="+1301"/>
         <source>Chess Room</source>
-        <translation>Šachovna</translation>
+        <translation>Šachová místnost</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>font-size: 18pt; font-weight: bold;</source>
-        <translation>velikost písma: 18pt; váha písma: tučné;</translation>
+        <translation>font-size: 18pt; font-weight: bold;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Official RetroChess Room</source>
-        <translation>Oficiální retro šachová místnost</translation>
+        <translation>Oficiální místnost RetroChess</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Meet RetroChess players and arrange games in the official RetroShare chat room.</source>
-        <translation>Seznamte se s hráči RetroChess a domluvte si hry v oficiální chatovací místnosti RetroShare.</translation>
+        <translation>Potkejte hráče RetroChess a domluvte si partie v oficiální diskusní místnosti RetroShare.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Searching for the official room…</source>
-        <translation>Hledání oficiální místnosti…</translation>
+        <translation>Hledá se oficiální místnost…</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -1479,12 +1479,12 @@ Výsledek: %3
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Show only online players&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Zobrazit pouze online hráče&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Zobrazit pouze hráče online&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Add Chess player</source>
-        <translation>Přidat hráče šachu</translation>
+        <translation>Přidat šachistu</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1495,7 +1495,7 @@ Výsledek: %3
         <location line="+43"/>
         <location line="+133"/>
         <source>Player</source>
-        <translation>Přehrávač</translation>
+        <translation>Hráč</translation>
     </message>
     <message>
         <location line="-128"/>
@@ -1508,17 +1508,17 @@ Výsledek: %3
         <location line="+158"/>
         <location filename="../gui/NEMainpage.cpp" line="+2181"/>
         <source>Last seen</source>
-        <translation>Naposledy viděno</translation>
+        <translation>Naposledy viděn</translation>
     </message>
     <message>
         <location line="-149"/>
         <source>Available players</source>
-        <translation>Dostupné hráče</translation>
+        <translation>Dostupní hráči</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Open Game Setup to create a lobby game seek</source>
-        <translation>Otevřete Nastavení hry a vytvořte hledání hry v lobby</translation>
+        <translation>Otevřít nastavení hry a nabídnout partii v lobby</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1530,13 +1530,13 @@ Výsledek: %3
     <message>
         <location line="+30"/>
         <source>Tell other chess players that you are not available for a new game.</source>
-        <translation>Řekněte ostatním šachistům, že nejste k dispozici pro novou hru.</translation>
+        <translation>Oznámit ostatním šachistům, že nejste k dispozici pro novou partii.</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/NEMainpage.cpp" line="-2162"/>
         <source>Busy</source>
-        <translation>Zaneprázdněný</translation>
+        <translation>Zaneprázdněn</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1572,7 +1572,7 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>Rating</source>
-        <translation>Hodnocení</translation>
+        <translation>Rating</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1609,12 +1609,12 @@ Výsledek: %3
     <message>
         <location line="+29"/>
         <source>Game History</source>
-        <translation>Historie hry</translation>
+        <translation>Historie her</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Saved games will appear here for replay and analysis.</source>
-        <translation>Zde se zobrazí uložené hry pro přehrání a analýzu.</translation>
+        <translation>Zde se zobrazí uložené partie k přehrání a analýze.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1622,13 +1622,13 @@ Výsledek: %3
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
         <location line="+1392"/>
         <source>Review</source>
-        <translation>Recenze</translation>
+        <translation>Prohlédnout</translation>
     </message>
     <message>
         <location line="-49"/>
         <location filename="../gui/NEMainpage.cpp" line="-1390"/>
         <source>Export PGN</source>
-        <translation>Export PGN</translation>
+        <translation>Exportovat PGN</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1644,12 +1644,12 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>White</source>
-        <translation>Bílá</translation>
+        <translation>Bílý</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Black</source>
-        <translation>Černá</translation>
+        <translation>Černý</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1659,7 +1659,7 @@ Výsledek: %3
     <message>
         <location line="+10"/>
         <source>Moves</source>
-        <translation>Pohyby</translation>
+        <translation>Tahy</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -1669,17 +1669,17 @@ Výsledek: %3
     <message>
         <location line="+8"/>
         <source>Game:</source>
-        <translation>hra:</translation>
+        <translation>Hra:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Each game has its own leaderboard</source>
-        <translation>Každá hra má svůj vlastní žebříček</translation>
+        <translation>Každá hra má vlastní žebříček</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Chess</source>
-        <translation>šachy</translation>
+        <translation>Šachy</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1691,7 +1691,7 @@ Výsledek: %3
     <message>
         <location line="+23"/>
         <source>Standard Glicko-2 rating. A game is counted after both players publish the same signed result.</source>
-        <translation>Standardní hodnocení Glicko-2. Hra se počítá poté, co oba hráči publikují stejný podepsaný výsledek.</translation>
+        <translation>Standardní rating Glicko-2. Partie se počítá, když oba hráči zveřejní stejný podepsaný výsledek.</translation>
     </message>
     <message>
         <location line="+80"/>
@@ -1701,7 +1701,7 @@ Výsledek: %3
     <message>
         <location line="+3"/>
         <source>Board, pieces, sounds, notifications and identities of RetroChess</source>
-        <translation>Deska, kousky, zvuky, upozornění a identity RetroChess</translation>
+        <translation>Deska, figurky, zvuky, oznámení a identity RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1711,7 +1711,7 @@ Výsledek: %3
     <message>
         <location line="+3"/>
         <source>Board, sounds, invitations and debug settings of Backgammon</source>
-        <translation>Deska, zvuky, pozvánky a nastavení ladění Backgammonu</translation>
+        <translation>Nastavení desky, zvuků, pozvánek a ladění backgammonu</translation>
     </message>
     <message>
         <location filename="../gui/NEMainpage.cpp" line="-819"/>
@@ -1724,12 +1724,12 @@ Výsledek: %3
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
-        <translation>Přeneste toto aktivní herní okno dopředu</translation>
+        <translation>Přenést toto aktivní okno hry do popředí</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>Watch Game</source>
-        <translation>Sledujte hru</translation>
+        <translation>Sledovat partii</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1737,7 +1737,7 @@ Výsledek: %3
         <location line="+28"/>
         <location line="+75"/>
         <source>Watch this live chess game as a spectator</source>
-        <translation>Sledujte tuto šachovou hru živě jako divák</translation>
+        <translation>Sledovat tuto šachovou partii živě jako divák</translation>
     </message>
     <message>
         <location line="-821"/>
@@ -1750,7 +1750,7 @@ Výsledek: %3
         <location line="+838"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
-        <translation>Přeneste tento zápas s backgammonem do popředí</translation>
+        <translation>Přenést tento zápas backgammonu do popředí</translation>
     </message>
     <message>
         <location line="-772"/>
@@ -1771,12 +1771,12 @@ Výsledek: %3
     <message>
         <location line="+165"/>
         <source>Delete (%1 games)</source>
-        <translation>Smazat (%1 her)</translation>
+        <translation>Smazat (%1 partií)</translation>
     </message>
     <message>
         <location line="+93"/>
         <source>Unknown</source>
-        <translation>Neznámý</translation>
+        <translation>Neznámé</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1786,17 +1786,17 @@ Výsledek: %3
     <message>
         <location line="+0"/>
         <source>Available</source>
-        <translation>K dispozici</translation>
+        <translation>Dostupný</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Playing</source>
-        <translation>Hraní</translation>
+        <translation>Hraje</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Checking...</source>
-        <translation>Kontrola...</translation>
+        <translation>Ověřuje se...</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1816,17 +1816,17 @@ Výsledek: %3
     <message>
         <location line="+2"/>
         <source>Invited to play %1. Click to accept.</source>
-        <translation>Pozván ke hře %1. Kliknutím přijmete.</translation>
+        <translation>Pozvánka na %1. Kliknutím přijmete.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited by player. Click to accept and start the game.</source>
-        <translation>Pozván hráčem. Kliknutím přijmete a spustíte hru.</translation>
+        <translation>Pozvánka od hráče. Kliknutím přijmete a zahájíte partii.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Pending...</source>
-        <translation>Čeká na vyřízení...</translation>
+        <translation>Čeká se...</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1847,12 +1847,12 @@ Výsledek: %3
     <message>
         <location line="-1851"/>
         <source>Play</source>
-        <translation>hrát</translation>
+        <translation>Přehrát</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept %1 challenge</source>
-        <translation>Přijměte výzvu %1</translation>
+        <translation>Přijmout výzvu %1</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1868,33 +1868,33 @@ Výsledek: %3
     <message>
         <location line="-1796"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
-        <translation>Před pozváním hráčů vyberte svou šachovou identitu v šachovém profilu.</translation>
+        <translation>Před pozváním hráčů si vyberte šachovou identitu v šachovém profilu.</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+1874"/>
         <source>The chess invitation could not be sent.</source>
-        <translation>Šachovou pozvánku se nepodařilo odeslat.</translation>
+        <translation>Pozvánku na šachy se nepodařilo odeslat.</translation>
     </message>
     <message>
         <location line="-1841"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Hodnocení: %1 (%2, %3 hry)</translation>
+        <translation>Rating: %1 (%2, %3 partií)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Provisional</source>
-        <translation>Prozatímní</translation>
+        <translation>Předběžný</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Rated</source>
-        <translation>Hodnoceno</translation>
+        <translation>Hodnocený</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Odchylka hodnocení: %1 (nižší znamená spolehlivější)</translation>
+        <translation>Odchylka ratingu: %1 (nižší znamená spolehlivější)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1909,24 +1909,24 @@ Výsledek: %3
     <message>
         <location line="+2"/>
         <source>Default rating: 1500 (Provisional, no games recorded yet)</source>
-        <translation>Výchozí hodnocení: 1500 (Prozatímní, zatím nebyly zaznamenány žádné hry)</translation>
+        <translation>Výchozí rating: 1500 (předběžný, zatím žádné partie)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Default RD: 350 (Provisional)</source>
-        <translation>Výchozí RD: 350 (prozatímní)</translation>
+        <translation>Výchozí RD: 350 (předběžná)</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+98"/>
         <source>Unlimited</source>
-        <translation>Neomezené</translation>
+        <translation>Bez omezení</translation>
     </message>
     <message>
         <location line="-81"/>
         <location line="+82"/>
         <source>Casual</source>
-        <translation>Neformální</translation>
+        <translation>Přátelská</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -1946,7 +1946,7 @@ Výsledek: %3
     <message>
         <location line="+2"/>
         <source>Backgammon received</source>
-        <translation>Vrhcáby přijaty</translation>
+        <translation>Backgammon přijat</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1956,12 +1956,12 @@ Výsledek: %3
     <message>
         <location line="+19"/>
         <source>Reject the invitation (chess first, then Backgammon)</source>
-        <translation>Odmítněte pozvání (nejdříve šachy, potom Backgammon)</translation>
+        <translation>Odmítnout pozvánku (nejprve šachy, pak backgammon)</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The rejection could not be sent. Please try again.</source>
-        <translation>Odmítnutí nebylo možné odeslat. Zkuste to prosím znovu.</translation>
+        <translation>Odmítnutí se nepodařilo odeslat. Zkuste to znovu.</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -1971,7 +1971,7 @@ Výsledek: %3
     <message>
         <location line="+9"/>
         <source>Waiting for opponent</source>
-        <translation>Čekání na soupeře</translation>
+        <translation>Čeká se na soupeře</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -1987,34 +1987,34 @@ Výsledek: %3
     <message>
         <location line="-1601"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
-        <translation>Uložené šachové kontakty uchovávají všechny uložené hráče, včetně offline kontaktů. Dostupní nebo pozvaní hráči zobrazují hráče připravené na hru a příchozí nebo odchozí pozvánky. Klepněte pravým tlačítkem nebo poklepejte na hráče pro akce.</translation>
+        <translation>Uložené šachové kontakty uchovávají všechny uložené hráče včetně kontaktů offline. Dostupní nebo pozvaní hráči zobrazují hráče připravené na partii a přijaté nebo odeslané pozvánky. Akce zobrazíte kliknutím pravým tlačítkem nebo dvojitým kliknutím na hráče.</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Watch</source>
-        <translation>Sledujte</translation>
+        <translation>Sledovat</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+73"/>
         <source>%1 — %2 (Contact Match)</source>
-        <translation>%1 — %2 (shoda kontaktů)</translation>
+        <translation>%1 — %2 (zápas kontaktů)</translation>
     </message>
     <message>
         <location line="-69"/>
         <location line="+80"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
-        <translation>Aktivní shoda mezi %1 (%2) a %3 (%4)</translation>
+        <translation>Probíhající zápas mezi %1 (%2) a %3 (%4)</translation>
     </message>
     <message>
         <location line="-43"/>
         <source>%1 — %2 (%3)</source>
-        <translation>%1 – %2 (%3)</translation>
+        <translation>%1 — %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon match between %1 (%2) and %3 (%4)</source>
-        <translation>Backgammon zápas mezi %1 (%2) a %3 (%4)</translation>
+        <translation>Zápas backgammonu mezi %1 (%2) a %3 (%4)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2024,122 +2024,122 @@ Výsledek: %3
     <message>
         <location line="+55"/>
         <source>White: %1 — Black: %2 (%3)</source>
-        <translation>Bílá: %1 — Černá: %2 (%3)</translation>
+        <translation>Bílý: %1 — Černý: %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your Backgammon match: %1</source>
-        <translation>Váš zápas v backgammonu: %1</translation>
+        <translation>Váš zápas backgammonu: %1</translation>
     </message>
     <message>
         <location line="+76"/>
         <location line="+49"/>
         <source>Connected to the official RetroChess lobby.</source>
-        <translation>Připojeno k oficiální lobby RetroChess.</translation>
+        <translation>Připojeno k oficiálnímu lobby RetroChess.</translation>
     </message>
     <message>
         <location line="-32"/>
         <source>Searching for official lobby 0174BD3E49231CDA…</source>
-        <translation>Vyhledávání oficiální lobby 0174BD3E49231CDA…</translation>
+        <translation>Hledá se oficiální lobby 0174BD3E49231CDA…</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>A PGP-linked GXS identity is required to join this lobby.</source>
-        <translation>Pro připojení k této lobby je vyžadována identita GXS spojená s PGP.</translation>
+        <translation>Pro vstup do tohoto lobby je potřeba identita GXS propojená s PGP.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The official lobby was found, but joining failed. Retrying…</source>
-        <translation>Oficiální lobby byla nalezena, ale připojení se nezdařilo. Opakování…</translation>
+        <translation>Oficiální lobby bylo nalezeno, ale vstup selhal. Zkouší se znovu…</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>The official lobby could not be opened.</source>
-        <translation>Oficiální lobby nebylo možné otevřít.</translation>
+        <translation>Oficiální lobby se nepodařilo otevřít.</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. Longer matches count more. A match counts after both players exchange matching signed receipts.</source>
-        <translation>Hodnocení FIBS pro zápasy Backgammon a Long Nardy, synchronizované prostřednictvím tunelů GXS. Delší zápasy se počítají víc. Zápas se počítá poté, co si oba hráči vymění odpovídající podepsané účtenky.</translation>
+        <translation>Ratingy FIBS pro zápasy backgammonu a dlouhých nard, synchronizované přes tunely GXS. Delší zápasy mají větší váhu. Zápas se počítá, když si oba hráči vymění shodná podepsaná potvrzení.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts.</source>
-        <translation>Standardní hodnocení Glicko-2 synchronizované prostřednictvím tunelů GXS. Hry se počítají poté, co si oba hráči vymění odpovídající podepsané účtenky.</translation>
+        <translation>Standardní ratingy Glicko-2 synchronizované přes tunely GXS. Partie se počítají, když si oba hráči vymění shodná podepsaná potvrzení.</translation>
     </message>
     <message>
         <location line="+150"/>
         <location line="+276"/>
         <source>Waiting for opponent to accept rematch</source>
-        <translation>Čekání, až soupeř přijme odvetu</translation>
+        <translation>Čeká se, až soupeř přijme odvetu</translation>
     </message>
     <message>
         <location line="-262"/>
         <location line="+194"/>
         <source>Rematch</source>
-        <translation>Rematch</translation>
+        <translation>Odveta</translation>
     </message>
     <message>
         <location line="-194"/>
         <location line="+194"/>
         <source>Your opponent requests a rematch. Accept?</source>
-        <translation>Váš soupeř požaduje odvetu. Přijmout?</translation>
+        <translation>Soupeř žádá o odvetu. Přijmout?</translation>
     </message>
     <message>
         <location line="+184"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Identifikační jméno: %1&lt;br/&gt;Identitní ID: %2</translation>
+        <translation>Název identity: %1&lt;br/&gt;ID identity: %2</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Review and replay this game</source>
-        <translation>Zkontrolovat a znovu hrát tuto hru</translation>
+        <translation>Prohlédnout a znovu přehrát tuto partii</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Double-click a saved game to replay every position.</source>
-        <translation>Poklepáním na uloženou hru přehrajete každou pozici.</translation>
+        <translation>Dvojitým kliknutím na uloženou partii přehrajete každou pozici.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No saved games yet. Finished and interrupted games will appear here.</source>
-        <translation>Zatím žádné uložené hry. Zde se zobrazí dokončené a přerušené hry.</translation>
+        <translation>Zatím žádné uložené partie. Zde se zobrazí dokončené a přerušené partie.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+16"/>
         <source>Export chess game</source>
-        <translation>Export šachové hry</translation>
+        <translation>Exportovat šachovou partii</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Portable Game Notation (*.pgn)</source>
-        <translation>Notace přenosné hry (*.pgn)</translation>
+        <translation>Portable Game Notation (*.pgn)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>The PGN file could not be saved.</source>
-        <translation>Soubor PGN nelze uložit.</translation>
+        <translation>Soubor PGN se nepodařilo uložit.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Delete saved game</source>
-        <translation>Smazat uloženou hru</translation>
+        <translation>Smazat uloženou partii</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the saved game between %1 and %2?</source>
-        <translation>Smazat uloženou hru mezi %1 a %2?</translation>
+        <translation>Smazat uloženou partii mezi %1 a %2?</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Delete saved games</source>
-        <translation>Smazat uložené hry</translation>
+        <translation>Smazat uložené partie</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the %1 selected saved games?</source>
-        <translation>Smazat %1 vybrané uložené hry?</translation>
+        <translation>Smazat vybrané uložené partie (%1)?</translation>
     </message>
     <message>
         <location line="+247"/>
@@ -2153,7 +2153,7 @@ Výsledek: %3
         <location line="+374"/>
         <location line="+8"/>
         <source>Show only online chess players</source>
-        <translation>Zobrazit pouze online šachisty</translation>
+        <translation>Zobrazit pouze šachisty online</translation>
     </message>
     <message>
         <location line="-238"/>
@@ -2168,12 +2168,12 @@ Výsledek: %3
     <message>
         <location line="+8"/>
         <source>Show column …</source>
-        <translation>Zobrazit sloupec…</translation>
+        <translation>Zobrazit sloupec …</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Fit Splitter to Columns</source>
-        <translation>Přizpůsobte rozbočovač sloupcům</translation>
+        <translation>Přizpůsobit oddělovač sloupcům</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -2183,22 +2183,22 @@ Výsledek: %3
     <message>
         <location line="+4"/>
         <source>Accept invitation</source>
-        <translation>Přijměte pozvání</translation>
+        <translation>Přijmout pozvánku</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Decline invitation</source>
-        <translation>Odmítnout pozvání</translation>
+        <translation>Odmítnout pozvánku</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Start private chat</source>
-        <translation>Zahájit soukromý chat</translation>
+        <translation>Zahájit soukromý rozhovor</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Remove chess contact</source>
-        <translation>Odstraňte šachový kontakt</translation>
+        <translation>Odebrat šachový kontakt</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -2208,22 +2208,22 @@ Výsledek: %3
     <message>
         <location line="+24"/>
         <source>Private chat</source>
-        <translation>Soukromý chat</translation>
+        <translation>Soukromý rozhovor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select or create an identity before starting a private chat.</source>
-        <translation>Před zahájením soukromého chatu vyberte nebo vytvořte identitu.</translation>
+        <translation>Před zahájením soukromého rozhovoru vyberte nebo vytvořte identitu.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Decryption failed.</source>
-        <translation>Dešifrování se nezdařilo.</translation>
+        <translation>Dešifrování selhalo.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Signature mismatch.</source>
-        <translation>Neshoda podpisů.</translation>
+        <translation>Podpis nesouhlasí.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2243,17 +2243,17 @@ Výsledek: %3
     <message>
         <location line="+2"/>
         <source>Cannot start private chat</source>
-        <translation>Soukromý chat nelze zahájit</translation>
+        <translation>Soukromý rozhovor nelze zahájit</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Private chat could not be initiated: %1 (code %2)</source>
-        <translation>Soukromý chat nelze zahájit: %1 (kód %2)</translation>
+        <translation>Soukromý rozhovor se nepodařilo zahájit: %1 (kód %2)</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Add Chess Player</source>
-        <translation>Přidat hráče šachu</translation>
+        <translation>Přidat šachistu</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2263,12 +2263,12 @@ Výsledek: %3
     <message>
         <location line="+68"/>
         <source>Create lobby game</source>
-        <translation>Vytvořte lobby hru</translation>
+        <translation>Vytvořit hru v lobby</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select your chess identity in Chess profile before creating a game.</source>
-        <translation>Před vytvořením hry vyberte svou šachovou identitu v šachovém profilu.</translation>
+        <translation>Před vytvořením hry si vyberte šachovou identitu v šachovém profilu.</translation>
     </message>
 </context>
 <context>
@@ -2276,22 +2276,22 @@ Výsledek: %3
     <message>
         <location filename="../RetroChessPlugin.cpp" line="+158"/>
         <source>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</source>
-        <translation>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</translation>
+        <translation>&lt;h3&gt;Doplněk RetroChess pro RetroShare&lt;/h3&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Version %1.%2.%3 (commit %4)&lt;br/&gt;</source>
-        <translation>Verze %1.%2.%3 (zavázat %4)&lt;br/&gt;</translation>
+        <translation>Verze %1.%2.%3 (commit %4)&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
-        <translation>&lt;br/&gt; *Přispěvatelé: Chozabu,Texas-C&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;  *Přispěvatelé:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;Plugin RetroChess přidává do RetroShare online šachy a backgammon.&lt;UL&gt;</translation>
+        <translation>&lt;br/&gt;Doplněk RetroChess přidává do RetroShare šachy a backgammon online.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
@@ -2301,12 +2301,12 @@ Výsledek: %3
     <message>
         <location line="+12"/>
         <source>Game start timed out</source>
-        <translation>Čas začátku hry vypršel</translation>
+        <translation>Čas na zahájení hry vypršel</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Could not send move</source>
-        <translation>Pohyb nelze odeslat</translation>
+        <translation>Tah se nepodařilo odeslat</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2316,12 +2316,12 @@ Výsledek: %3
     <message>
         <location line="+9"/>
         <source>Connect Four</source>
-        <translation>Připojte čtyři</translation>
+        <translation>Čtyři v řadě</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Could not open tunnel (error %1)</source>
-        <translation>Nelze otevřít tunel (chyba %1)</translation>
+        <translation>Tunel se nepodařilo otevřít (chyba %1)</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -2331,32 +2331,32 @@ Výsledek: %3
     <message>
         <location line="+38"/>
         <source>Connection to opponent lost</source>
-        <translation>Spojení se soupeřem ztraceno</translation>
+        <translation>Spojení se soupeřem přerušeno</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opponent disconnected</source>
-        <translation>Soupeř odpojen</translation>
+        <translation>Soupeř se odpojil</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Your opponent resigned.</source>
-        <translation>Váš soupeř odstoupil.</translation>
+        <translation>Soupeř se vzdal.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left the game.</source>
-        <translation>Váš soupeř opustil hru.</translation>
+        <translation>Soupeř opustil hru.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Opponent left the match</source>
-        <translation>Soupeř zápas opustil</translation>
+        <translation>Soupeř opustil zápas</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Invite to Connect Four</source>
-        <translation>Pozvat do Connect Four</translation>
+        <translation>Pozvat na Čtyři v řadě</translation>
     </message>
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="+71"/>
@@ -2372,17 +2372,17 @@ Výsledek: %3
     <message>
         <location line="+38"/>
         <source>Invite to Backgammon</source>
-        <translation>Pozvěte na Backgammon</translation>
+        <translation>Pozvat na backgammon</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invite to Backgammon (use the Backgammon plugin)</source>
-        <translation>Pozvat do Backgammonu (použijte plugin Backgammon)</translation>
+        <translation>Pozvat na backgammon (použít doplněk Backgammon)</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Long Nardy</source>
-        <translation>Dlouhý Nardy</translation>
+        <translation>Dlouhé nardy</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2392,17 +2392,17 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>%1, %2 points</source>
-        <translation>%1, %2 bodů</translation>
+        <translation>%1, body: %2</translation>
     </message>
     <message>
         <location line="+138"/>
         <source>You</source>
-        <translation>vy</translation>
+        <translation>Vy</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+104"/>
         <source>In</source>
-        <translation>In</translation>
+        <translation>Dovnitř</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2412,7 +2412,7 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>Dropped</source>
-        <translation>Spadl</translation>
+        <translation>Zahozeno</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2427,27 +2427,27 @@ Výsledek: %3
     <message>
         <location line="+9"/>
         <source>Unknown</source>
-        <translation>Neznámý</translation>
+        <translation>Neznámé</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Down – looking for a route</source>
-        <translation>Dolů – hledání cesty</translation>
+        <translation>Mimo provoz – hledá se cesta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Can talk</source>
-        <translation>Umí mluvit</translation>
+        <translation>Může komunikovat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remotely closed</source>
-        <translation>Dálkově uzavřeno</translation>
+        <translation>Zavřeno druhou stranou</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown (%1)</source>
-        <translation>Neznámý (%1)</translation>
+        <translation>Neznámé (%1)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -2472,7 +2472,7 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>%1 days</source>
-        <translation>%1 dnů</translation>
+        <translation>%1 dní</translation>
     </message>
     <message>
         <location filename="../gui/ChessPosition.cpp" line="+85"/>
@@ -2482,72 +2482,72 @@ Výsledek: %3
     <message>
         <location line="+6"/>
         <source>FEN must contain eight ranks</source>
-        <translation>FEN musí obsahovat osm úrovní</translation>
+        <translation>FEN musí obsahovat osm řad</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>FEN contains an invalid piece or rank</source>
-        <translation>FEN obsahuje neplatný kus nebo hodnost</translation>
+        <translation>FEN obsahuje neplatnou figurku nebo řadu</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Every FEN rank must contain eight squares</source>
-        <translation>Každá úroveň FEN musí obsahovat osm polí</translation>
+        <translation>Každá řada FEN musí obsahovat osm polí</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain one king of each colour</source>
-        <translation>FEN musí obsahovat jednoho krále od každé barvy</translation>
+        <translation>FEN musí obsahovat po jednom králi každé barvy</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Invalid side-to-move field</source>
-        <translation>Neplatné pole side-to-move</translation>
+        <translation>Neplatný údaj o straně na tahu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid castling rights</source>
-        <translation>Neplatná rošádová práva</translation>
+        <translation>Neplatná práva na rošádu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid en-passant square</source>
-        <translation>Neplatný en-passant čtverec</translation>
+        <translation>Neplatné pole en passant</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters</source>
-        <translation>Neplatné počítadla pohybu FEN</translation>
+        <translation>Neplatná počítadla tahů FEN</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Move contains an invalid square</source>
-        <translation>Přesun obsahuje neplatný čtverec</translation>
+        <translation>Tah obsahuje neplatné pole</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Source square is empty</source>
-        <translation>Zdrojový čtverec je prázdný</translation>
+        <translation>Výchozí pole je prázdné</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wrong side to move</source>
-        <translation>Špatná strana k pohybu</translation>
+        <translation>Na tahu je druhá strana</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Destination contains a friendly piece</source>
-        <translation>Destinace obsahuje přátelský kus</translation>
+        <translation>Na cílovém poli je vlastní figurka</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Piece cannot legally reach the destination</source>
-        <translation>Kus nemůže legálně dorazit na místo určení</translation>
+        <translation>Figurka nemůže podle pravidel dosáhnout cíle</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Move leaves the king in check</source>
-        <translation>Move nechává krále v šachu</translation>
+        <translation>Tah nechává krále v šachu</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="+225"/>
@@ -2567,7 +2567,7 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>Sky</source>
-        <translation>nebe</translation>
+        <translation>Obloha</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2582,7 +2582,7 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>Checkers</source>
-        <translation>Dáma</translation>
+        <translation>Kostkovaná</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2625,12 +2625,12 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>Long Nardy, 1 point</source>
-        <translation>Long Nardy, 1 bod</translation>
+        <translation>Dlouhé nardy, 1 bod</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 3 points</source>
-        <translation>Long Nardy, 3 body</translation>
+        <translation>Dlouhé nardy, 3 body</translation>
     </message>
 </context>
 <context>
@@ -2638,7 +2638,7 @@ Výsledek: %3
     <message>
         <location filename="../gui/RetroChessChatWidgetHolder.cpp" line="+93"/>
         <source>Invite to Chess</source>
-        <translation>Pozvat do šachů</translation>
+        <translation>Pozvat na šachy</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -2648,18 +2648,18 @@ Výsledek: %3
         <location line="+50"/>
         <location line="+98"/>
         <source>Chess Status</source>
-        <translation>Stav šachu</translation>
+        <translation>Stav šachů</translation>
     </message>
     <message>
         <location line="-307"/>
         <location line="+160"/>
         <source>%1 is currently busy and cannot accept a chess invitation.</source>
-        <translation>%1 je momentálně zaneprázdněn a nemůže přijmout pozvání na šachy.</translation>
+        <translation>%1 je právě zaneprázdněn a nemůže přijmout pozvánku na šachy.</translation>
     </message>
     <message>
         <location line="-142"/>
         <source>%1 inviting you to start Chess. Do you want to accept or decline the invitation?</source>
-        <translation>%1 vás zve, abyste začali hrát šachy. Chcete pozvánku přijmout nebo odmítnout?</translation>
+        <translation>%1 vás zve na šachy. Chcete pozvánku přijmout, nebo odmítnout?</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2671,19 +2671,19 @@ Výsledek: %3
         <location line="+87"/>
         <source>%1 is inviting you to play chess. Do you want to accept?
 </source>
-        <translation>%1 vás zve ke hře šachů. Chcete přijmout?
+        <translation>%1 vás zve na partii šachů. Chcete přijmout?
 </translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+1"/>
         <source>Accept chess invite</source>
-        <translation>Přijměte pozvání na šachy</translation>
+        <translation>Přijmout pozvánku na šachy</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>RetroChess invitation is being prepared...</source>
-        <translation>Pozvánka na RetroChess se připravuje...</translation>
+        <translation>Připravuje se pozvánka RetroChess...</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2691,37 +2691,37 @@ Výsledek: %3
         <location line="+6"/>
         <location line="+90"/>
         <source>RetroChess</source>
-        <translation>Retrošachy</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="-104"/>
         <source>Chess invite could not be sent. Please wait for the connection and try again.</source>
-        <translation>Šachovou pozvánku se nepodařilo odeslat. Počkejte prosím na připojení a zkuste to znovu.</translation>
+        <translation>Pozvánku na šachy se nepodařilo odeslat. Počkejte na spojení a zkuste to znovu.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Chess invite queued for %1 — will send when connection is ready.</source>
-        <translation>Šachová pozvánka ve frontě na %1 – bude odeslána, až bude spojení připraveno.</translation>
+        <translation>Pozvánka na šachy pro %1 je ve frontě — odešle se, až bude spojení připraveno.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Chess invite queued — connecting to contact, will send automatically...</source>
-        <translation>Šachová pozvánka ve frontě – připojíte se ke kontaktu, odešle se automaticky...</translation>
+        <translation>Pozvánka na šachy je ve frontě — připojování ke kontaktu, odešle se automaticky...</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You&apos;re now inviting %1 to play Chess</source>
-        <translation>Nyní zvete %1 ke hře šachů</translation>
+        <translation>Nyní zvete %1 na šachy</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Connection to chess partner was lost. You can invite them again.</source>
-        <translation>Spojení s šachovým partnerem bylo ztraceno. Můžete je pozvat znovu.</translation>
+        <translation>Spojení se šachovým partnerem bylo přerušeno. Můžete ho pozvat znovu.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>%1 left the chess game. The game has ended.</source>
-        <translation>%1 opustil šachovou partii. Hra skončila.</translation>
+        <translation>%1 opustil šachovou partii. Partie skončila.</translation>
     </message>
 </context>
 <context>
@@ -2749,7 +2749,7 @@ Výsledek: %3
     <message>
         <location line="+7"/>
         <source>Failed sends, dropped or ignored packets, timeouts, tunnels going down, desynchronizations</source>
-        <translation>Selhání odesílání, zahozené nebo ignorované pakety, časové limity, výpadky tunelů, desynchronizace</translation>
+        <translation>Neúspěšná odeslání, zahozené nebo ignorované pakety, vypršené časy, výpadky tunelů, ztráty synchronizace</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2759,32 +2759,32 @@ Výsledek: %3
     <message>
         <location line="+7"/>
         <source>Stop adding new lines; they are added when you uncheck it</source>
-        <translation>Přestat přidávat nové řádky; přidají se, když zrušíte zaškrtnutí</translation>
+        <translation>Přestat přidávat nové řádky; přidají se po zrušení zaškrtnutí</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Pause</source>
-        <translation>Pauza</translation>
+        <translation>Pozastavit</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy the shown lines, e.g. to send them to a developer</source>
-        <translation>Zkopírujte zobrazené řádky, např. poslat je vývojáři</translation>
+        <translation>Kopírovat zobrazené řádky, např. k odeslání vývojáři</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy all</source>
-        <translation>Zkopírujte vše</translation>
+        <translation>Kopírovat vše</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forget all lines kept so far</source>
-        <translation>Zapomeňte na všechny dosud vedené řádky</translation>
+        <translation>Zapomenout všechny dosud uchované řádky</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Clear</source>
-        <translation>Jasný</translation>
+        <translation>Vymazat</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -2794,7 +2794,7 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>What</source>
-        <translation>co</translation>
+        <translation>Co</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2805,7 +2805,7 @@ Výsledek: %3
         <location line="+5"/>
         <location line="+78"/>
         <source>Peer</source>
-        <translation>Peer</translation>
+        <translation>Protistrana</translation>
     </message>
     <message>
         <location line="-73"/>
@@ -2822,7 +2822,7 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>Bytes</source>
-        <translation>Bajtů</translation>
+        <translation>Bajty</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2837,7 +2837,7 @@ Výsledek: %3
     <message>
         <location line="+21"/>
         <source>GXS tunnels used by RetroChess. &quot;RetroChess&quot; says what the tunnel is used for. &quot;Pending&quot; packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
-        <translation>Tunely GXS používané společností RetroChess. &quot;RetroChess&quot; říká, k čemu tunel slouží. &quot;Nevyřízené&quot; pakety byly odeslány, ale ještě nebyly potvrzeny druhou stranou. Součty bajtů zahrnují správu tunelu a další služby sdílející tunel.</translation>
+        <translation>Tunely GXS, které používá RetroChess. „RetroChess“ říká, k čemu se tunel používá. „Čekající“ pakety byly odeslány, ale druhá strana je ještě nepotvrdila. Celkový počet bajtů zahrnuje správu tunelu a další služby, které ho sdílejí.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -2848,7 +2848,7 @@ Výsledek: %3
     <message>
         <location line="-83"/>
         <source>Side</source>
-        <translation>boční</translation>
+        <translation>Strana</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2858,22 +2858,22 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>RetroChess</source>
-        <translation>Retrošachy</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Pending</source>
-        <translation>Čeká na vyřízení</translation>
+        <translation>Čekající</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes out</source>
-        <translation>Bajty ven</translation>
+        <translation>Odeslané bajty</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes in</source>
-        <translation>Bajtů dovnitř</translation>
+        <translation>Přijaté bajty</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -2883,7 +2883,7 @@ Výsledek: %3
     <message>
         <location line="+21"/>
         <source>Every chess contact and every identity RetroChess has a tunnel, game or invitation with. Presence is checked with a probe over the tunnel; after 7 probes in a row without answer the contact is dormant and checked rarely.</source>
-        <translation>Každý šachový kontakt a každá identita RetroChess má tunel, hru nebo pozvánku. Přítomnost se kontroluje sondou nad tunelem; po 7 sondách v řadě bez odpovědi je kontakt nečinný a kontrolován zřídka.</translation>
+        <translation>Každý šachový kontakt a každá identita, se kterou má RetroChess tunel, hru nebo pozvánku. Přítomnost se ověřuje dotazem přes tunel; po 7 dotazech v řadě bez odpovědi je kontakt uspaný a ověřuje se zřídka.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -2903,17 +2903,17 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>Last seen</source>
-        <translation>Naposledy viděno</translation>
+        <translation>Naposledy viděn</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Next probe</source>
-        <translation>Další sonda</translation>
+        <translation>Další dotaz</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Reply due</source>
-        <translation>Splatná odpověď</translation>
+        <translation>Očekávaná odpověď</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2938,17 +2938,17 @@ Výsledek: %3
     <message>
         <location line="+136"/>
         <source>%1 packets in, %2 out, %3 problems</source>
-        <translation>%1 pakety dovnitř, %2 ven, %3 problémy</translation>
+        <translation>Přijaté pakety: %1, odeslané: %2, problémy: %3</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>we opened it</source>
-        <translation>otevřeli jsme to</translation>
+        <translation>otevřeli jsme ho my</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>opened by the peer</source>
-        <translation>otevřel vrstevník</translation>
+        <translation>otevřela ho protistrana</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2959,22 +2959,22 @@ Výsledek: %3
     <message>
         <location line="+6"/>
         <source>no GXS tunnels used by RetroChess or Backgammon</source>
-        <translation>žádné tunely GXS používané RetroChess nebo Backgammon</translation>
+        <translation>RetroChess ani Backgammon nepoužívají žádné tunely GXS</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>tunnel statistics are unavailable</source>
-        <translation>statistiky tunelu nejsou k dispozici</translation>
+        <translation>statistika tunelů není dostupná</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>, dormant</source>
-        <translation>, spící</translation>
+        <translation>, uspaný</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>, waiting for the peer to dial</source>
-        <translation>, čeká na vytočení druhého účastníka</translation>
+        <translation>, čeká se na připojení protistrany</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2984,18 +2984,18 @@ Výsledek: %3
     <message>
         <location line="+0"/>
         <source>%1 ago</source>
-        <translation>Před %1</translation>
+        <translation>před %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>in %1</source>
-        <translation>v %1</translation>
+        <translation>za %1</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>now / running</source>
-        <translation>nyní / běží</translation>
+        <translation>nyní / probíhá</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3011,15 +3011,15 @@ Výsledek: %3
         <location line="+4"/>
         <source>, %n not acknowledged</source>
         <translation>
-            <numerusform>, %n není potvrzeno</numerusform>
-            <numerusform>, %n není potvrzeno</numerusform>
-            <numerusform>, %n není potvrzeno</numerusform>
+            <numerusform>, %n nepotvrzený</numerusform>
+            <numerusform>, %n nepotvrzené</numerusform>
+            <numerusform>, %n nepotvrzených</numerusform>
         </translation>
     </message>
     <message>
         <location line="+12"/>
         <source>no chess contacts, games or invitations, no Backgammon matches</source>
-        <translation>žádné šachové kontakty, hry nebo pozvánky, žádné zápasy v backgammonu</translation>
+        <translation>žádné šachové kontakty, partie ani pozvánky, žádné zápasy backgammonu</translation>
     </message>
 </context>
 <context>
@@ -3029,7 +3029,7 @@ Výsledek: %3
         <location line="+21"/>
         <location line="+3"/>
         <source>Rating</source>
-        <translation>Hodnocení</translation>
+        <translation>Rating</translation>
     </message>
     <message>
         <location line="-23"/>
@@ -3038,7 +3038,7 @@ Výsledek: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Provisional</source>
-        <translation>Prozatímní</translation>
+        <translation>Předběžný</translation>
     </message>
     <message>
         <location line="-139"/>
@@ -3047,7 +3047,7 @@ Výsledek: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Rated</source>
-        <translation>Hodnoceno</translation>
+        <translation>Hodnocený</translation>
     </message>
     <message>
         <location line="-138"/>
@@ -3059,7 +3059,7 @@ Výsledek: %3
         <location line="-21"/>
         <location line="+21"/>
         <source>Games</source>
-        <translation>Hry</translation>
+        <translation>Partie</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -3076,7 +3076,7 @@ Výsledek: %3
         <location line="-3"/>
         <location line="+3"/>
         <source>Player</source>
-        <translation>Přehrávač</translation>
+        <translation>Hráč</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -3092,13 +3092,13 @@ Výsledek: %3
         <location line="+1"/>
         <location line="+3"/>
         <source>W</source>
-        <translation>W</translation>
+        <translation>V</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>L</source>
-        <translation>L</translation>
+        <translation>P</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -3110,37 +3110,37 @@ Výsledek: %3
         <location line="-3"/>
         <location line="+3"/>
         <source>Last played</source>
-        <translation>Naposledy hrané</translation>
+        <translation>Naposledy hráno</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>D</source>
-        <translation>D</translation>
+        <translation>R</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Identifikační jméno: %1&lt;br/&gt;Identitní ID: %2</translation>
+        <translation>Název identity: %1&lt;br/&gt;ID identity: %2</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>FIBS rating: %1 (%2, %3 matches)</source>
-        <translation>Hodnocení FIBS: %1 (%2, %3 shod)</translation>
+        <translation>Rating FIBS: %1 (%2, %3 zápasů)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Experience: %1 points of rated matches (below 400 the rating moves faster)</source>
-        <translation>Zkušenosti: %1 bodů hodnocených zápasů (pod 400 se hodnocení pohybuje rychleji)</translation>
+        <translation>Zkušenosti: %1 bodů z hodnocených zápasů (pod 400 se rating mění rychleji)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Hodnocení: %1 (%2, %3 hry)</translation>
+        <translation>Rating: %1 (%2, %3 partií)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Odchylka hodnocení: %1 (nižší znamená spolehlivější)</translation>
+        <translation>Odchylka ratingu: %1 (nižší znamená spolehlivější)</translation>
     </message>
 </context>
 <context>
@@ -3167,7 +3167,7 @@ Výsledek: %3
         <location line="+7"/>
         <location line="+14"/>
         <source>General</source>
-        <translation>Generál</translation>
+        <translation>Obecné</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -3185,7 +3185,7 @@ Výsledek: %3
         <location line="-140"/>
         <location line="+312"/>
         <source>Pieces</source>
-        <translation>Kusy</translation>
+        <translation>Figurky</translation>
     </message>
     <message>
         <location line="-311"/>
@@ -3201,7 +3201,7 @@ Výsledek: %3
     <message>
         <location line="+7"/>
         <source>System Default</source>
-        <translation>Výchozí nastavení systému</translation>
+        <translation>Výchozí podle systému</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3216,37 +3216,37 @@ Výsledek: %3
     <message>
         <location line="+11"/>
         <source>Always Promote to Queen</source>
-        <translation>Vždy povýšit na královnu</translation>
+        <translation>Vždy proměnit v dámu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Confirm Resign or Draw</source>
-        <translation>Potvrďte Resign nebo Draw</translation>
+        <translation>Potvrdit vzdání se nebo remízu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Debug</source>
-        <translation>Ladit</translation>
+        <translation>Ladění</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Log tunnel activity</source>
-        <translation>Zaznamenat aktivitu tunelu</translation>
+        <translation>Zaznamenávat aktivitu tunelů</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes every tunnel request, status change, close and packet sent/received by RetroChess to retrochess_tunnels.log in your RetroShare profile folder, plus a tunnel overview every minute.</source>
-        <translation>Zapíše každý požadavek na tunel, změnu stavu, uzavření a pakety odeslané/přijaté RetroChess na retrochess_tunnels.log ve vaší složce profilu RetroShare a navíc každou minutu přehled tunelu.</translation>
+        <translation>Zapisuje každý požadavek na tunel, změnu stavu, zavření a paket odeslaný nebo přijatý RetroChess do retrochess_tunnels.log ve složce vašeho profilu RetroShare a každou minutu také přehled tunelů.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Log chess activity</source>
-        <translation>Log šachová aktivita</translation>
+        <translation>Zaznamenávat šachovou aktivitu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes leaderboard results and sync, invitations and toasters, games and moves, spectators, and leaderboard file load/save to retrochess_activity.log in your RetroShare profile folder.</source>
-        <translation>Zapisuje výsledky a synchronizaci žebříčku, pozvánky a toustovače, hry a tahy, diváky a soubor žebříčku načte/uloží na retrochess_activity.log ve vaší složce profilu RetroShare.</translation>
+        <translation>Zapisuje výsledky a synchronizaci žebříčku, pozvánky a oznámení, partie a tahy, diváky a načtení/uložení souboru žebříčku do retrochess_activity.log ve složce vašeho profilu RetroShare.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3256,12 +3256,12 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>Live traffic (works without the log files), tunnels, and chess contacts with their presence state, games and invitations.</source>
-        <translation>Živý provoz (funguje bez souborů protokolu), tunely a šachové kontakty s jejich stavem přítomnosti, hrami a pozvánkami.</translation>
+        <translation>Živý provoz (funguje i bez souborů záznamů), tunely a šachové kontakty s jejich přítomností, partiemi a pozvánkami.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Enable the identities that can receive game requests. Choose the identity used for new connections.</source>
-        <translation>Povolte identity, které mohou přijímat požadavky na hry. Vyberte identitu použitou pro nová připojení.</translation>
+        <translation>Povolte identity, které mohou přijímat žádosti o hru. Vyberte identitu používanou pro nová spojení.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3271,42 +3271,42 @@ Výsledek: %3
     <message>
         <location line="+42"/>
         <source>Choose a board theme.</source>
-        <translation>Vyberte téma desky.</translation>
+        <translation>Vyberte motiv desky.</translation>
     </message>
     <message>
         <location line="+103"/>
         <source>Choose which RetroChess events are allowed to play a sound. Preview buttons play a sample.</source>
-        <translation>Vyberte, které události RetroChess mohou přehrávat zvuk. Tlačítka náhledu přehrají ukázku.</translation>
+        <translation>Vyberte, které události RetroChess smějí přehrát zvuk. Tlačítka náhledu přehrají ukázku.</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Piece move</source>
-        <translation>Pohyb kusu</translation>
+        <translation>Tah figurkou</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a normal chess move</source>
-        <translation>Po normálním šachovém tahu</translation>
+        <translation>Po běžném šachovém tahu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Piece capture</source>
-        <translation>Zachycení kusu</translation>
+        <translation>Braní figurky</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a piece is captured</source>
-        <translation>Poté, co je kus zachycen</translation>
+        <translation>Po sebrání figurky</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Game result</source>
-        <translation>Výsledek hry</translation>
+        <translation>Výsledek partie</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When a game ends with a win, draw, or defeat</source>
-        <translation>Když hra končí výhrou, remízou nebo porážkou</translation>
+        <translation>Když partie skončí výhrou, remízou nebo prohrou</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -3316,17 +3316,17 @@ Výsledek: %3
     <message>
         <location line="+1"/>
         <source>When an invitation toaster is received</source>
-        <translation>Když je přijata pozvánka na toustovač</translation>
+        <translation>Když přijde oznámení o pozvánce</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose a piece theme. Classic is the default.</source>
-        <translation>Vyberte si téma dílu. Klasický je výchozí.</translation>
+        <translation>Vyberte motiv figurek. Výchozí je klasický.</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Classic</source>
-        <translation>klasické</translation>
+        <translation>Klasický</translation>
     </message>
 </context>
 <context>
@@ -3334,7 +3334,7 @@ Výsledek: %3
     <message>
         <location filename="../gui/toaster/RetroChessToasterNotify.cpp" line="+78"/>
         <source>Chess invitations</source>
-        <translation>Šachové pozvánky</translation>
+        <translation>Pozvánky na šachy</translation>
     </message>
 </context>
 <context>
@@ -3352,7 +3352,7 @@ Výsledek: %3
     <message>
         <location line="+13"/>
         <source>Black:</source>
-        <translation>Černá:</translation>
+        <translation>Černý:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3362,17 +3362,17 @@ Výsledek: %3
     <message>
         <location line="+7"/>
         <source>Player1</source>
-        <translation>Hráč 1</translation>
+        <translation>Player1</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>StatusBar</source>
-        <translation>Stavový řádek</translation>
+        <translation>StatusBar</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>White:</source>
-        <translation>bílá:</translation>
+        <translation>Bílý:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3382,7 +3382,7 @@ Výsledek: %3
     <message>
         <location line="+7"/>
         <source>Player2</source>
-        <translation>Hráč 2</translation>
+        <translation>Player2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3392,27 +3392,27 @@ Výsledek: %3
     <message>
         <location line="+69"/>
         <source>Moves:</source>
-        <translation>Pohyby:</translation>
+        <translation>Tahy:</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+327"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
-        <translation>Sledování: %1 (bílá) vs %2 (černá) [divácký režim]</translation>
+        <translation>Sledování: %1 (bílý) proti %2 (černý) [režim diváka]</translation>
     </message>
     <message>
         <location line="+183"/>
         <source>White</source>
-        <translation>Bílá</translation>
+        <translation>Bílý</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Černá</translation>
+        <translation>Černý</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Initial position</source>
-        <translation>Výchozí pozice</translation>
+        <translation>Počáteční pozice</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3432,12 +3432,12 @@ Výsledek: %3
     <message>
         <location line="+27"/>
         <source>Pieces captured by opponent</source>
-        <translation>Kusy zajaté soupeřem</translation>
+        <translation>Figurky sebrané soupeřem</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pieces captured by you</source>
-        <translation>Kousky zajaté vámi</translation>
+        <translation>Figurky sebrané vámi</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -3458,46 +3458,46 @@ Výsledek: %3
         <location line="+52"/>
         <location line="+56"/>
         <source>Draw</source>
-        <translation>Kreslit</translation>
+        <translation>Remíza</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1994"/>
         <location line="+66"/>
         <source>Resign</source>
-        <translation>Odstoupit</translation>
+        <translation>Vzdát se</translation>
     </message>
     <message>
         <location line="-63"/>
         <location line="+1"/>
         <source>Debug</source>
-        <translation>Ladit</translation>
+        <translation>Ladění</translation>
     </message>
     <message>
         <location line="+14"/>
         <location line="+37"/>
         <location line="+3406"/>
         <source>Abort game</source>
-        <translation>Přerušit hru</translation>
+        <translation>Přerušit partii</translation>
     </message>
     <message>
         <location line="-3442"/>
         <source>Offer a draw or claim a rule-based draw</source>
-        <translation>Nabídněte losování nebo si nárokujte losování na základě pravidel</translation>
+        <translation>Nabídnout remízu nebo si ji nárokovat podle pravidel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resign the game</source>
-        <translation>Rezignujte na hru</translation>
+        <translation>Vzdát partii</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Flip Board</source>
-        <translation>Flip Board</translation>
+        <translation>Otočit desku</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Flip board view</source>
-        <translation>Flip board pohled</translation>
+        <translation>Otočit zobrazení desky</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3509,23 +3509,23 @@ Výsledek: %3
         <location line="-290"/>
         <location line="+274"/>
         <source>Your opponent is not responding. You can claim the win or keep waiting.</source>
-        <translation>Soupeř neodpovídá. Můžete si nárokovat výhru, nebo dál čekat.</translation>
+        <translation>Soupeř nereaguje. Můžete si nárokovat výhru, nebo dál čekat.</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>Abort this game?</source>
-        <translation>Přerušit tuto hru?</translation>
+        <translation>Přerušit tuto partii?</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+3404"/>
         <source>You can only abort until both players have moved. Use Resign instead.</source>
-        <translation>Přerušit partii lze jen do chvíle, než oba hráči táhnou. Místo toho partii vzdejte.</translation>
+        <translation>Přerušit partii lze jen do chvíle, než oba hráči táhnou. Místo toho použijte Vzdát se.</translation>
     </message>
     <message>
         <location line="-3396"/>
         <source>Are you sure you want to resign?</source>
-        <translation>Opravdu chcete rezignovat?</translation>
+        <translation>Opravdu se chcete vzdát?</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3535,47 +3535,47 @@ Výsledek: %3
     <message>
         <location line="+14"/>
         <source>Draw offer sent</source>
-        <translation>Nabídka slosování odeslána</translation>
+        <translation>Nabídka remízy odeslána</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-221"/>
         <source>Game window closed before completion</source>
-        <translation>Herní okno se před dokončením zavřelo</translation>
+        <translation>Okno hry zavřeno před dokončením</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+480"/>
         <source>White: %1 — Black: %2</source>
-        <translation>Bílá: %1 — Černá: %2</translation>
+        <translation>Bílý: %1 — Černý: %2</translation>
     </message>
     <message>
         <location line="+922"/>
         <source>Pawn promotion</source>
-        <translation>Propagace pěšce</translation>
+        <translation>Proměna pěšce</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Promote pawn to:</source>
-        <translation>Povýšit pěšce na:</translation>
+        <translation>Proměnit pěšce v:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Queen</source>
-        <translation>Královna</translation>
+        <translation>Dáma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rook</source>
-        <translation>Rook</translation>
+        <translation>Věž</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bishop</source>
-        <translation>biskup</translation>
+        <translation>Střelec</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Knight</source>
-        <translation>rytíř</translation>
+        <translation>Jezdec</translation>
     </message>
     <message>
         <location line="+364"/>
@@ -3589,12 +3589,12 @@ Výsledek: %3
         <location line="+52"/>
         <location line="+622"/>
         <source>The game ended in a draw.</source>
-        <translation>Utkání skončilo remízou.</translation>
+        <translation>Partie skončila remízou.</translation>
     </message>
     <message>
         <location line="-674"/>
         <source>The game is over.</source>
-        <translation>Hra je u konce.</translation>
+        <translation>Partie skončila.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3604,7 +3604,7 @@ Výsledek: %3
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-6"/>
         <source>Resignation</source>
-        <translation>Rezignace</translation>
+        <translation>Vzdání se</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1677"/>
@@ -3629,55 +3629,55 @@ Výsledek: %3
     <message>
         <location line="+0"/>
         <source>You lost</source>
-        <translation>Prohrál jsi</translation>
+        <translation>Prohráli jste</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Congratulations — the game is over.</source>
-        <translation>Gratulujeme – hra je u konce.</translation>
+        <translation>Gratulujeme — partie skončila.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The game is over. Ready for another one?</source>
-        <translation>Hra je u konce. Připraveni na další?</translation>
+        <translation>Partie skončila. Připraveni na další?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Chess lobby</source>
-        <translation>Šachová lobby</translation>
+        <translation>Šachové lobby</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rematch</source>
-        <translation>Rematch</translation>
+        <translation>Odveta</translation>
     </message>
     <message>
         <location line="+37"/>
         <location line="+3"/>
         <source>%1 won the game %2</source>
-        <translation>%1 vyhrál hru %2</translation>
+        <translation>%1 vyhrál partii %2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw: %1</source>
-        <translation>Losování: %1</translation>
+        <translation>Remíza: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+617"/>
         <location line="+561"/>
         <source>Game ended</source>
-        <translation>Hra skončila</translation>
+        <translation>Partie skončila</translation>
     </message>
     <message>
         <location line="-1030"/>
         <source>Interrupted game restored</source>
-        <translation>Přerušená hra obnovena</translation>
+        <translation>Přerušená partie obnovena</translation>
     </message>
     <message>
         <location line="+211"/>
         <source>Pieces captured by opponent (%1 %2)</source>
-        <translation>Kusy zachycené soupeřem (%1 %2)</translation>
+        <translation>Figurky sebrané soupeřem (%1 %2)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3689,100 +3689,100 @@ Výsledek: %3
         <location line="-13"/>
         <location line="+13"/>
         <source>points</source>
-        <translation>body</translation>
+        <translation>bodů</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>Pieces captured by you (%1 %2)</source>
-        <translation>Vámi zachycené kousky (%1 %2)</translation>
+        <translation>Figurky sebrané vámi (%1 %2)</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Remíza v patové situaci nastane, když hráč, který je na řadě, nemá žádné povolené tahy, ale jeho král není v šachu.</translation>
+        <translation>Remíza patem nastane, když hráč na tahu nemá žádný povolený tah, ale jeho král není v šachu.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>Patová situace (½)</translation>
+        <translation>Pat (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>K remíze opakováním dochází, když se ve hře objeví třikrát stejná pozice se stejným hráčem na tah a stejnými možnými tahy.</translation>
+        <translation>Remíza opakováním nastane, když se v partii třikrát objeví stejná pozice se stejným hráčem na tahu a stejnými možnými tahy.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Kreslit opakováním (½)</translation>
+        <translation>Remíza opakováním (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>K remíze podle pravidla 50 tahů dojde, když nebylo provedeno žádné zachycení a žádný pěšec nebyl tažen v posledních 50 tahech.</translation>
+        <translation>Remíza podle pravidla 50 tahů nastane, když se v posledních 50 tazích nebralo ani netáhlo pěšcem.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Kresli podle pravidla 50 tahů (½)</translation>
+        <translation>Remíza podle pravidla 50 tahů (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Remíza nastane, když ani jeden z hráčů nemá dostatek materiálu, aby dal mat soupeři králi.</translation>
+        <translation>Remíza nastane, když žádný z hráčů nemá dost materiálu na mat soupeřovu králi.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Kreslit nedostatečným materiálem (½)</translation>
+        <translation>Remíza pro nedostatek materiálu (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Losování dohodnuto po vzájemné dohodě obou hráčů.</translation>
+        <translation>Remíza vzájemnou dohodou obou hráčů.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Slosování po dohodě (½)</translation>
+        <translation>Remíza dohodou (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw (½)</source>
-        <translation>Kreslit (½)</translation>
+        <translation>Remíza (½)</translation>
     </message>
     <message>
         <location line="+20"/>
         <location line="+763"/>
         <location line="+1"/>
         <source>Defeat</source>
-        <translation>Porážka</translation>
+        <translation>Prohra</translation>
     </message>
     <message>
         <location line="-761"/>
         <source>Checkmate</source>
-        <translation>Mat</translation>
+        <translation>Šach mat</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Resigned</source>
-        <translation>Odstoupil</translation>
+        <translation>Vzdal se</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+632"/>
         <source>Time out</source>
-        <translation>Časový limit</translation>
+        <translation>Čas vypršel</translation>
     </message>
     <message>
         <location line="-625"/>
         <source>Abandoned</source>
-        <translation>Opuštěný</translation>
+        <translation>Opustil hru</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Winner</source>
-        <translation>vítěz</translation>
+        <translation>Vítěz</translation>
     </message>
     <message>
         <location line="+135"/>
@@ -3792,37 +3792,37 @@ Výsledek: %3
     <message>
         <location line="+5"/>
         <source>Invalid board or side-to-move field.</source>
-        <translation>Neplatná deska nebo pole pro pohyb stranou.</translation>
+        <translation>Neplatná deska nebo údaj o straně na tahu.</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Every FEN rank must contain eight squares.</source>
-        <translation>Každá úroveň FEN musí obsahovat osm polí.</translation>
+        <translation>Každá řada FEN musí obsahovat osm polí.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain exactly one king of each color.</source>
-        <translation>FEN musí obsahovat přesně jednoho krále od každé barvy.</translation>
+        <translation>FEN musí obsahovat přesně jednoho krále každé barvy.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters.</source>
-        <translation>Neplatné počítadla pohybu FEN.</translation>
+        <translation>Neplatná počítadla tahů FEN.</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Invalid FEN en-passant square.</source>
-        <translation>Neplatný čtverec FEN en-passant.</translation>
+        <translation>Neplatné pole en passant ve FEN.</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Boards out of sync: %1</source>
-        <translation>Desky nejsou synchronizovány: %1</translation>
+        <translation>Desky nejsou synchronizované: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Boards are out of sync — game paused</source>
-        <translation>Desky nejsou synchronizovány – hra pozastavena</translation>
+        <translation>Desky nejsou synchronizované — partie je pozastavena</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3836,56 +3836,56 @@ Výsledek: %3
 %1
 
 Open Debug to save the report.</source>
-        <translation>Desky nejsou synchronizované a hra byla pozastavena.
+        <translation>Desky nejsou synchronizované a partie byla pozastavena.
 
 %1
 
-Otevřete Debug a uložte sestavu.</translation>
+Hlášení uložíte v okně Ladění.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
-        <translation>Spojení s vaším protivníkem bylo ztraceno. Váš pohyb bude znovu odeslán, až bude zpět.</translation>
+        <translation>Spojení se soupeřem bylo přerušeno. Váš tah se po jeho obnovení odešle znovu.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
-        <translation>Nepodařilo se dosáhnout vašeho soupeře. Poslední tah nebyl doručen.</translation>
+        <translation>Soupeř není dostupný. Poslední tah nebyl doručen.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Connection to your opponent is back.</source>
-        <translation>Spojení s vaším protivníkem je zpět.</translation>
+        <translation>Spojení se soupeřem je obnoveno.</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Malformed move packet</source>
-        <translation>Poškozený přesunový paket</translation>
+        <translation>Chybný paket tahu</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Expected move sequence %1 but received %2</source>
-        <translation>Očekávaná sekvence pohybu %1, ale přijato %2</translation>
+        <translation>Očekáváno pořadí tahu %1, přijato %2</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Move packet contains an invalid square</source>
-        <translation>Přesunout paket obsahuje neplatný čtverec</translation>
+        <translation>Paket tahu obsahuje neplatné pole</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Received move %1%2 for the wrong piece or turn</source>
-        <translation>Přijatý tah %1%2 za špatný kus nebo tah</translation>
+        <translation>Přijat tah %1%2 pro nesprávnou figurku nebo stranu</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Received move %1 is rejected by ChessPosition: %2</source>
-        <translation>Přijatý tah %1 je odmítnut ChessPosition: %2</translation>
+        <translation>Přijatý tah %1 odmítl ChessPosition: %2</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Received move %1%2 is illegal in the local position</source>
-        <translation>Přijatý pohyb %1%2 je v místní pozici nezákonný</translation>
+        <translation>Přijatý tah %1%2 je v místní pozici nepovolený</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -3895,54 +3895,54 @@ Otevřete Debug a uložte sestavu.</translation>
     <message>
         <location line="+8"/>
         <source>Position hash differs after move %1: local %2, remote %3</source>
-        <translation>Hash pozice se po přesunu liší %1: místní %2, vzdálený %3</translation>
+        <translation>Hash pozice se po tahu %1 liší: místní %2, vzdálený %3</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+12"/>
         <source>Draw by threefold repetition</source>
-        <translation>Nakreslete trojnásobným opakováním</translation>
+        <translation>Remíza trojím opakováním</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 50-move rule</source>
-        <translation>Kresli podle pravidla 50 tahů</translation>
+        <translation>Remíza podle pravidla 50 tahů</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+62"/>
         <source>Draw offered by a player</source>
-        <translation>Slosování nabízené hráčem</translation>
+        <translation>Hráč nabídl remízu</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Draw offer</source>
-        <translation>Nakreslit nabídku</translation>
+        <translation>Nabídka remízy</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent offers a draw. Accept?</source>
-        <translation>Váš soupeř nabízí remízu. Přijmout?</translation>
+        <translation>Soupeř nabízí remízu. Přijmout?</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Draw offer declined</source>
-        <translation>Nabídka remízy byla zamítnuta</translation>
+        <translation>Nabídka remízy odmítnuta</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Rematch request declined</source>
-        <translation>Žádost o rematch byla zamítnuta</translation>
+        <translation>Žádost o odvetu odmítnuta</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-9"/>
         <location filename="../gui/chess.cpp" line="+10"/>
         <location line="+12"/>
         <source>Game aborted</source>
-        <translation>Hra přerušena</translation>
+        <translation>Partie přerušena</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+0"/>
         <source>Opponent aborted the game</source>
-        <translation>Soupeř přerušil hru</translation>
+        <translation>Soupeř přerušil partii</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-1"/>
@@ -3952,17 +3952,17 @@ Otevřete Debug a uložte sestavu.</translation>
     <message>
         <location filename="../gui/chess.cpp" line="+29"/>
         <source>Player resigned</source>
-        <translation>Hráč odstoupil</translation>
+        <translation>Hráč se vzdal</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+13"/>
         <source>Draw agreed</source>
-        <translation>Remíza souhlasila</translation>
+        <translation>Dohodnutá remíza</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>on time</source>
-        <translation>včas</translation>
+        <translation>na čas</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3987,34 +3987,34 @@ Otevřete Debug a uložte sestavu.</translation>
     <message>
         <location line="+7"/>
         <source>Draw by dead position</source>
-        <translation>Kresli do mrtvé polohy</translation>
+        <translation>Remíza mrtvou pozicí</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Draw by fivefold repetition</source>
-        <translation>Nakreslete pětinásobným opakováním</translation>
+        <translation>Remíza paterým opakováním</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 75-move rule</source>
-        <translation>Kresli podle pravidla 75 tahů</translation>
+        <translation>Remíza podle pravidla 75 tahů</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+132"/>
         <location line="+3"/>
         <source>Check</source>
-        <translation>Zkontrolujte</translation>
+        <translation>Šach</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-4"/>
         <source>Draw by stalemate</source>
-        <translation>Remíza v patové situaci</translation>
+        <translation>Remíza patem</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+15"/>
         <location line="+1"/>
         <source>Win</source>
-        <translation>Vyhrát</translation>
+        <translation>Výhra</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-12"/>
@@ -4024,7 +4024,7 @@ Otevřete Debug a uložte sestavu.</translation>
     <message>
         <location line="+3"/>
         <source>Opponent left the game</source>
-        <translation>Soupeř opustil hru</translation>
+        <translation>Soupeř opustil partii</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+25"/>
@@ -4039,17 +4039,17 @@ Otevřete Debug a uložte sestavu.</translation>
     <message>
         <location line="+69"/>
         <source>Opponent&apos;s turn</source>
-        <translation>Na řadě je soupeř</translation>
+        <translation>Na tahu je soupeř</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your turn</source>
-        <translation>Jste na řadě</translation>
+        <translation>Jste na tahu</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Waiting for opponent</source>
-        <translation>Čekání na soupeře</translation>
+        <translation>Čeká se na soupeře</translation>
     </message>
 </context>
 </TS>

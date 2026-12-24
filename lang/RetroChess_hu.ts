@@ -8,43 +8,43 @@
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="+260"/>
         <location line="+36"/>
         <source>Backgammon</source>
-        <translation>Backgammon</translation>
+        <translation>Ostábla</translation>
     </message>
     <message>
         <location line="+82"/>
         <location line="+79"/>
         <source>Checker colour</source>
-        <translation>Ellenőrző szín</translation>
+        <translation>Korongok színe</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Accept: the game goes on at twice the stakes and the cube is yours</source>
-        <translation>Elfogadás: a játék kétszeres tét mellett folytatódik, és a kocka a tiéd</translation>
+        <translation>Elfogadás: a játék dupla téttel folytatódik, és a kocka a tiéd</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Take</source>
-        <translation>Vegye</translation>
+        <translation>Elfogadás</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Refuse: you lose this game at the current cube value</source>
-        <translation>Elutasítás: elveszíti ezt a játékot az aktuális kockaértéken</translation>
+        <translation>Elutasítás: a kocka jelenlegi értékével elveszíted ezt a játékot</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Drop</source>
-        <translation>Csepp</translation>
+        <translation>Feladás</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Points in this match</source>
-        <translation>Pontok ezen a meccsen</translation>
+        <translation>Pontok ebben a mérkőzésben</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Connecting to opponent…</source>
-        <translation>Csatlakozás az ellenfélhez…</translation>
+        <translation>Kapcsolódás az ellenfélhez…</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -54,27 +54,27 @@
     <message>
         <location line="+28"/>
         <source>Offer to double the stakes before you roll. Your opponent takes (the cube becomes theirs) or drops (and loses the game at the current value).</source>
-        <translation>A dobás előtt ajánlja fel a tét megduplázását. Ellenfeled elvesz (a kocka az övé lesz) vagy eldob (és elveszíti a játékot az aktuális értéken).</translation>
+        <translation>Dobás előtt felajánlhatod a tét megduplázását. Az ellenfél elfogadja (a kocka az övé lesz) vagy feladja (és a jelenlegi értékkel elveszíti a játékot).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Double</source>
-        <translation>Dupla</translation>
+        <translation>Duplázás</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>End turn: play the moves you made</source>
-        <translation>Kör vége: játssza le a megtett lépéseit</translation>
+        <translation>Kör befejezése: a megtett lépések lejátszása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>End turn</source>
-        <translation>Fordulat vége</translation>
+        <translation>Kör befejezése</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Undo: take back the last checker you moved</source>
-        <translation>Visszavonás: az utoljára áthelyezett ellenőrző visszavétele</translation>
+        <translation>Visszavonás: az utoljára mozgatott korong visszavétele</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -85,12 +85,12 @@
         <location line="+26"/>
         <location line="+3"/>
         <source>Roll the dice</source>
-        <translation>Dobj a kockával</translation>
+        <translation>Dobás a kockákkal</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Backgammon settings</source>
-        <translation>Backgammon beállítások</translation>
+        <translation>Ostábla beállításai</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -111,32 +111,32 @@
     <message>
         <location line="+79"/>
         <source>Your opponent resigned — you won the match!</source>
-        <translation>Ellenfeled lemondott – megnyerted a meccset!</translation>
+        <translation>Az ellenfél feladta — megnyerted a mérkőzést!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left — you won the match!</source>
-        <translation>Ellenfeled távozott – megnyerted a meccset!</translation>
+        <translation>Az ellenfél kilépett — megnyerted a mérkőzést!</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitation declined</source>
-        <translation>A meghívás elutasítva</translation>
+        <translation>A meghívást elutasították</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your opponent left</source>
-        <translation>Ellenfeled elment</translation>
+        <translation>Az ellenfél kilépett</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>%1 has your invitation. Waiting for an answer…</source>
-        <translation>%1 megkapta az Ön meghívását. Válaszra várva…</translation>
+        <translation>%1 megkapta a meghívásodat. Várakozás a válaszra…</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not verify your opponent&apos;s dice seed. The game was not started.</source>
-        <translation>Nem sikerült ellenőrizni az ellenfél dobókockáját. A játék nem indult el.</translation>
+        <translation>Az ellenfél dobókockamagját nem sikerült ellenőrizni. A játék nem indult el.</translation>
     </message>
     <message>
         <location line="+127"/>
@@ -146,60 +146,60 @@
     <message>
         <location line="+27"/>
         <source>%1 is online, sending the invitation…</source>
-        <translation>%1 online, a meghívó küldése…</translation>
+        <translation>%1 elérhető, meghívás küldése…</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 could not be reached. They may be offline, or their RetroShare is not connected to the network yet.</source>
-        <translation>%1 nem érhető el. Lehet, hogy offline állapotban vannak, vagy a RetroShare még nem csatlakozik a hálózathoz.</translation>
+        <translation>%1 nem érhető el. Lehet, hogy nincs online, vagy a RetroShare programja még nem csatlakozik a hálózathoz.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 is online but did not receive the invitation. They may not have the Backgammon plugin installed or enabled.</source>
-        <translation>%1 online van, de nem kapta meg a meghívót. Előfordulhat, hogy nincs telepítve vagy engedélyezve a Backgammon beépülő modul.</translation>
+        <translation>%1 online van, de nem kapta meg a meghívást. Lehet, hogy az Ostábla bővítmény nincs telepítve vagy engedélyezve nála.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>%1 did not answer your invitation.</source>
-        <translation>%1 nem válaszolt a meghívására.</translation>
+        <translation>%1 nem válaszolt a meghívásodra.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation expired</source>
-        <translation>A meghívó lejárt</translation>
+        <translation>A meghívás lejárt</translation>
     </message>
     <message>
         <location line="+135"/>
         <source>Could not send your answer</source>
-        <translation>Nem sikerült elküldeni a választ</translation>
+        <translation>A válaszodat nem sikerült elküldeni</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>The game did not start in time</source>
-        <translation>A játék nem indult el időben</translation>
+        <translation>A játék nem kezdődött el időben</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not start the game</source>
-        <translation>Nem sikerült elindítani a játékot</translation>
+        <translation>A játékot nem sikerült elindítani</translation>
     </message>
     <message numerus="yes">
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184"/>
         <source>First to %n point(s)</source>
         <translation>
-            <numerusform>Először %n pontig</numerusform>
+            <numerusform>%n pontig</numerusform>
         </translation>
     </message>
     <message>
         <location line="+104"/>
         <source>%1 (you)</source>
-        <translation>%1 (Ön)</translation>
+        <translation>%1 (te)</translation>
     </message>
     <message>
         <location line="+16"/>
         <location line="+458"/>
         <source>%1 %2 – %3 You</source>
-        <translation>%1 %2 – %3 Ön</translation>
+        <translation>%1 %2 – %3 Te</translation>
     </message>
     <message>
         <location line="-450"/>
@@ -209,12 +209,12 @@
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>fehér</translation>
+        <translation>Világos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Fekete</translation>
+        <translation>Sötét</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -226,17 +226,17 @@
         <location line="-219"/>
         <location line="+36"/>
         <source>Long Nardy</source>
-        <translation>Hosszú Nardy</translation>
+        <translation>Hosszú nardi</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>%1 vs %2 — %3</source>
-        <translation>%1 vs %2 – %3</translation>
+        <translation>%1 – %2 — %3</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Resign</source>
-        <translation>Lemondás</translation>
+        <translation>Feladás</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -246,7 +246,7 @@
     <message>
         <location line="+0"/>
         <source>Cancel</source>
-        <translation>Mégsem</translation>
+        <translation>Mégse</translation>
     </message>
     <message numerus="yes">
         <location line="+3"/>
@@ -259,17 +259,17 @@
     <message>
         <location line="-319"/>
         <source>%1 with %2</source>
-        <translation>%1 és %2</translation>
+        <translation>%1, ellenfél: %2</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Várja, hogy az ellenfél elfogadja</translation>
+        <translation>Várakozás, hogy az ellenfél elfogadja</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invites you to play %1 to %2</source>
-        <translation>%1 - %2 játékra hív</translation>
+        <translation>Meghív egy játékra: %1, %2</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -279,27 +279,27 @@
     <message>
         <location line="+4"/>
         <source>Waiting for %1 to take or drop your double</source>
-        <translation>Várakozás, amíg %1 átveszi vagy leadja a dupláját</translation>
+        <translation>Várakozás, hogy %1 elfogadja a duplázást vagy feladja</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles: take or drop?</source>
-        <translation>%1 megduplázódik: venni vagy ledobni?</translation>
+        <translation>%1 dupláz: elfogadod vagy feladod?</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: roll the dice</source>
-        <translation>Rajtad a sor: dobj a kockával</translation>
+        <translation>Te jössz: dobj a kockákkal</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is rolling</source>
-        <translation>%1 gördül</translation>
+        <translation>%1 dob</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: move your checkers</source>
-        <translation>Ön a sor: mozgassa a dámát</translation>
+        <translation>Te jössz: mozgasd a korongjaidat</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -309,52 +309,52 @@
     <message>
         <location line="+6"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>A kapcsolat megszakadt – újracsatlakozás…</translation>
+        <translation>Megszakadt a kapcsolat — újrakapcsolódás…</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You play %1.</source>
-        <translation>Játssz %1.</translation>
+        <translation>A színed: %1.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>white</source>
-        <translation>fehér</translation>
+        <translation>világos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>black</source>
-        <translation>fekete</translation>
+        <translation>sötét</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>— Game %1 —</source>
-        <translation>— Játék %1 —</translation>
+        <translation>— %1. játék —</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Crawford game: no doubling</source>
-        <translation>Crawford játék: nincs duplázás</translation>
+        <translation>Crawford-játék: nincs duplázás</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opening roll: %1 %2, %3 %4. %5 starts.</source>
-        <translation>Nyitó tekercs: %1 %2, %3 %4. %5 kezdődik.</translation>
+        <translation>Kezdődobás: %1 %2, %3 %4. %5 kezd.</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>%1 rolled %2-%3</source>
-        <translation>%1 hengerelt %2-%3</translation>
+        <translation>%1 dobása: %2-%3</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 cannot move</source>
-        <translation>%1 nem tud mozogni</translation>
+        <translation>%1 nem tud lépni</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>double dropped</source>
-        <translation>duplán esett</translation>
+        <translation>duplázás elutasítva</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -364,7 +364,7 @@
     <message>
         <location line="+2"/>
         <source>mars</source>
-        <translation>mars</translation>
+        <translation>marsz</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -375,43 +375,43 @@
         <location line="+1"/>
         <source>%1 won the game: %n point(s)</source>
         <translation>
-            <numerusform>%1 nyerte a játékot: %n pont</numerusform>
+            <numerusform>%1 megnyerte a játékot: %n pont</numerusform>
         </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You won the match %1–%2!</source>
-        <translation>Megnyerted a %1–%2 mérkőzést!</translation>
+        <translation>Megnyerted a mérkőzést: %1–%2!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost the match %1–%2</source>
-        <translation>Elvesztette a mérkőzést %1–%2</translation>
+        <translation>Elvesztetted a mérkőzést: %1–%2</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>You: %1</source>
-        <translation>Ön: %1</translation>
+        <translation>Te: %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You double to %1</source>
-        <translation>Megduplázod %1</translation>
+        <translation>Duplázol, az új érték: %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>You take, the cube is at %1</source>
-        <translation>Veszel, a kocka %1</translation>
+        <translation>Elfogadod, a kocka értéke: %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You drop</source>
-        <translation>Leessz</translation>
+        <translation>Feladod</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Your opponent sent a move that is not legal. The game was stopped.</source>
-        <translation>Ellenfeled nem törvényes lépést küldött. A játékot leállították.</translation>
+        <translation>Az ellenfél szabálytalan lépést küldött. A játék leállt.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -421,37 +421,37 @@
     <message>
         <location line="+18"/>
         <source>%1 doubles to %2</source>
-        <translation>%1 megduplázódik %2-ra</translation>
+        <translation>%1 dupláz, az új érték: %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles to %2. Take and play on for %2 points, or drop and lose %3?</source>
-        <translation>%1 megduplázódik %2-ra. Vegyél és játssz %2 pontot, vagy dobj és veszíts %3?</translation>
+        <translation>%1 dupláz, az új érték: %2. Elfogadod és %2 pontért játszol tovább, vagy feladod és elveszítesz %3 pontot?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 takes, the cube is at %2</source>
-        <translation>%1 veszi, a kocka %2</translation>
+        <translation>%1 elfogadja, a kocka értéke: %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 drops</source>
-        <translation>%1 csepp</translation>
+        <translation>%1 feladja</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You won!</source>
-        <translation>Te nyertél!</translation>
+        <translation>Nyertél!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation>Te vesztettél</translation>
+        <translation>Vesztettél</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Game over</source>
-        <translation>A játéknak vége</translation>
+        <translation>A játék véget ért</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -461,18 +461,18 @@
     <message>
         <location line="+29"/>
         <source>Resign this match?</source>
-        <translation>Lemondja ezt a meccset?</translation>
+        <translation>Feladod ezt a mérkőzést?</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+15"/>
         <source>You resigned</source>
-        <translation>Lemondtál</translation>
+        <translation>Feladtad</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Leaving now resigns the match. Leave anyway?</source>
-        <translation>A mostani távozás lemond a meccsről. Amúgy elmenni?</translation>
+        <translation>Ha most kilépsz, feladod a mérkőzést. Mégis kilépsz?</translation>
     </message>
 </context>
 <context>
@@ -480,7 +480,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonResultDialog.ui" line="+20"/>
         <source>Game over</source>
-        <translation>A játéknak vége</translation>
+        <translation>A játék véget ért</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -490,7 +490,7 @@
     <message>
         <location line="+3"/>
         <source>Close this message and look at the board</source>
-        <translation>Zárja be ezt az üzenetet, és nézze meg a táblát</translation>
+        <translation>Üzenet bezárása és a tábla megtekintése</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -500,7 +500,7 @@
     <message>
         <location line="+3"/>
         <source>Close the game window</source>
-        <translation>Zárja be a játék ablakát</translation>
+        <translation>A játékablak bezárása</translation>
     </message>
 </context>
 <context>
@@ -508,52 +508,52 @@
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="-265"/>
         <source>The tunnel service is not available.</source>
-        <translation>Az alagút szolgáltatás nem elérhető.</translation>
+        <translation>Az alagútszolgáltatás nem érhető el.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not open a tunnel to this identity (error %1).</source>
-        <translation>Nem sikerült alagutat nyitni ehhez az identitáshoz (hiba: %1).</translation>
+        <translation>Nem sikerült alagutat nyitni ehhez a személyazonossághoz (hiba: %1).</translation>
     </message>
     <message>
         <location line="+403"/>
         <source>Invitation: connecting</source>
-        <translation>Meghívó: összekötő</translation>
+        <translation>Meghívás: kapcsolódás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation sent</source>
-        <translation>Meghívó elküldve</translation>
+        <translation>Meghívás elküldve</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation received</source>
-        <translation>Meghívó érkezett</translation>
+        <translation>Meghívás érkezett</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starting</source>
-        <translation>Indulás</translation>
+        <translation>Indítás</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Playing, reconnecting</source>
-        <translation>Lejátszás, újracsatlakozás</translation>
+        <translation>Játék folyamatban, újrakapcsolódás</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Playing, game %1</source>
-        <translation>Játék, játék %1</translation>
+        <translation>Játék folyamatban, %1. játék</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Match over</source>
-        <translation>Mérkőzés vége</translation>
+        <translation>A mérkőzés véget ért</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Idle (kept for a rematch)</source>
-        <translation>Üresjárat (visszavágóra tartva)</translation>
+        <translation>Tétlen (visszavágóhoz megtartva)</translation>
     </message>
 </context>
 <context>
@@ -561,7 +561,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsDialog.ui" line="+20"/>
         <source>Backgammon Settings</source>
-        <translation>Backgammon beállítások</translation>
+        <translation>Ostábla beállításai</translation>
     </message>
 </context>
 <context>
@@ -570,14 +570,14 @@
         <location filename="../backgammon/gui/BackgammonSettingsWidget.ui" line="+39"/>
         <location line="+33"/>
         <source>General</source>
-        <translation>tábornok</translation>
+        <translation>Általános</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+97"/>
         <location line="+7"/>
         <source>Board</source>
-        <translation>tábla</translation>
+        <translation>Tábla</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -595,32 +595,32 @@
     <message>
         <location line="-254"/>
         <source>Invitations</source>
-        <translation>Meghívók</translation>
+        <translation>Meghívások</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Open the game window when an invitation arrives</source>
-        <translation>Nyissa meg a játékablakot, amikor meghívás érkezik</translation>
+        <translation>A játékablak megnyitása, ha meghívás érkezik</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>When off, invitations wait in &quot;Your games&quot; on the Backgammon page</source>
-        <translation>Ha ki van kapcsolva, a meghívók a Backgammon oldal „Saját játékai” részben várnak</translation>
+        <translation>Kikapcsolva a meghívások az Ostábla oldal „Játékaid” részében várakoznak</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Only accept invitations from my contacts</source>
-        <translation>Csak a kapcsolataimtól fogadj meghívókat</translation>
+        <translation>Csak az ismerőseim meghívásainak elfogadása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations from identities that are not in your contacts are ignored. Banned identities are always ignored.</source>
-        <translation>A névjegyei között nem szereplő személyazonosságoktól érkező meghívásokat figyelmen kívül hagyja. A tiltott személyazonosságokat mindig figyelmen kívül hagyják.</translation>
+        <translation>Az ismerőseid között nem szereplő személyazonosságok meghívásai figyelmen kívül maradnak. A letiltottak meghívásai mindig figyelmen kívül maradnak.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Show a toaster for new invitations</source>
-        <translation>Mutasson kenyérpirítót új meghívókért</translation>
+        <translation>Felugró értesítés új meghívásokról</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -630,17 +630,17 @@
     <message>
         <location line="+32"/>
         <source>Game window background in the board&apos;s colours</source>
-        <translation>Játék ablak háttere a tábla színeiben</translation>
+        <translation>A játékablak háttere a tábla színeiben</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Fill the game window around the board with a colour that suits the board: green for the wooden boards, dark red for Marrakesh, ...</source>
-        <translation>Töltsd meg a tábla körüli játékablakot a táblához illő színnel: zöld a fatáblák, sötétpiros Marrakesh, ...</translation>
+        <translation>A tábla körüli rész kitöltése hozzá illő színnel: zöld a fatábláknál, sötétvörös a Marrákesnél, ...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open games change colour right away.</source>
-        <translation>A nyílt játékok azonnal színt váltanak.</translation>
+        <translation>A nyitott játékok azonnal színt váltanak.</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -650,52 +650,52 @@
     <message>
         <location line="+11"/>
         <source>Volume:</source>
-        <translation>kötet:</translation>
+        <translation>Hangerő:</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Play a sound when (double-click an entry to hear it):</source>
-        <translation>Hang lejátszása, amikor (kattintson duplán egy bejegyzésre, hogy meghallja):</translation>
+        <translation>Hang lejátszása ekkor (kattints duplán egy elemre a meghallgatásához):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>No sound plays while RetroShare&apos;s sounds are muted.</source>
-        <translation>Nincs hang, ha a RetroShare hangjai el vannak némítva.</translation>
+        <translation>Nem szólal meg hang, amíg a RetroShare hangjai el vannak némítva.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Log tunnel activity</source>
-        <translation>Az alagút tevékenységének naplózása</translation>
+        <translation>Alagutak tevékenységének naplózása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tunnel requests, status changes, packets sent and received, reconnections and closed tunnels (backgammon_tunnels.log)</source>
-        <translation>Alagútkérések, állapotváltozások, küldött és fogadott csomagok, újracsatlakozások és zárt alagutak (backgammon_tunnels.log)</translation>
+        <translation>Alagútkérések, állapotváltozások, küldött és fogadott csomagok, újrakapcsolódások és lezárt alagutak (backgammon_tunnels.log)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Log game activity</source>
-        <translation>Játéktevékenység naplózása</translation>
+        <translation>Játékok tevékenységének naplózása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations (also the ones refused, and why), match start and end, dice, turns and doubles (backgammon_activity.log)</source>
-        <translation>Meghívók (a visszautasítottak is, és miért), mérkőzés eleje és vége, dobókocka, fordulatok és párosok (backgammon_activity.log)</translation>
+        <translation>Meghívások (az elutasítottak is, az okkal együtt), mérkőzések kezdete és vége, dobások, körök és duplázások (backgammon_activity.log)</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Debug window…</source>
-        <translation>Hibakeresési ablak…</translation>
+        <translation>Hibakereső ablak…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Open the RetroChess debug window: Backgammon packets, tunnels and matches next to the chess ones. Works without logging.</source>
-        <translation>Nyissa meg a RetroChess hibakereső ablakot: Backgammon csomagok, alagutak és meccsek a sakk mellett. Naplózás nélkül működik.</translation>
+        <translation>A RetroChess hibakereső ablakának megnyitása: az ostábla csomagjai, alagútjai és mérkőzései a sakkéi mellett. Naplózás nélkül is működik.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Open log folder</source>
-        <translation>Nyissa meg a naplómappát</translation>
+        <translation>Naplómappa megnyitása</translation>
     </message>
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsWidget.cpp" line="+113"/>
@@ -705,7 +705,7 @@
     <message>
         <location line="+1"/>
         <source>Log files are written to %1</source>
-        <translation>A naplófájlok a következőbe vannak írva: %1</translation>
+        <translation>A naplófájlok ide íródnak: %1</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -719,77 +719,77 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSounds.cpp" line="+42"/>
         <source>Invitation received</source>
-        <translation>Meghívó érkezett</translation>
+        <translation>Meghívás érkezett</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match starts</source>
-        <translation>Meccs kezdődik</translation>
+        <translation>A mérkőzés kezdődik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invitation declined or opponent left</source>
-        <translation>A meghívást elutasították, vagy az ellenfél kilépett</translation>
+        <translation>Meghívás elutasítva vagy az ellenfél kilépett</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dice rolled</source>
-        <translation>Kocka dobott</translation>
+        <translation>Dobás történt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You move a checker</source>
-        <translation>Mozgat egy ellenőrzőt</translation>
+        <translation>Mozgatsz egy korongot</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Opponent plays a turn</source>
-        <translation>Az ellenfél kört játszik</translation>
+        <translation>Az ellenfél lejátssza a körét</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No legal move (dance)</source>
-        <translation>Nincs törvényes lépés (tánc)</translation>
+        <translation>Nincs szabályos lépés (tánc)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resignation</source>
-        <translation>Lemondás</translation>
+        <translation>Feladás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game won</source>
-        <translation>Játék nyert</translation>
+        <translation>Megnyert játék</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game lost</source>
-        <translation>A játék elveszett</translation>
+        <translation>Elvesztett játék</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match won</source>
-        <translation>A meccs nyert</translation>
+        <translation>Megnyert mérkőzés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match lost</source>
-        <translation>Elveszett meccs</translation>
+        <translation>Elvesztett mérkőzés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double offered</source>
-        <translation>Dupla ajánlat</translation>
+        <translation>Duplázás felajánlva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double taken</source>
-        <translation>Duplán vették</translation>
+        <translation>Duplázás elfogadva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double dropped</source>
-        <translation>Duplán leesett</translation>
+        <translation>Duplázás elutasítva</translation>
     </message>
 </context>
 <context>
@@ -803,22 +803,22 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="-8"/>
         <source>Backgammon invitation</source>
-        <translation>Backgammon meghívó</translation>
+        <translation>Meghívás ostáblára</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Long Nardy</source>
-        <translation>Hosszú Nardy</translation>
+        <translation>Hosszú nardi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Backgammon</source>
-        <translation>Backgammon</translation>
+        <translation>Ostábla</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 invites you to play %2 to %3.</source>
-        <translation>%1 meghívja Önt, hogy játsszon %2 és %3 között.</translation>
+        <translation>%1 meghív egy játékra: %2, %3.</translation>
     </message>
     <message numerus="yes">
         <location line="+2"/>
@@ -830,7 +830,7 @@
     <message>
         <location line="+9"/>
         <source>Someone invites you to play Backgammon.</source>
-        <translation>Valaki meghív téged, hogy játssz Backgammonnal.</translation>
+        <translation>Valaki meghív ostáblázni.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -843,7 +843,7 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToasterNotify.cpp" line="+46"/>
         <source>Backgammon invitations</source>
-        <translation>Backgammon meghívók</translation>
+        <translation>Meghívások ostáblára</translation>
     </message>
 </context>
 <context>
@@ -852,17 +852,17 @@
         <location filename="../backgammon/gui/BoardWidget.cpp" line="+402"/>
         <location line="+567"/>
         <source>Double</source>
-        <translation>Dupla</translation>
+        <translation>Duplázás</translation>
     </message>
     <message>
         <location line="-561"/>
         <source>You can double before rolling when the cube is in the middle or yours (not in the Crawford game).</source>
-        <translation>A dobás előtt duplázhatsz, amikor a kocka középen van, vagy a tiedben van (a Crawford játékban nem).</translation>
+        <translation>Dobás előtt duplázhatsz, ha a kocka középen van vagy a tiéd (a Crawford-játékban nem).</translation>
     </message>
     <message>
         <location line="+556"/>
         <source>Roll</source>
-        <translation>Roll</translation>
+        <translation>Dobás</translation>
     </message>
 </context>
 <context>
@@ -870,17 +870,17 @@
     <message>
         <location filename="../gui/ChessDebugWidget.cpp" line="+48"/>
         <source>RetroChess Debug</source>
-        <translation>RetroChess Debug</translation>
+        <translation>RetroChess – Hibakeresés</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>FEN position</source>
-        <translation>FEN pozíció</translation>
+        <translation>FEN-állás</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Copy FEN</source>
-        <translation>Másolja a FEN-t</translation>
+        <translation>FEN másolása</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -900,7 +900,7 @@
     <message>
         <location line="+1"/>
         <source>Text files (*.txt)</source>
-        <translation>Szöveges fájlok (*.txt)</translation>
+        <translation>Szövegfájlok (*.txt)</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -910,7 +910,7 @@
     <message>
         <location line="+31"/>
         <source>Position hash: %1</source>
-        <translation>Pozíció hash: %1</translation>
+        <translation>Az állás ellenőrzőösszege: %1</translation>
     </message>
 </context>
 <context>
@@ -918,7 +918,7 @@
     <message>
         <location filename="../gui/ChessGameReviewDialog.cpp" line="+85"/>
         <source>Review: %1 vs %2</source>
-        <translation>Áttekintés: %1 vs %2</translation>
+        <translation>Áttekintés: %1 – %2</translation>
     </message>
     <message>
         <location line="+108"/>
@@ -926,8 +926,8 @@
 Black: %2
 Result: %3
 %4</source>
-        <translation>Fehér: %1
-Fekete: %2
+        <translation>Világos: %1
+Sötét: %2
 Eredmény: %3
 %4</translation>
     </message>
@@ -939,17 +939,17 @@ Eredmény: %3
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>fehér</translation>
+        <translation>Világos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Fekete</translation>
+        <translation>Sötét</translation>
     </message>
     <message>
         <location line="+81"/>
         <source>First position</source>
-        <translation>Első pozíció</translation>
+        <translation>Első állás</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -960,7 +960,7 @@ Eredmény: %3
         <location line="+1"/>
         <location line="+94"/>
         <source>Play</source>
-        <translation>Játssz</translation>
+        <translation>Lejátszás</translation>
     </message>
     <message>
         <location line="-93"/>
@@ -970,7 +970,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Last position</source>
-        <translation>Utolsó pozíció</translation>
+        <translation>Utolsó állás</translation>
     </message>
     <message>
         <location line="+92"/>
@@ -980,22 +980,22 @@ Eredmény: %3
     <message>
         <location line="+63"/>
         <source>Checkmate</source>
-        <translation>Sakkmatt</translation>
+        <translation>Sakk-matt</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Resigned</source>
-        <translation>Lemondott</translation>
+        <translation>Feladta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Time out</source>
-        <translation>Időtúllépés</translation>
+        <translation>Lejárt az idő</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Abandoned</source>
-        <translation>Elhagyott</translation>
+        <translation>Kilépett</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1005,57 +1005,57 @@ Eredmény: %3
     <message>
         <location line="+70"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Patthelyzetből eredő döntetlen akkor következik be, amikor annak a játékosnak, akinek a köre van, nincs szabályos lépése, de a királya nincs sakkban.</translation>
+        <translation>Patt miatti döntetlen akkor van, ha a lépésre következő játékosnak nincs szabályos lépése, de a királya nem áll sakkban.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>Patthelyzet (½)</translation>
+        <translation>Patt (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Ismétléses döntetlen akkor következik be, amikor ugyanaz a pozíció háromszor jelenik meg a játékban, ugyanazzal a játékossal, akivel és ugyanazokkal a lehetséges lépésekkel.</translation>
+        <translation>Ismétlés miatti döntetlen akkor van, ha ugyanaz az állás háromszor fordul elő a játszmában, ugyanazzal a lépésre következő játékossal és ugyanazokkal a lehetséges lépésekkel.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Rajzolj ismétléssel (½)</translation>
+        <translation>Döntetlen ismétléssel (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Az 50 lépéses szabály alapján döntetlen akkor történik, ha az utolsó 50 lépésben nem történt elfogás, és egyetlen gyalog sem került elmozdulásra.</translation>
+        <translation>Az 50 lépéses szabály szerinti döntetlen akkor van, ha az utolsó 50 lépésben nem volt ütés és gyaloglépés.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Döntetlen 50 lépéses szabály (½)</translation>
+        <translation>Döntetlen az 50 lépéses szabállyal (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Döntetlen akkor történik, ha egyik játékosnak sincs elegendő anyaga az ellenfél királyának sakkmattázásához.</translation>
+        <translation>Döntetlen akkor van, ha egyik játékosnak sincs elég bábuja az ellenfél királyának mattolásához.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Rajzolj elégtelen anyag alapján (½)</translation>
+        <translation>Döntetlen kevés bábu miatt (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>A döntetlen a két játékos közös megegyezésével állapodott meg.</translation>
+        <translation>Döntetlen a két játékos közös megegyezésével.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Sorsolás megegyezés szerint (½)</translation>
+        <translation>Döntetlen megegyezéssel (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The game ended in a draw.</source>
-        <translation>A meccs döntetlennel zárult.</translation>
+        <translation>A játszma döntetlennel végződött.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1070,12 +1070,12 @@ Eredmény: %3
     <message>
         <location line="+7"/>
         <source>Game ended</source>
-        <translation>A játék véget ért</translation>
+        <translation>A játszma véget ért</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Position %1 of %2</source>
-        <translation>%1. pozíció/%2</translation>
+        <translation>%1. állás, összesen: %2</translation>
     </message>
 </context>
 <context>
@@ -1094,7 +1094,7 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>Real time</source>
-        <translation>Valós időben</translation>
+        <translation>Valós idejű</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1104,12 +1104,12 @@ Eredmény: %3
     <message>
         <location line="+6"/>
         <source>White</source>
-        <translation>fehér</translation>
+        <translation>Világos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Fekete</translation>
+        <translation>Sötét</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1119,22 +1119,22 @@ Eredmény: %3
     <message>
         <location line="+27"/>
         <source>Create lobby game</source>
-        <translation>Lobby játék létrehozása</translation>
+        <translation>Játék létrehozása az előcsarnokban</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Take all the time you need</source>
-        <translation>Szánjon rá minden szükséges időt</translation>
+        <translation>Annyi időt használhatsz, amennyire szükséged van</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Minutes per side</source>
-        <translation>Percenként oldalanként</translation>
+        <translation>Percek játékosonként</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Increment in seconds</source>
-        <translation>Növekedés másodpercben</translation>
+        <translation>Lépésenkénti többletidő másodpercben</translation>
     </message>
 </context>
 <context>
@@ -1142,32 +1142,32 @@ Eredmény: %3
     <message>
         <location filename="../gui/ChessSpectatorsWidget.cpp" line="+36"/>
         <source>Nobody is watching through you.</source>
-        <translation>Senki sem figyel rajtad keresztül.</translation>
+        <translation>Senki sem néz rajtad keresztül.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Show spectators connected through you. Viewers connected through your opponent are not included.</source>
-        <translation>Mutasd meg a nézőket, akik Önön keresztül kapcsolódnak egymáshoz. Az ellenfeleden keresztül csatlakozó nézők nem tartoznak bele.</translation>
+        <translation>A rajtad keresztül csatlakozó nézők megjelenítése. Az ellenfeleden keresztül csatlakozók nem szerepelnek.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Watching your game</source>
-        <translation>Figyeli a játékát</translation>
+        <translation>A játszmádat nézik</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Spectators connected through you</source>
-        <translation>A nézők rajtad keresztül kapcsolódnak össze</translation>
+        <translation>Rajtad keresztül csatlakozó nézők</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Watchers</source>
-        <translation>Figyelők</translation>
+        <translation>Nézők</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Watching: %1</source>
-        <translation>Megtekintés: %1</translation>
+        <translation>Nézed: %1</translation>
     </message>
 </context>
 <context>
@@ -1175,32 +1175,32 @@ Eredmény: %3
     <message>
         <location filename="../gui/toaster/ChessToaster.ui" line="+177"/>
         <source>Accept Chess invite</source>
-        <translation>Fogadja el a Sakk meghívót</translation>
+        <translation>Sakkmeghívás elfogadása</translation>
     </message>
     <message>
         <location filename="../gui/toaster/ChessToaster.cpp" line="+34"/>
         <source>A contact</source>
-        <translation>Egy kapcsolattartó</translation>
+        <translation>Egy ismerős</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>An identity</source>
-        <translation>Egy identitás</translation>
+        <translation>Egy személyazonosság</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Player wants to join</source>
-        <translation>A játékos csatlakozni szeretne</translation>
+        <translation>Egy játékos csatlakozna</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 wants to join your unlimited game.</source>
-        <translation>%1 szeretne csatlakozni a korlátlan számú játékodhoz.</translation>
+        <translation>%1 csatlakozna a korlátlan idejű játszmádhoz.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 wants to join your %2 game.</source>
-        <translation>%1 csatlakozni szeretne a %2 játékodhoz.</translation>
+        <translation>%1 csatlakozna a játszmádhoz: %2.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1217,32 +1217,32 @@ Eredmény: %3
     <message>
         <location line="-18"/>
         <source>Chess challenge</source>
-        <translation>Sakk kihívás</translation>
+        <translation>Sakk-kihívás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 offers a %2 game.</source>
-        <translation>%1 egy %2 játékot kínál.</translation>
+        <translation>%1 játszmát ajánl: %2.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept challenge</source>
-        <translation>Fogadja el a kihívást</translation>
+        <translation>Kihívás elfogadása</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chess invitation</source>
-        <translation>Sakk meghívó</translation>
+        <translation>Sakkmeghívás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 is inviting you to play chess.</source>
-        <translation>%1 sakkozni hív.</translation>
+        <translation>%1 meghív egy sakkjátszmára.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Accept chess invite</source>
-        <translation>Fogadja el a sakk meghívót</translation>
+        <translation>Sakkmeghívás elfogadása</translation>
     </message>
 </context>
 <context>
@@ -1251,7 +1251,7 @@ Eredmény: %3
         <location filename="../4connect/FourConnect.cpp" line="+264"/>
         <location line="+54"/>
         <source>Connect Four</source>
-        <translation>Csatlakoztassa a Négyet</translation>
+        <translation>Négyet egy sorba</translation>
     </message>
     <message>
         <location line="-36"/>
@@ -1276,17 +1276,17 @@ Eredmény: %3
     <message>
         <location line="+19"/>
         <source>Resign this game?</source>
-        <translation>Lemondani erről a játékról?</translation>
+        <translation>Feladod ezt a játékot?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Leaving now resigns the game. Leave anyway?</source>
-        <translation>A mostani távozás lemond a játékról. Amúgy elmenni?</translation>
+        <translation>Ha most kilépsz, feladod a játékot. Mégis kilépsz?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You resigned.</source>
-        <translation>Lemondtál.</translation>
+        <translation>Feladtad.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1296,7 +1296,7 @@ Eredmény: %3
     <message>
         <location line="+0"/>
         <source>Resign</source>
-        <translation>Lemondás</translation>
+        <translation>Feladás</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1306,22 +1306,22 @@ Eredmény: %3
     <message>
         <location line="+11"/>
         <source>Row %1, column %2</source>
-        <translation>%1. sor, %2 oszlop</translation>
+        <translation>%1. sor, %2. oszlop</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Connecting to opponent…</source>
-        <translation>Csatlakozás az ellenfélhez…</translation>
+        <translation>Kapcsolódás az ellenfélhez…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Várja, hogy az ellenfél elfogadja</translation>
+        <translation>Várakozás, hogy az ellenfél elfogadja</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited you to play Connect Four</source>
-        <translation>Meghívott a Connect Four játékra</translation>
+        <translation>Meghívott a Négyet egy sorba játékra</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1331,57 +1331,57 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Your turn — choose a column</source>
-        <translation>Ön a sor – válasszon egy oszlopot</translation>
+        <translation>Te jössz — válassz egy oszlopot</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent’s turn</source>
-        <translation>Az ellenfél sora</translation>
+        <translation>Az ellenfél következik</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>A kapcsolat megszakadt – újracsatlakozás…</translation>
+        <translation>Megszakadt a kapcsolat — újrakapcsolódás…</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>You won!</source>
-        <translation>Te nyertél!</translation>
+        <translation>Nyertél!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation>Te vesztettél</translation>
+        <translation>Vesztettél</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw</source>
-        <translation>Rajzolj</translation>
+        <translation>Döntetlen</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Connect Four — %1</source>
-        <translation>Connect Four — %1</translation>
+        <translation>Négyet egy sorba — %1</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Game over</source>
-        <translation>A játéknak vége</translation>
+        <translation>A játék véget ért</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>%1. Col %2, %3</source>
-        <translation>%1. Col %2, %3</translation>
+        <translation>%1. %2. oszlop, %3</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Four in a row — well played.</source>
-        <translation>Négy egymás után – jól játszott.</translation>
+        <translation>Négy egy sorban — szép játék volt.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent connected four.</source>
-        <translation>Ellenfeled négyet kapcsolt össze.</translation>
+        <translation>Az ellenfelednek összejött a négy egy sorban.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1400,7 +1400,7 @@ Eredmény: %3
         <location filename="../4connect/FourResultDialog.ui" line="+20"/>
         <location line="+47"/>
         <source>Game over</source>
-        <translation>A játéknak vége</translation>
+        <translation>A játék véget ért</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -1429,22 +1429,22 @@ Eredmény: %3
         <location line="+44"/>
         <location filename="../gui/NEMainpage.cpp" line="+1301"/>
         <source>Chess Room</source>
-        <translation>Sakkterem</translation>
+        <translation>Sakkszoba</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>font-size: 18pt; font-weight: bold;</source>
-        <translation>betűméret: 18 pt; betűsúly: félkövér;</translation>
+        <translation>font-size: 18pt; font-weight: bold;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Official RetroChess Room</source>
-        <translation>Hivatalos Retro Chess terem</translation>
+        <translation>Hivatalos RetroChess-szoba</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Meet RetroChess players and arrange games in the official RetroShare chat room.</source>
-        <translation>Találkozz a RetroChess játékosokkal és rendezz játékokat a hivatalos RetroShare chatszobában.</translation>
+        <translation>Ismerj meg RetroChess-játékosokat, és egyeztess játszmákat a hivatalos RetroShare csevegőszobában.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1461,12 +1461,12 @@ Eredmény: %3
     <message>
         <location line="-315"/>
         <source>Contacts</source>
-        <translation>Kapcsolatok</translation>
+        <translation>Ismerősök</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Search contacts...</source>
-        <translation>Névjegyek keresése...</translation>
+        <translation>Ismerősök keresése...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1476,7 +1476,7 @@ Eredmény: %3
     <message>
         <location line="+26"/>
         <source>Add Chess player</source>
-        <translation>Sakkjátékos hozzáadása</translation>
+        <translation>Sakkozó hozzáadása</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1500,7 +1500,7 @@ Eredmény: %3
         <location line="+158"/>
         <location filename="../gui/NEMainpage.cpp" line="+2181"/>
         <source>Last seen</source>
-        <translation>Utoljára látott</translation>
+        <translation>Utoljára látva</translation>
     </message>
     <message>
         <location line="-149"/>
@@ -1510,7 +1510,7 @@ Eredmény: %3
     <message>
         <location line="+8"/>
         <source>Open Game Setup to create a lobby game seek</source>
-        <translation>Nyissa meg a Game Setup alkalmazást egy lobbyjáték-keresés létrehozásához</translation>
+        <translation>A játék beállításának megnyitása, hogy játszmát ajánlj az előcsarnokban</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1522,7 +1522,7 @@ Eredmény: %3
     <message>
         <location line="+30"/>
         <source>Tell other chess players that you are not available for a new game.</source>
-        <translation>Mondja el a többi sakkozónak, hogy nem áll rendelkezésére új játékra.</translation>
+        <translation>Jelzi a többi sakkozónak, hogy nem vagy elérhető új játszmára.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1538,18 +1538,18 @@ Eredmény: %3
     <message>
         <location line="+11"/>
         <source>Chess and Backgammon settings</source>
-        <translation>Sakk és Backgammon beállítások</translation>
+        <translation>Sakk és ostábla beállításai</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Settings</source>
-        <translation>Beállítások elemre</translation>
+        <translation>Beállítások</translation>
     </message>
     <message>
         <location line="+59"/>
         <location filename="../gui/NEMainpage.cpp" line="-343"/>
         <source>Action</source>
-        <translation>Akció</translation>
+        <translation>Művelet</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1559,12 +1559,12 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>Mode</source>
-        <translation>mód</translation>
+        <translation>Mód</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating</source>
-        <translation>Értékelés</translation>
+        <translation>Értékszám</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1574,7 +1574,7 @@ Eredmény: %3
     <message>
         <location line="+10"/>
         <source>Invitation</source>
-        <translation>Meghívó</translation>
+        <translation>Meghívás</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1585,7 +1585,7 @@ Eredmény: %3
     <message>
         <location line="+20"/>
         <source>Active Games</source>
-        <translation>Aktív játékok</translation>
+        <translation>Folyamatban lévő játékok</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -1601,12 +1601,12 @@ Eredmény: %3
     <message>
         <location line="+29"/>
         <source>Game History</source>
-        <translation>Játéktörténet</translation>
+        <translation>Játékelőzmények</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Saved games will appear here for replay and analysis.</source>
-        <translation>A mentett játékok itt jelennek meg újrajátszás és elemzés céljából.</translation>
+        <translation>A mentett játszmák itt jelennek meg visszajátszásra és elemzésre.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1614,7 +1614,7 @@ Eredmény: %3
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
         <location line="+1392"/>
         <source>Review</source>
-        <translation>Tekintse át</translation>
+        <translation>Áttekintés</translation>
     </message>
     <message>
         <location line="-49"/>
@@ -1626,7 +1626,7 @@ Eredmény: %3
         <location line="+7"/>
         <location filename="../gui/NEMainpage.cpp" line="+5"/>
         <source>Delete</source>
-        <translation>Törölje</translation>
+        <translation>Törlés</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -1636,12 +1636,12 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>White</source>
-        <translation>fehér</translation>
+        <translation>Világos</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Black</source>
-        <translation>Fekete</translation>
+        <translation>Sötét</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1651,7 +1651,7 @@ Eredmény: %3
     <message>
         <location line="+10"/>
         <source>Moves</source>
-        <translation>Mozdul</translation>
+        <translation>Lépések</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -1678,32 +1678,32 @@ Eredmény: %3
         <location filename="../gui/NEMainpage.cpp" line="+537"/>
         <location line="+6"/>
         <source>Backgammon</source>
-        <translation>Backgammon</translation>
+        <translation>Ostábla</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Standard Glicko-2 rating. A game is counted after both players publish the same signed result.</source>
-        <translation>Standard Glicko-2 minősítés. A játék akkor számít be, ha mindkét játékos ugyanazt az aláírt eredményt publikálja.</translation>
+        <translation>Szabványos Glicko-2 értékszám. A játszma akkor számít, ha mindkét játékos ugyanazt az aláírt eredményt tette közzé.</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Chess settings...</source>
-        <translation>Sakkbeállítások...</translation>
+        <translation>Sakk beállításai...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Board, pieces, sounds, notifications and identities of RetroChess</source>
-        <translation>A RetroChess táblája, darabjai, hangjai, értesítései és azonosítói</translation>
+        <translation>A RetroChess táblája, bábui, hangjai, értesítései és személyazonosságai</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Backgammon settings...</source>
-        <translation>Backgammon beállítások...</translation>
+        <translation>Ostábla beállításai...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Board, sounds, invitations and debug settings of Backgammon</source>
-        <translation>A Backgammon tábla, hangok, meghívók és hibakeresési beállítások</translation>
+        <translation>Az ostábla tábla-, hang-, meghívás- és hibakeresési beállításai</translation>
     </message>
     <message>
         <location filename="../gui/NEMainpage.cpp" line="-819"/>
@@ -1716,12 +1716,12 @@ Eredmény: %3
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
-        <translation>Hozd ezt az aktív játékablakot előre</translation>
+        <translation>Az aktív játékablak előtérbe hozása</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>Watch Game</source>
-        <translation>Nézd meg a játékot</translation>
+        <translation>Játszma nézése</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1729,7 +1729,7 @@ Eredmény: %3
         <location line="+28"/>
         <location line="+75"/>
         <source>Watch this live chess game as a spectator</source>
-        <translation>Nézze meg ezt az élő sakkmeccset nézőként</translation>
+        <translation>Az élő sakkjátszma követése nézőként</translation>
     </message>
     <message>
         <location line="-821"/>
@@ -1742,7 +1742,7 @@ Eredmény: %3
         <location line="+838"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
-        <translation>Hozd ezt a Backgammon meccset előtérbe</translation>
+        <translation>Az ostáblamérkőzés előtérbe hozása</translation>
     </message>
     <message>
         <location line="-772"/>
@@ -1753,17 +1753,17 @@ Eredmény: %3
         <location line="+1717"/>
         <location line="+50"/>
         <source>Chess invitation</source>
-        <translation>Sakk meghívó</translation>
+        <translation>Sakkmeghívás</translation>
     </message>
     <message>
         <location line="-2280"/>
         <source>Invitation declined.</source>
-        <translation>A meghívás elutasítva.</translation>
+        <translation>A meghívást elutasították.</translation>
     </message>
     <message>
         <location line="+165"/>
         <source>Delete (%1 games)</source>
-        <translation>Törlés (%1 játékok)</translation>
+        <translation>Törlés (%1 játszma)</translation>
     </message>
     <message>
         <location line="+93"/>
@@ -1783,7 +1783,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Playing</source>
-        <translation>Játék</translation>
+        <translation>Játszik</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1808,12 +1808,12 @@ Eredmény: %3
     <message>
         <location line="+2"/>
         <source>Invited to play %1. Click to accept.</source>
-        <translation>Meghívott játszani %1. Kattintson az elfogadáshoz.</translation>
+        <translation>Meghívás erre: %1. Kattints az elfogadáshoz.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited by player. Click to accept and start the game.</source>
-        <translation>Játékos meghívta. Kattintson az elfogadáshoz és a játék elindításához.</translation>
+        <translation>Egy játékos meghívott. Kattints az elfogadáshoz és a játszma indításához.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1823,23 +1823,23 @@ Eredmény: %3
     <message>
         <location line="+2"/>
         <source>Backgammon invitation sent (%1). Click to cancel it.</source>
-        <translation>Backgammon meghívó elküldve (%1). Kattintson a visszavonáshoz.</translation>
+        <translation>Ostáblameghívás elküldve (%1). Kattints a visszavonásához.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to cancel invitation</source>
-        <translation>Kattintson a meghívás visszavonásához</translation>
+        <translation>Kattints a meghívás visszavonásához</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+1859"/>
         <source>The invitation could not be updated.</source>
-        <translation>A meghívót nem sikerült frissíteni.</translation>
+        <translation>A meghívást nem sikerült frissíteni.</translation>
     </message>
     <message>
         <location line="-1851"/>
         <source>Play</source>
-        <translation>Játssz</translation>
+        <translation>Lejátszás</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1860,18 +1860,18 @@ Eredmény: %3
     <message>
         <location line="-1796"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
-        <translation>Kérjük, a játékosok meghívása előtt válassza ki sakkazonosítóját a sakkprofilban.</translation>
+        <translation>A játékosok meghívása előtt válaszd ki a sakkos személyazonosságodat a sakkprofilban.</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+1874"/>
         <source>The chess invitation could not be sent.</source>
-        <translation>A sakkmeghívót nem sikerült elküldeni.</translation>
+        <translation>A sakkmeghívást nem sikerült elküldeni.</translation>
     </message>
     <message>
         <location line="-1841"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Értékelés: %1 (%2, %3 játékok)</translation>
+        <translation>Értékszám: %1 (%2, %3 játszma)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1886,7 +1886,7 @@ Eredmény: %3
     <message>
         <location line="+2"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Értékelési eltérés: %1 (alacsonyabb, megbízhatóbb)</translation>
+        <translation>Az értékszám szórása: %1 (az alacsonyabb megbízhatóbb)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1901,12 +1901,12 @@ Eredmény: %3
     <message>
         <location line="+2"/>
         <source>Default rating: 1500 (Provisional, no games recorded yet)</source>
-        <translation>Alapértelmezett értékelés: 1500 (ideiglenes, még nem rögzítettek játékokat)</translation>
+        <translation>Alapértelmezett értékszám: 1500 (Ideiglenes, még nincs rögzített játszma)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Default RD: 350 (Provisional)</source>
-        <translation>Alapértelmezett RD: 350 (ideiglenes)</translation>
+        <translation>Alapértelmezett RD: 350 (Ideiglenes)</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1918,7 +1918,7 @@ Eredmény: %3
         <location line="-81"/>
         <location line="+82"/>
         <source>Casual</source>
-        <translation>Alkalmi</translation>
+        <translation>Barátságos</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -1933,137 +1933,137 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Received</source>
-        <translation>Megkapta</translation>
+        <translation>Érkezett</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon received</source>
-        <translation>Backgammon kapott</translation>
+        <translation>Ostábla érkezett</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Backgammon sent</source>
-        <translation>Backgammon elküldve</translation>
+        <translation>Ostábla elküldve</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Reject the invitation (chess first, then Backgammon)</source>
-        <translation>A meghívás elutasítása (először sakk, majd backgammon)</translation>
+        <translation>A meghívás elutasítása (először a sakk, aztán az ostábla)</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The rejection could not be sent. Please try again.</source>
-        <translation>Az elutasítást nem sikerült elküldeni. Kérjük, próbálja újra.</translation>
+        <translation>Az elutasítást nem sikerült elküldeni. Próbáld újra.</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Your open game</source>
-        <translation>A nyílt játékod</translation>
+        <translation>A nyitott játékod</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for opponent</source>
-        <translation>Várja az ellenfelet</translation>
+        <translation>Várakozás ellenfélre</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Cancel</source>
-        <translation>Mégsem</translation>
+        <translation>Mégse</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1619"/>
         <source>Cancel game</source>
-        <translation>A játék megszakítása</translation>
+        <translation>Játék visszavonása</translation>
     </message>
     <message>
         <location line="-1601"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
-        <translation>A mentett sakknévjegyek megőrzik az összes mentett játékost, beleértve az offline névjegyeket is. Az elérhető vagy meghívott játékosok a játékra kész játékosokat, valamint a bejövő vagy kimenő meghívásokat jeleníti meg. Kattintson a jobb gombbal vagy duplán egy lejátszóra a műveletekhez.</translation>
+        <translation>A mentett sakkismerősök között minden mentett játékos megmarad, az offline lévők is. Az elérhető vagy meghívott játékosok listája a játékra kész játékosokat, valamint a bejövő és kimenő meghívásokat mutatja. A műveletekhez kattints jobb gombbal vagy duplán egy játékosra.</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Watch</source>
-        <translation>Nézze meg</translation>
+        <translation>Nézés</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+73"/>
         <source>%1 — %2 (Contact Match)</source>
-        <translation>%1 — %2 (Kapcsolatfelvétel)</translation>
+        <translation>%1 — %2 (ismerősök mérkőzése)</translation>
     </message>
     <message>
         <location line="-69"/>
         <location line="+80"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
-        <translation>Aktív egyezés %1 (%2) és %3 (%4) között</translation>
+        <translation>Folyamatban lévő mérkőzés: %1 (%2) és %3 (%4)</translation>
     </message>
     <message>
         <location line="-43"/>
         <source>%1 — %2 (%3)</source>
-        <translation>%1 – %2 (%3)</translation>
+        <translation>%1 — %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon match between %1 (%2) and %3 (%4)</source>
-        <translation>Backgammon mérkőzés %1 (%2) és %3 (%4) között</translation>
+        <translation>Ostáblamérkőzés: %1 (%2) és %3 (%4)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon matches cannot be watched</source>
-        <translation>A backgammon meccsek nem nézhetők</translation>
+        <translation>Az ostáblamérkőzések nem nézhetők</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>White: %1 — Black: %2 (%3)</source>
-        <translation>Fehér: %1 — Fekete: %2 (%3)</translation>
+        <translation>Világos: %1 — Sötét: %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your Backgammon match: %1</source>
-        <translation>Backgammon meccsed: %1</translation>
+        <translation>A te ostáblamérkőzésed: %1</translation>
     </message>
     <message>
         <location line="+76"/>
         <location line="+49"/>
         <source>Connected to the official RetroChess lobby.</source>
-        <translation>Csatlakozva a hivatalos RetroChess előcsarnokhoz.</translation>
+        <translation>Kapcsolódva a hivatalos RetroChess-előcsarnokhoz.</translation>
     </message>
     <message>
         <location line="-32"/>
         <source>Searching for official lobby 0174BD3E49231CDA…</source>
-        <translation>A 0174BD3E49231CDA hivatalos előcsarnok keresése…</translation>
+        <translation>A hivatalos előcsarnok keresése: 0174BD3E49231CDA…</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>A PGP-linked GXS identity is required to join this lobby.</source>
-        <translation>A lobbyhoz való csatlakozáshoz PGP-vel összekapcsolt GXS-azonosító szükséges.</translation>
+        <translation>Az előcsarnokba lépéshez PGP-hez kapcsolt GXS-személyazonosság szükséges.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The official lobby was found, but joining failed. Retrying…</source>
-        <translation>A hivatalos előcsarnokot megtalálták, de a csatlakozás nem sikerült. Újrapróbálkozás…</translation>
+        <translation>A hivatalos előcsarnok megvan, de a belépés nem sikerült. Újrapróbálkozás…</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>The official lobby could not be opened.</source>
-        <translation>A hivatalos előcsarnokot nem lehetett kinyitni.</translation>
+        <translation>A hivatalos előcsarnokot nem sikerült megnyitni.</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. Longer matches count more. A match counts after both players exchange matching signed receipts.</source>
-        <translation>FIBS besorolások a Backgammon és Long Nardy meccsekhez, GXS alagutakon keresztül szinkronizálva. A hosszabb meccsek többet számítanak. A mérkőzés akkor számít, ha mindkét játékos kicseréli a megfelelő aláírt nyugtát.</translation>
+        <translation>FIBS-értékszámok ostábla- és hosszúnardi-mérkőzésekhez, GXS-alagutakon keresztül szinkronizálva. A hosszabb mérkőzések többet számítanak. A mérkőzés akkor számít, ha a két játékos egyező aláírt igazolásokat cserélt.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts.</source>
-        <translation>A szabványos Glicko-2 besorolások GXS alagutakon keresztül szinkronizálva. A játékok akkor számítanak be, ha mindkét játékos kicseréli a megfelelő aláírt nyugtát.</translation>
+        <translation>Szabványos Glicko-2 értékszámok, GXS-alagutakon keresztül szinkronizálva. A játszmák akkor számítanak, ha a két játékos egyező aláírt igazolásokat cserélt.</translation>
     </message>
     <message>
         <location line="+150"/>
         <location line="+276"/>
         <source>Waiting for opponent to accept rematch</source>
-        <translation>Várja, hogy az ellenfél elfogadja a visszavágót</translation>
+        <translation>Várakozás, hogy az ellenfél elfogadja a visszavágót</translation>
     </message>
     <message>
         <location line="-262"/>
@@ -2075,82 +2075,82 @@ Eredmény: %3
         <location line="-194"/>
         <location line="+194"/>
         <source>Your opponent requests a rematch. Accept?</source>
-        <translation>Ellenfeled visszavágót kér. Elfogadni?</translation>
+        <translation>Az ellenfél visszavágót kér. Elfogadod?</translation>
     </message>
     <message>
         <location line="+184"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Személyazonosító név: %1&lt;br/&gt;Azonosító azonosító: %2</translation>
+        <translation>Személyazonosság neve: %1&lt;br/&gt;Személyazonosság azonosítója: %2</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Review and replay this game</source>
-        <translation>Tekintse át és játssza le újra ezt a játékot</translation>
+        <translation>A játszma áttekintése és visszajátszása</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Double-click a saved game to replay every position.</source>
-        <translation>Kattintson duplán egy mentett játékra az összes pozíció újrajátszásához.</translation>
+        <translation>Kattints duplán egy mentett játszmára minden állás visszajátszásához.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No saved games yet. Finished and interrupted games will appear here.</source>
-        <translation>Még nincsenek mentett játékok. Itt jelennek meg a befejezett és megszakított játékok.</translation>
+        <translation>Még nincsenek mentett játszmák. A befejezett és megszakadt játszmák itt jelennek meg.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+16"/>
         <source>Export chess game</source>
-        <translation>Sakkjáték exportálása</translation>
+        <translation>Sakkjátszma exportálása</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Portable Game Notation (*.pgn)</source>
-        <translation>Hordozható játékok jelölése (*.pgn)</translation>
+        <translation>Portable Game Notation (*.pgn)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>The PGN file could not be saved.</source>
-        <translation>A PGN fájl nem menthető.</translation>
+        <translation>A PGN-fájlt nem sikerült menteni.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Delete saved game</source>
-        <translation>Mentett játék törlése</translation>
+        <translation>Mentett játszma törlése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the saved game between %1 and %2?</source>
-        <translation>Törli a mentett játékot %1 és %2 között?</translation>
+        <translation>Törlöd %1 és %2 mentett játszmáját?</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Delete saved games</source>
-        <translation>Törölje a mentett játékokat</translation>
+        <translation>Mentett játszmák törlése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the %1 selected saved games?</source>
-        <translation>Törli a %1 kiválasztott mentett játékokat?</translation>
+        <translation>Törlöd a kijelölt %1 mentett játszmát?</translation>
     </message>
     <message>
         <location line="+247"/>
         <location line="+374"/>
         <location line="+8"/>
         <source>Show all chess players</source>
-        <translation>Az összes sakkozó megjelenítése</translation>
+        <translation>Minden sakkozó megjelenítése</translation>
     </message>
     <message>
         <location line="-381"/>
         <location line="+374"/>
         <location line="+8"/>
         <source>Show only online chess players</source>
-        <translation>Csak online sakkozók megjelenítése</translation>
+        <translation>Csak az online sakkozók megjelenítése</translation>
     </message>
     <message>
         <location line="-238"/>
         <source>Tree View Options</source>
-        <translation>Fanézet opciók</translation>
+        <translation>Fanézet beállításai</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -2160,12 +2160,12 @@ Eredmény: %3
     <message>
         <location line="+8"/>
         <source>Show column …</source>
-        <translation>Oszlop megjelenítése…</translation>
+        <translation>Oszlop megjelenítése …</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Fit Splitter to Columns</source>
-        <translation>Illessze az elosztót az oszlopokhoz</translation>
+        <translation>Az elválasztó igazítása az oszlopokhoz</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -2190,22 +2190,22 @@ Eredmény: %3
     <message>
         <location line="+6"/>
         <source>Remove chess contact</source>
-        <translation>Távolítsa el a sakk érintkezőt</translation>
+        <translation>Sakkismerős eltávolítása</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Save chess contact</source>
-        <translation>Sakk névjegy mentése</translation>
+        <translation>Sakkismerős mentése</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Private chat</source>
-        <translation>Privát chat</translation>
+        <translation>Privát csevegés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select or create an identity before starting a private chat.</source>
-        <translation>Kérjük, válasszon vagy hozzon létre egy személyazonosságot, mielőtt privát csevegést kezdene.</translation>
+        <translation>Privát csevegés indítása előtt válassz vagy hozz létre egy személyazonosságot.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2215,7 +2215,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Signature mismatch.</source>
-        <translation>Aláírási eltérés.</translation>
+        <translation>Az aláírás nem egyezik.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2225,7 +2225,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Unknown hash.</source>
-        <translation>Ismeretlen hash.</translation>
+        <translation>Ismeretlen ellenőrzőösszeg.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2235,7 +2235,7 @@ Eredmény: %3
     <message>
         <location line="+2"/>
         <source>Cannot start private chat</source>
-        <translation>Nem lehet elindítani a privát csevegést</translation>
+        <translation>Nem indítható privát csevegés</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2245,22 +2245,22 @@ Eredmény: %3
     <message>
         <location line="+62"/>
         <source>Add Chess Player</source>
-        <translation>Sakkjátékos hozzáadása</translation>
+        <translation>Sakkozó hozzáadása</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select GXS identities to add as chess contacts:</source>
-        <translation>Válassza ki a sakknévjegyként hozzáadni kívánt GXS-identitásokat:</translation>
+        <translation>Válaszd ki a sakkismerősként hozzáadandó GXS-személyazonosságokat:</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Create lobby game</source>
-        <translation>Lobby játék létrehozása</translation>
+        <translation>Játék létrehozása az előcsarnokban</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select your chess identity in Chess profile before creating a game.</source>
-        <translation>Kérjük, a játék létrehozása előtt válassza ki sakkazonosítóját a sakkprofilban.</translation>
+        <translation>Játék létrehozása előtt válaszd ki a sakkos személyazonosságodat a sakkprofilban.</translation>
     </message>
 </context>
 <context>
@@ -2268,57 +2268,57 @@ Eredmény: %3
     <message>
         <location filename="../RetroChessPlugin.cpp" line="+158"/>
         <source>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</source>
-        <translation>&lt;h3&gt;RetroShare RetroChess bővítmény&lt;/h3&gt;</translation>
+        <translation>&lt;h3&gt;RetroChess bővítmény a RetroShare-hez&lt;/h3&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Version %1.%2.%3 (commit %4)&lt;br/&gt;</source>
-        <translation>%1.%2.%3 verzió (commit %4)&lt;br/&gt;</translation>
+        <translation>Verzió: %1.%2.%3 (commit %4)&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
-        <translation>&lt;br/&gt; *Közreműködők: Chozabu,Texas-C&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;  *Közreműködők:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;A RetroChess beépülő modul online sakkot és backgammont ad a RetroShare-hez.&lt;UL&gt;</translation>
+        <translation>&lt;br/&gt;A RetroChess bővítmény online sakkot és ostáblát ad a RetroShare-hez.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
-        <translation>Nem sikerült elküldeni az elfogadást</translation>
+        <translation>Az elfogadást nem sikerült elküldeni</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Game start timed out</source>
-        <translation>A játék kezdete lejárt</translation>
+        <translation>Lejárt a játék indítására szánt idő</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Could not send move</source>
-        <translation>Nem sikerült elküldeni a lépést</translation>
+        <translation>A lépést nem sikerült elküldeni</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Could not send invitation</source>
-        <translation>Nem sikerült elküldeni a meghívót</translation>
+        <translation>A meghívást nem sikerült elküldeni</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Connect Four</source>
-        <translation>Csatlakoztassa a Négyet</translation>
+        <translation>Négyet egy sorba</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Could not open tunnel (error %1)</source>
-        <translation>Nem sikerült megnyitni az alagutat (hiba: %1)</translation>
+        <translation>Az alagutat nem sikerült megnyitni (hiba: %1)</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Invitation expired</source>
-        <translation>A meghívó lejárt</translation>
+        <translation>A meghívás lejárt</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -2328,53 +2328,53 @@ Eredmény: %3
     <message>
         <location line="+3"/>
         <source>Opponent disconnected</source>
-        <translation>Az ellenfél megszakadt</translation>
+        <translation>Az ellenfél kapcsolata megszakadt</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Your opponent resigned.</source>
-        <translation>Ellenfeled lemondott.</translation>
+        <translation>Az ellenfél feladta.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left the game.</source>
-        <translation>Ellenfeled elhagyta a játékot.</translation>
+        <translation>Az ellenfél kilépett a játékból.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Opponent left the match</source>
-        <translation>Az ellenfél elhagyta a mérkőzést</translation>
+        <translation>Az ellenfél kilépett a mérkőzésből</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Invite to Connect Four</source>
-        <translation>Meghívás a Connect Four-ba</translation>
+        <translation>Meghívás Négyet egy sorba játékra</translation>
     </message>
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="+71"/>
         <location line="+88"/>
         <source>Backgammon</source>
-        <translation>Backgammon</translation>
+        <translation>Ostábla</translation>
     </message>
     <message>
         <location line="-87"/>
         <source>Could not send the invitation.</source>
-        <translation>Nem sikerült elküldeni a meghívót.</translation>
+        <translation>A meghívást nem sikerült elküldeni.</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Invite to Backgammon</source>
-        <translation>Meghívás Backgammonba</translation>
+        <translation>Meghívás ostáblára</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invite to Backgammon (use the Backgammon plugin)</source>
-        <translation>Meghívás Backgammonba (használd a Backgammon beépülő modult)</translation>
+        <translation>Meghívás ostáblára (az Ostábla bővítménnyel)</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Long Nardy</source>
-        <translation>Hosszú Nardy</translation>
+        <translation>Hosszú nardi</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2394,7 +2394,7 @@ Eredmény: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+104"/>
         <source>In</source>
-        <translation>In</translation>
+        <translation>Be</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2404,7 +2404,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Dropped</source>
-        <translation>Leesett</translation>
+        <translation>Eldobva</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2424,17 +2424,17 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Down – looking for a route</source>
-        <translation>Le – útvonalat keresünk</translation>
+        <translation>Nem működik – útvonal keresése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Can talk</source>
-        <translation>Tud beszélni</translation>
+        <translation>Kommunikációra kész</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remotely closed</source>
-        <translation>Távolról zárva</translation>
+        <translation>A másik fél lezárta</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2449,17 +2449,17 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>%1 s</source>
-        <translation>%1 s</translation>
+        <translation>%1 mp</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 min</source>
-        <translation>%1 min</translation>
+        <translation>%1 perc</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 h</source>
-        <translation>%1 h</translation>
+        <translation>%1 óra</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2474,72 +2474,72 @@ Eredmény: %3
     <message>
         <location line="+6"/>
         <source>FEN must contain eight ranks</source>
-        <translation>A FEN-nek nyolc rangot kell tartalmaznia</translation>
+        <translation>A FEN-nek nyolc sort kell tartalmaznia</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>FEN contains an invalid piece or rank</source>
-        <translation>A FEN érvénytelen darabot vagy rangot tartalmaz</translation>
+        <translation>A FEN érvénytelen bábut vagy sort tartalmaz</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Every FEN rank must contain eight squares</source>
-        <translation>Minden FEN rangnak nyolc mezőt kell tartalmaznia</translation>
+        <translation>Minden FEN-sornak nyolc táblamezőt kell tartalmaznia</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain one king of each colour</source>
-        <translation>A FEN-nek minden színből egy királyt kell tartalmaznia</translation>
+        <translation>A FEN-nek mindkét színből egy királyt kell tartalmaznia</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Invalid side-to-move field</source>
-        <translation>Érvénytelen oldalról mozgatható mező</translation>
+        <translation>A lépésre következő fél adata érvénytelen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid castling rights</source>
-        <translation>Érvénytelen öntvényjog</translation>
+        <translation>Érvénytelen sáncolási jogok</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid en-passant square</source>
-        <translation>Érvénytelen en-passant négyzet</translation>
+        <translation>Érvénytelen en passant mező</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters</source>
-        <translation>Érvénytelen FEN mozgásszámlálók</translation>
+        <translation>Érvénytelen FEN-lépésszámlálók</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Move contains an invalid square</source>
-        <translation>Az áthelyezés érvénytelen négyzetet tartalmaz</translation>
+        <translation>A lépés érvénytelen mezőt tartalmaz</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Source square is empty</source>
-        <translation>A Forrás mező üres</translation>
+        <translation>A kiindulási mező üres</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wrong side to move</source>
-        <translation>Rossz oldal a mozgáshoz</translation>
+        <translation>A másik fél van lépésen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Destination contains a friendly piece</source>
-        <translation>A Destination egy barátságos darabot tartalmaz</translation>
+        <translation>A célmezőn saját bábu áll</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Piece cannot legally reach the destination</source>
-        <translation>A darab legálisan nem érheti el a célt</translation>
+        <translation>A bábu szabályosan nem érheti el a célmezőt</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Move leaves the king in check</source>
-        <translation>A mozgás sakkban hagyja a királyt</translation>
+        <translation>A lépés után a király sakkban maradna</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="+225"/>
@@ -2554,7 +2554,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Green</source>
-        <translation>zöld</translation>
+        <translation>Zöld</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2564,7 +2564,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Blue</source>
-        <translation>kék</translation>
+        <translation>Kék</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2574,7 +2574,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Checkers</source>
-        <translation>Dáma</translation>
+        <translation>Kockás</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2597,32 +2597,32 @@ Eredmény: %3
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="-184"/>
         <source>Backgammon, 1 point</source>
-        <translation>Backgammon, 1 pont</translation>
+        <translation>Ostábla, 1 pont</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon, 3 points</source>
-        <translation>Backgammon, 3 pont</translation>
+        <translation>Ostábla, 3 pont</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon, 5 points</source>
-        <translation>Backgammon, 5 pont</translation>
+        <translation>Ostábla, 5 pont</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Backgammon, 7 points</source>
-        <translation>Backgammon, 7 pont</translation>
+        <translation>Ostábla, 7 pont</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 1 point</source>
-        <translation>Long Nardy, 1 pont</translation>
+        <translation>Hosszú nardi, 1 pont</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 3 points</source>
-        <translation>Long Nardy, 3 pont</translation>
+        <translation>Hosszú nardi, 3 pont</translation>
     </message>
 </context>
 <context>
@@ -2630,7 +2630,7 @@ Eredmény: %3
     <message>
         <location filename="../gui/RetroChessChatWidgetHolder.cpp" line="+93"/>
         <source>Invite to Chess</source>
-        <translation>Meghívás Sakkba</translation>
+        <translation>Meghívás sakkra</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -2646,12 +2646,12 @@ Eredmény: %3
         <location line="-307"/>
         <location line="+160"/>
         <source>%1 is currently busy and cannot accept a chess invitation.</source>
-        <translation>%1 jelenleg elfoglalt, és nem tud fogadni egy sakkmeghívást.</translation>
+        <translation>%1 most elfoglalt, és nem tud sakkmeghívást elfogadni.</translation>
     </message>
     <message>
         <location line="-142"/>
         <source>%1 inviting you to start Chess. Do you want to accept or decline the invitation?</source>
-        <translation>%1 meghívja Önt, hogy kezdjen sakkozni. Elfogadja vagy elutasítja a meghívást?</translation>
+        <translation>%1 meghív egy sakkjátszmára. Elfogadod vagy elutasítod a meghívást?</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2663,19 +2663,19 @@ Eredmény: %3
         <location line="+87"/>
         <source>%1 is inviting you to play chess. Do you want to accept?
 </source>
-        <translation>%1 sakkozni hív. El akarod fogadni?
+        <translation>%1 meghív egy sakkjátszmára. Elfogadod?
 </translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+1"/>
         <source>Accept chess invite</source>
-        <translation>Fogadja el a sakk meghívót</translation>
+        <translation>Sakkmeghívás elfogadása</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>RetroChess invitation is being prepared...</source>
-        <translation>RetroChess meghívó készül...</translation>
+        <translation>A RetroChess-meghívás előkészítése...</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2688,32 +2688,32 @@ Eredmény: %3
     <message>
         <location line="-104"/>
         <source>Chess invite could not be sent. Please wait for the connection and try again.</source>
-        <translation>A sakkmeghívót nem sikerült elküldeni. Kérjük, várja meg a csatlakozást, és próbálja újra.</translation>
+        <translation>A sakkmeghívást nem sikerült elküldeni. Várd meg a kapcsolatot, és próbáld újra.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Chess invite queued for %1 — will send when connection is ready.</source>
-        <translation>A sakkmeghívó sorban áll a következőre: %1 – elküldi, ha a kapcsolat készen áll.</translation>
+        <translation>A sakkmeghívás várólistán van (%1) — a kapcsolat létrejöttekor elküldjük.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Chess invite queued — connecting to contact, will send automatically...</source>
-        <translation>A sakkmeghívás sorban áll – csatlakozik a kapcsolattartóhoz, automatikusan elküldi...</translation>
+        <translation>A sakkmeghívás várólistán van — kapcsolódás az ismerőshöz, a küldés automatikus...</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You&apos;re now inviting %1 to play Chess</source>
-        <translation>Ön most meghívja %1 sakkot</translation>
+        <translation>Most hívod meg sakkozni: %1</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Connection to chess partner was lost. You can invite them again.</source>
-        <translation>Megszakadt a kapcsolat a sakkpartnerrel. Újra meghívhatod őket.</translation>
+        <translation>Megszakadt a kapcsolat a sakkpartnerrel. Újra meghívhatod.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>%1 left the chess game. The game has ended.</source>
-        <translation>%1 elhagyta a sakkjátszmát. A játék véget ért.</translation>
+        <translation>%1 kilépett a sakkjátszmából. A játszma véget ért.</translation>
     </message>
 </context>
 <context>
@@ -2721,7 +2721,7 @@ Eredmény: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.ui" line="+14"/>
         <source>RetroChess – Debug</source>
-        <translation>RetroChess – Debug</translation>
+        <translation>RetroChess – Hibakeresés</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -2731,17 +2731,17 @@ Eredmény: %3
     <message>
         <location line="+26"/>
         <source>Filter: name, tunnel, message, note…</source>
-        <translation>Szűrés: név, alagút, üzenet, megjegyzés…</translation>
+        <translation>Szűrő: név, alagút, üzenet, megjegyzés…</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Show only one area of RetroChess</source>
-        <translation>A RetroChess csak egy területét jelenítse meg</translation>
+        <translation>A RetroChess egyetlen területének megjelenítése</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Failed sends, dropped or ignored packets, timeouts, tunnels going down, desynchronizations</source>
-        <translation>Sikertelen küldések, eldobott vagy figyelmen kívül hagyott csomagok, időtúllépések, alagutak leállása, deszinkronizálások</translation>
+        <translation>Sikertelen küldések, eldobott vagy figyelmen kívül hagyott csomagok, időtúllépések, megszakadó alagutak, szinkronvesztések</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2751,7 +2751,7 @@ Eredmény: %3
     <message>
         <location line="+7"/>
         <source>Stop adding new lines; they are added when you uncheck it</source>
-        <translation>Hagyja abba az új sorok hozzáadását; a bejelölés törlésekor hozzáadódnak</translation>
+        <translation>Új sorok hozzáadásának szüneteltetése; a jelölés törlésekor kerülnek be</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2761,22 +2761,22 @@ Eredmény: %3
     <message>
         <location line="+20"/>
         <source>Copy the shown lines, e.g. to send them to a developer</source>
-        <translation>Másolja ki a látható sorokat, pl. hogy elküldje őket egy fejlesztőnek</translation>
+        <translation>A látható sorok másolása, például egy fejlesztőnek küldéshez</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy all</source>
-        <translation>Az összes másolása</translation>
+        <translation>Összes másolása</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forget all lines kept so far</source>
-        <translation>Felejtsd el az összes eddig megtartott sort</translation>
+        <translation>Az eddig megőrzött sorok elfelejtése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Clear</source>
-        <translation>Világos</translation>
+        <translation>Törlés</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -2786,7 +2786,7 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>What</source>
-        <translation>Mit</translation>
+        <translation>Mi</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2797,7 +2797,7 @@ Eredmény: %3
         <location line="+5"/>
         <location line="+78"/>
         <source>Peer</source>
-        <translation>Peer</translation>
+        <translation>Másik fél</translation>
     </message>
     <message>
         <location line="-73"/>
@@ -2814,7 +2814,7 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>Bytes</source>
-        <translation>Bájtok</translation>
+        <translation>Bájt</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2829,18 +2829,18 @@ Eredmény: %3
     <message>
         <location line="+21"/>
         <source>GXS tunnels used by RetroChess. &quot;RetroChess&quot; says what the tunnel is used for. &quot;Pending&quot; packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
-        <translation>A RetroChess által használt GXS alagutak. A &quot;RetroChess&quot; azt mondja, mire használják az alagutat. A „függőben lévő” csomagok elküldve, de a másik fél még nem igazolta vissza. A bájtok összege magában foglalja az alagútkezelést és az alagutat megosztó egyéb szolgáltatásokat.</translation>
+        <translation>A RetroChess által használt GXS-alagutak. A „RetroChess” oszlop mutatja, mire szolgál az alagút. A „Függőben” lévő csomagok elküldve, de a másik fél még nem nyugtázta őket. A bájtok összege az alagút kezelését és az azt használó többi szolgáltatást is tartalmazza.</translation>
     </message>
     <message>
         <location line="+33"/>
         <location line="+88"/>
         <source>Own identity</source>
-        <translation>Saját identitás</translation>
+        <translation>Saját személyazonosság</translation>
     </message>
     <message>
         <location line="-83"/>
         <source>Side</source>
-        <translation>oldal</translation>
+        <translation>Oldal</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2860,27 +2860,27 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>Bytes out</source>
-        <translation>Bájtok ki</translation>
+        <translation>Kimenő bájtok</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes in</source>
-        <translation>Bájtok be</translation>
+        <translation>Bejövő bájtok</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Contacts &amp;&amp; games</source>
-        <translation>Névjegyek és játékok</translation>
+        <translation>Ismerősök &amp;&amp; játékok</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Every chess contact and every identity RetroChess has a tunnel, game or invitation with. Presence is checked with a probe over the tunnel; after 7 probes in a row without answer the contact is dormant and checked rarely.</source>
-        <translation>Minden sakk kontaktus és minden identitás RetroChess rendelkezik egy alagúttal, játékkal vagy meghívóval. A jelenlétet egy szondával ellenőrzik az alagút felett; egymás után 7 szonda után válasz nélkül a kontaktus nyugalmi állapotban van és ritkán ellenőrzik.</translation>
+        <translation>Minden sakkismerős és minden személyazonosság, amellyel a RetroChessnek alagútja, játéka vagy meghívása van. A jelenlétet az alagúton át küldött lekérdezés ellenőrzi; 7 egymást követő megválaszolatlan lekérdezés után az ismerős alvó állapotú, és ritkán ellenőrizzük.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Contact</source>
-        <translation>Kapcsolatfelvétel</translation>
+        <translation>Ismerős</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2890,27 +2890,27 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>Failures</source>
-        <translation>Kudarcok</translation>
+        <translation>Hibák</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last seen</source>
-        <translation>Utoljára látott</translation>
+        <translation>Utoljára látva</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Next probe</source>
-        <translation>Következő szonda</translation>
+        <translation>Következő lekérdezés</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Reply due</source>
-        <translation>Válasz esedékes</translation>
+        <translation>Várt válasz</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Tunnel status</source>
-        <translation>Az alagút állapota</translation>
+        <translation>Alagút állapota</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2930,17 +2930,17 @@ Eredmény: %3
     <message>
         <location line="+136"/>
         <source>%1 packets in, %2 out, %3 problems</source>
-        <translation>%1 csomagok be, %2 ki, %3 problémák</translation>
+        <translation>%1 csomag be, %2 ki, %3 probléma</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>we opened it</source>
-        <translation>kinyitottuk</translation>
+        <translation>mi nyitottuk meg</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>opened by the peer</source>
-        <translation>megnyitotta a társ</translation>
+        <translation>a másik fél nyitotta meg</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2951,12 +2951,12 @@ Eredmény: %3
     <message>
         <location line="+6"/>
         <source>no GXS tunnels used by RetroChess or Backgammon</source>
-        <translation>a RetroChess vagy a Backgammon nem használ GXS alagutakat</translation>
+        <translation>a RetroChess és az Ostábla nem használ GXS-alagutat</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>tunnel statistics are unavailable</source>
-        <translation>az alagútstatisztikák nem érhetők el</translation>
+        <translation>az alagútstatisztika nem érhető el</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -2966,7 +2966,7 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>, waiting for the peer to dial</source>
-        <translation>, várja, hogy a társ tárcsázzon</translation>
+        <translation>, várakozás a másik fél kapcsolódására</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2976,40 +2976,40 @@ Eredmény: %3
     <message>
         <location line="+0"/>
         <source>%1 ago</source>
-        <translation>%1 ezelőtt</translation>
+        <translation>%1 telt el azóta</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>in %1</source>
-        <translation>%1</translation>
+        <translation>%1 múlva</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>now / running</source>
-        <translation>most / fut</translation>
+        <translation>most / folyamatban</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>not a contact</source>
-        <translation>nem kapcsolattartó</translation>
+        <translation>nem ismerős</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>gone</source>
-        <translation>elment</translation>
+        <translation>megszűnt</translation>
     </message>
     <message numerus="yes">
         <location line="+4"/>
         <source>, %n not acknowledged</source>
         <translation>
-            <numerusform>, %n nincs nyugtázva</numerusform>
+            <numerusform>, %n nyugtázatlan</numerusform>
         </translation>
     </message>
     <message>
         <location line="+12"/>
         <source>no chess contacts, games or invitations, no Backgammon matches</source>
-        <translation>nincsenek sakkkapcsolatok, játékok vagy meghívók, nincsenek backgammon meccsek</translation>
+        <translation>nincsenek sakkismerősök, játszmák vagy meghívások, nincsenek ostáblamérkőzések</translation>
     </message>
 </context>
 <context>
@@ -3019,7 +3019,7 @@ Eredmény: %3
         <location line="+21"/>
         <location line="+3"/>
         <source>Rating</source>
-        <translation>Értékelés</translation>
+        <translation>Értékszám</translation>
     </message>
     <message>
         <location line="-23"/>
@@ -3049,12 +3049,12 @@ Eredmény: %3
         <location line="-21"/>
         <location line="+21"/>
         <source>Games</source>
-        <translation>Játékok</translation>
+        <translation>Játszmák</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>ID:</source>
-        <translation>ID:</translation>
+        <translation>Azonosító:</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -3076,19 +3076,19 @@ Eredmény: %3
     <message>
         <location line="+0"/>
         <source>Matches</source>
-        <translation>Gyufa</translation>
+        <translation>Mérkőzések</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>W</source>
-        <translation>W</translation>
+        <translation>Gy</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>L</source>
-        <translation>L</translation>
+        <translation>V</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -3100,7 +3100,7 @@ Eredmény: %3
         <location line="-3"/>
         <location line="+3"/>
         <source>Last played</source>
-        <translation>Utoljára játszott</translation>
+        <translation>Utolsó játék</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -3110,27 +3110,27 @@ Eredmény: %3
     <message>
         <location line="+63"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Személyazonosító név: %1&lt;br/&gt;Azonosító azonosító: %2</translation>
+        <translation>Személyazonosság neve: %1&lt;br/&gt;Személyazonosság azonosítója: %2</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>FIBS rating: %1 (%2, %3 matches)</source>
-        <translation>FIBS besorolás: %1 (%2, %3 találat)</translation>
+        <translation>FIBS-értékszám: %1 (%2, %3 mérkőzés)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Experience: %1 points of rated matches (below 400 the rating moves faster)</source>
-        <translation>Tapasztalat: %1 pont az értékelt meccsekből (400 alatt az értékelés gyorsabban halad)</translation>
+        <translation>Tapasztalat: %1 pont értékelt mérkőzésekből (400 alatt gyorsabban változik az értékszám)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Értékelés: %1 (%2, %3 játékok)</translation>
+        <translation>Értékszám: %1 (%2, %3 játszma)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Értékelési eltérés: %1 (alacsonyabb, megbízhatóbb)</translation>
+        <translation>Az értékszám szórása: %1 (az alacsonyabb megbízhatóbb)</translation>
     </message>
 </context>
 <context>
@@ -3151,13 +3151,13 @@ Eredmény: %3
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="-287"/>
         <source>RetroChess Settings</source>
-        <translation>RetroChess beállítások</translation>
+        <translation>RetroChess beállításai</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+14"/>
         <source>General</source>
-        <translation>tábornok</translation>
+        <translation>Általános</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -3169,13 +3169,13 @@ Eredmény: %3
         <location line="-91"/>
         <location line="+141"/>
         <source>Boards</source>
-        <translation>Deszkák</translation>
+        <translation>Táblák</translation>
     </message>
     <message>
         <location line="-140"/>
         <location line="+312"/>
         <source>Pieces</source>
-        <translation>Darabok</translation>
+        <translation>Bábuk</translation>
     </message>
     <message>
         <location line="-311"/>
@@ -3186,12 +3186,12 @@ Eredmény: %3
     <message>
         <location line="-225"/>
         <source>Date Format</source>
-        <translation>Dátum formátum</translation>
+        <translation>Dátumformátum</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>System Default</source>
-        <translation>Rendszer alapértelmezett</translation>
+        <translation>Rendszer alapértelmezése</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3206,12 +3206,12 @@ Eredmény: %3
     <message>
         <location line="+11"/>
         <source>Always Promote to Queen</source>
-        <translation>Mindig előléptesse a királynővé</translation>
+        <translation>Átváltozás mindig vezérré</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Confirm Resign or Draw</source>
-        <translation>Erősítse meg a lemondást vagy a döntetlent</translation>
+        <translation>Megerősítés feladás vagy döntetlen előtt</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3221,97 +3221,97 @@ Eredmény: %3
     <message>
         <location line="+2"/>
         <source>Log tunnel activity</source>
-        <translation>Az alagút tevékenységének naplózása</translation>
+        <translation>Alagutak tevékenységének naplózása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes every tunnel request, status change, close and packet sent/received by RetroChess to retrochess_tunnels.log in your RetroShare profile folder, plus a tunnel overview every minute.</source>
-        <translation>Minden alagútkérést, állapotváltozást, bezárást és a RetroChess által küldött/fogadott csomagot ír a retrochess_tunnels.log címre a RetroShare profilmappájában, valamint percenként egy alagút áttekintést.</translation>
+        <translation>A RetroChess minden alagútkérését, állapotváltozását, lezárását és küldött/fogadott csomagját a RetroShare-profilmappádban lévő retrochess_tunnels.log fájlba írja, percenként egy alagút-áttekintéssel együtt.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Log chess activity</source>
-        <translation>Napló sakk tevékenység</translation>
+        <translation>Sakktevékenység naplózása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes leaderboard results and sync, invitations and toasters, games and moves, spectators, and leaderboard file load/save to retrochess_activity.log in your RetroShare profile folder.</source>
-        <translation>Írja a ranglista eredményeit és szinkronizálását, meghívókat és kenyérpirítókat, játékokat és mozgásokat, nézőket, valamint a ranglista fájl betöltését/mentését a retrochess_activity.logba a RetroShare profilmappájába.</translation>
+        <translation>A ranglista eredményeit és szinkronizálását, a meghívásokat és értesítéseket, a játszmákat és lépéseket, a nézőket, valamint a ranglistafájl betöltését és mentését a RetroShare-profilmappádban lévő retrochess_activity.log fájlba írja.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Debug window…</source>
-        <translation>Hibakeresési ablak…</translation>
+        <translation>Hibakereső ablak…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Live traffic (works without the log files), tunnels, and chess contacts with their presence state, games and invitations.</source>
-        <translation>Élő forgalom (naplófájlok nélkül működik), alagutak és sakkkapcsolatok jelenléti állapotukkal, játékok és meghívók.</translation>
+        <translation>Élő forgalom (naplófájlok nélkül is működik), alagutak, valamint a sakkismerősök jelenléte, játszmái és meghívásai.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Enable the identities that can receive game requests. Choose the identity used for new connections.</source>
-        <translation>Engedélyezze azokat az identitásokat, amelyek fogadhatnak játékkérelmeket. Válassza ki az új kapcsolatokhoz használt identitást.</translation>
+        <translation>Engedélyezd azokat a személyazonosságokat, amelyek játékkérést fogadhatnak. Válaszd ki az új kapcsolatokhoz használt személyazonosságot.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Preferred playing identity:</source>
-        <translation>Előnyben részesített játékazonosító:</translation>
+        <translation>Előnyben részesített személyazonosság:</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Choose a board theme.</source>
-        <translation>Válasszon egy tábla témát.</translation>
+        <translation>Válassz táblatémát.</translation>
     </message>
     <message>
         <location line="+103"/>
         <source>Choose which RetroChess events are allowed to play a sound. Preview buttons play a sample.</source>
-        <translation>Válassza ki, hogy mely RetroChess események játszhatnak hangot. Az előnézeti gombok egy mintát játszanak le.</translation>
+        <translation>Válaszd ki, mely RetroChess-események játszhatnak le hangot. Az előnézeti gombok egy mintát játszanak le.</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Piece move</source>
-        <translation>Darabmozgás</translation>
+        <translation>Lépés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a normal chess move</source>
-        <translation>Normál sakklépés után</translation>
+        <translation>Egy szokásos sakklépés után</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Piece capture</source>
-        <translation>Darab rögzítés</translation>
+        <translation>Ütés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a piece is captured</source>
-        <translation>Egy darab elfogása után</translation>
+        <translation>Egy bábu leütése után</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Game result</source>
-        <translation>A játék eredménye</translation>
+        <translation>A játszma eredménye</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When a game ends with a win, draw, or defeat</source>
-        <translation>Amikor egy játék győzelemmel, döntetlennel vagy vereséggel végződik</translation>
+        <translation>Amikor egy játszma győzelemmel, döntetlennel vagy vereséggel végződik</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Chess invitation</source>
-        <translation>Sakk meghívó</translation>
+        <translation>Sakkmeghívás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When an invitation toaster is received</source>
-        <translation>Amikor egy meghívó kenyérpirító érkezik</translation>
+        <translation>Amikor meghívásról szóló értesítés érkezik</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose a piece theme. Classic is the default.</source>
-        <translation>Válasszon egy darab témát. A klasszikus az alapértelmezett.</translation>
+        <translation>Válassz bábutémát. A klasszikus az alapértelmezett.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -3324,7 +3324,7 @@ Eredmény: %3
     <message>
         <location filename="../gui/toaster/RetroChessToasterNotify.cpp" line="+78"/>
         <source>Chess invitations</source>
-        <translation>Sakk meghívók</translation>
+        <translation>Sakkmeghívások</translation>
     </message>
 </context>
 <context>
@@ -3342,7 +3342,7 @@ Eredmény: %3
     <message>
         <location line="+13"/>
         <source>Black:</source>
-        <translation>Fekete:</translation>
+        <translation>Sötét:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3352,17 +3352,17 @@ Eredmény: %3
     <message>
         <location line="+7"/>
         <source>Player1</source>
-        <translation>Játékos 1</translation>
+        <translation>Player1</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>StatusBar</source>
-        <translation>Állapotsor</translation>
+        <translation>StatusBar</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>White:</source>
-        <translation>Fehér:</translation>
+        <translation>Világos:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3372,7 +3372,7 @@ Eredmény: %3
     <message>
         <location line="+7"/>
         <source>Player2</source>
-        <translation>Játékos2</translation>
+        <translation>Player2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3382,27 +3382,27 @@ Eredmény: %3
     <message>
         <location line="+69"/>
         <source>Moves:</source>
-        <translation>Mozgás:</translation>
+        <translation>Lépések:</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+327"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
-        <translation>Megtekintés: %1 (fehér) vs %2 (fekete) [Néző mód]</translation>
+        <translation>Nézed: %1 (Világos) – %2 (Sötét) [Néző mód]</translation>
     </message>
     <message>
         <location line="+183"/>
         <source>White</source>
-        <translation>fehér</translation>
+        <translation>Világos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Fekete</translation>
+        <translation>Sötét</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Initial position</source>
-        <translation>Kezdeti pozíció</translation>
+        <translation>Kezdőállás</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3417,23 +3417,23 @@ Eredmény: %3
     <message>
         <location line="+1"/>
         <source>Latest position</source>
-        <translation>Legújabb pozíció</translation>
+        <translation>Legutóbbi állás</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Pieces captured by opponent</source>
-        <translation>Az ellenfél által elfogott darabok</translation>
+        <translation>Az ellenfél által leütött bábuk</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pieces captured by you</source>
-        <translation>Az általad megörökített darabok</translation>
+        <translation>Az általad leütött bábuk</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+1"/>
         <source>RetroChess settings</source>
-        <translation>RetroChess beállítások</translation>
+        <translation>RetroChess beállításai</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -3448,13 +3448,13 @@ Eredmény: %3
         <location line="+52"/>
         <location line="+56"/>
         <source>Draw</source>
-        <translation>Rajzolj</translation>
+        <translation>Döntetlen</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1994"/>
         <location line="+66"/>
         <source>Resign</source>
-        <translation>Lemondás</translation>
+        <translation>Feladás</translation>
     </message>
     <message>
         <location line="-63"/>
@@ -3467,27 +3467,27 @@ Eredmény: %3
         <location line="+37"/>
         <location line="+3406"/>
         <source>Abort game</source>
-        <translation>A játék megszakítása</translation>
+        <translation>Játszma megszakítása</translation>
     </message>
     <message>
         <location line="-3442"/>
         <source>Offer a draw or claim a rule-based draw</source>
-        <translation>Ajánljon fel döntetlent, vagy igényeljen szabályalapú sorsolást</translation>
+        <translation>Döntetlen felajánlása vagy szabály szerinti döntetlen igénylése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resign the game</source>
-        <translation>Mondja le a játékot</translation>
+        <translation>A játszma feladása</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Flip Board</source>
-        <translation>Flip Board</translation>
+        <translation>Tábla megfordítása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Flip board view</source>
-        <translation>Flip tábla nézet</translation>
+        <translation>A tábla nézetének megfordítása</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3499,92 +3499,92 @@ Eredmény: %3
         <location line="-290"/>
         <location line="+274"/>
         <source>Your opponent is not responding. You can claim the win or keep waiting.</source>
-        <translation>Az ellenfeled nem válaszol. Igényelheted a győzelmet, vagy várhatsz tovább.</translation>
+        <translation>Az ellenfél nem válaszol. Igényelheted a győzelmet, vagy várhatsz tovább.</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>Abort this game?</source>
-        <translation>Megszakítja ezt a játékot?</translation>
+        <translation>Megszakítod ezt a játszmát?</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+3404"/>
         <source>You can only abort until both players have moved. Use Resign instead.</source>
-        <translation>Megszakítani csak addig lehet, amíg mindkét játékos nem lépett. Helyette add fel a játszmát.</translation>
+        <translation>Megszakítani csak addig lehet, amíg mindkét játékos nem lépett. Használd helyette a Feladás gombot.</translation>
     </message>
     <message>
         <location line="-3396"/>
         <source>Are you sure you want to resign?</source>
-        <translation>Biztos, hogy fel akarsz mondani?</translation>
+        <translation>Biztosan feladod?</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Are you sure you want to offer a draw?</source>
-        <translation>Biztos, hogy döntetlent akarsz ajánlani?</translation>
+        <translation>Biztosan döntetlent ajánlasz?</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Draw offer sent</source>
-        <translation>Sorsolási ajánlat elküldve</translation>
+        <translation>Döntetlenajánlat elküldve</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-221"/>
         <source>Game window closed before completion</source>
-        <translation>A játék ablaka a befejezés előtt bezárult</translation>
+        <translation>A játékablakot a játszma vége előtt bezárták</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+480"/>
         <source>White: %1 — Black: %2</source>
-        <translation>Fehér: %1 – Fekete: %2</translation>
+        <translation>Világos: %1 — Sötét: %2</translation>
     </message>
     <message>
         <location line="+922"/>
         <source>Pawn promotion</source>
-        <translation>Zálog promóció</translation>
+        <translation>Gyalogátváltozás</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Promote pawn to:</source>
-        <translation>A gyalog előléptetése a következőkre:</translation>
+        <translation>A gyalog átváltozik erre:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Queen</source>
-        <translation>királynő</translation>
+        <translation>Vezér</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rook</source>
-        <translation>Rook</translation>
+        <translation>Bástya</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bishop</source>
-        <translation>püspök</translation>
+        <translation>Futó</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Knight</source>
-        <translation>Lovag</translation>
+        <translation>Huszár</translation>
     </message>
     <message>
         <location line="+364"/>
         <location line="+16"/>
         <location line="+36"/>
         <source>Game over</source>
-        <translation>A játéknak vége</translation>
+        <translation>A játék véget ért</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+52"/>
         <location line="+622"/>
         <source>The game ended in a draw.</source>
-        <translation>A meccs döntetlennel zárult.</translation>
+        <translation>A játszma döntetlennel végződött.</translation>
     </message>
     <message>
         <location line="-674"/>
         <source>The game is over.</source>
-        <translation>A játéknak vége.</translation>
+        <translation>A játszma véget ért.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3594,7 +3594,7 @@ Eredmény: %3
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-6"/>
         <source>Resignation</source>
-        <translation>Lemondás</translation>
+        <translation>Feladás</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1677"/>
@@ -3614,27 +3614,27 @@ Eredmény: %3
     <message>
         <location line="+1608"/>
         <source>You won!</source>
-        <translation>Te nyertél!</translation>
+        <translation>Nyertél!</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You lost</source>
-        <translation>Te vesztettél</translation>
+        <translation>Vesztettél</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Congratulations — the game is over.</source>
-        <translation>Gratulálunk - a játéknak vége.</translation>
+        <translation>Gratulálunk — a játszma véget ért.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The game is over. Ready for another one?</source>
-        <translation>A játéknak vége. Készen állsz egy másikra?</translation>
+        <translation>A játszma véget ért. Jöhet még egy?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Chess lobby</source>
-        <translation>Sakk előcsarnok</translation>
+        <translation>Sakk-előcsarnok</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3645,29 +3645,29 @@ Eredmény: %3
         <location line="+37"/>
         <location line="+3"/>
         <source>%1 won the game %2</source>
-        <translation>%1 megnyerte a játékot %2</translation>
+        <translation>%1 megnyerte a játszmát %2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw: %1</source>
-        <translation>Sorsolás: %1</translation>
+        <translation>Döntetlen: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+617"/>
         <location line="+561"/>
         <source>Game ended</source>
-        <translation>A játék véget ért</translation>
+        <translation>A játszma véget ért</translation>
     </message>
     <message>
         <location line="-1030"/>
         <source>Interrupted game restored</source>
-        <translation>A megszakított játék helyreállt</translation>
+        <translation>A megszakadt játszma visszaállítva</translation>
     </message>
     <message>
         <location line="+211"/>
         <source>Pieces captured by opponent (%1 %2)</source>
-        <translation>Az ellenfél által elkapott darabok (%1 %2)</translation>
+        <translation>Az ellenfél által leütött bábuk (%1 %2)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3679,62 +3679,62 @@ Eredmény: %3
         <location line="-13"/>
         <location line="+13"/>
         <source>points</source>
-        <translation>pontokat</translation>
+        <translation>pont</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>Pieces captured by you (%1 %2)</source>
-        <translation>Ön által rögzített darabok (%1 %2)</translation>
+        <translation>Az általad leütött bábuk (%1 %2)</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Patthelyzetből eredő döntetlen akkor következik be, amikor annak a játékosnak, akinek a köre van, nincs szabályos lépése, de a királya nincs sakkban.</translation>
+        <translation>Patt miatti döntetlen akkor van, ha a lépésre következő játékosnak nincs szabályos lépése, de a királya nem áll sakkban.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>Patthelyzet (½)</translation>
+        <translation>Patt (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Ismétléses döntetlen akkor következik be, amikor ugyanaz a pozíció háromszor jelenik meg a játékban, ugyanazzal a játékossal, akivel és ugyanazokkal a lehetséges lépésekkel.</translation>
+        <translation>Ismétlés miatti döntetlen akkor van, ha ugyanaz az állás háromszor fordul elő a játszmában, ugyanazzal a lépésre következő játékossal és ugyanazokkal a lehetséges lépésekkel.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Rajzolj ismétléssel (½)</translation>
+        <translation>Döntetlen ismétléssel (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Az 50 lépéses szabály alapján döntetlen akkor történik, ha az utolsó 50 lépésben nem történt elfogás, és egyetlen gyalog sem került elmozdulásra.</translation>
+        <translation>Az 50 lépéses szabály szerinti döntetlen akkor van, ha az utolsó 50 lépésben nem volt ütés és gyaloglépés.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Döntetlen 50 lépéses szabály (½)</translation>
+        <translation>Döntetlen az 50 lépéses szabállyal (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Döntetlen akkor történik, ha egyik játékosnak sincs elegendő anyaga az ellenfél királyának sakkmattázásához.</translation>
+        <translation>Döntetlen akkor van, ha egyik játékosnak sincs elég bábuja az ellenfél királyának mattolásához.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Rajzolj elégtelen anyag alapján (½)</translation>
+        <translation>Döntetlen kevés bábu miatt (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>A döntetlen a két játékos közös megegyezésével állapodott meg.</translation>
+        <translation>Döntetlen a két játékos közös megegyezésével.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Sorsolás megegyezés szerint (½)</translation>
+        <translation>Döntetlen megegyezéssel (½)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3751,23 +3751,23 @@ Eredmény: %3
     <message>
         <location line="-761"/>
         <source>Checkmate</source>
-        <translation>Sakkmatt</translation>
+        <translation>Sakk-matt</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Resigned</source>
-        <translation>Lemondott</translation>
+        <translation>Feladta</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+632"/>
         <source>Time out</source>
-        <translation>Időtúllépés</translation>
+        <translation>Lejárt az idő</translation>
     </message>
     <message>
         <location line="-625"/>
         <source>Abandoned</source>
-        <translation>Elhagyott</translation>
+        <translation>Kilépett</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3782,27 +3782,27 @@ Eredmény: %3
     <message>
         <location line="+5"/>
         <source>Invalid board or side-to-move field.</source>
-        <translation>Érvénytelen tábla vagy oldalról mozgatható mező.</translation>
+        <translation>A tábla vagy a lépésre következő fél adata érvénytelen.</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Every FEN rank must contain eight squares.</source>
-        <translation>Minden FEN rangnak nyolc mezőt kell tartalmaznia.</translation>
+        <translation>Minden FEN-sornak nyolc táblamezőt kell tartalmaznia.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain exactly one king of each color.</source>
-        <translation>A FEN-nek minden színből pontosan egy királyt kell tartalmaznia.</translation>
+        <translation>A FEN-nek mindkét színből pontosan egy királyt kell tartalmaznia.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters.</source>
-        <translation>Érvénytelen FEN mozgásszámlálók.</translation>
+        <translation>Érvénytelen FEN-lépésszámlálók.</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Invalid FEN en-passant square.</source>
-        <translation>Érvénytelen FEN en-passant négyzet.</translation>
+        <translation>Érvénytelen en passant mező a FEN-ben.</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -3812,12 +3812,12 @@ Eredmény: %3
     <message>
         <location line="+2"/>
         <source>Boards are out of sync — game paused</source>
-        <translation>A táblák nincsenek szinkronban – a játék szünetel</translation>
+        <translation>A táblák nincsenek szinkronban — a játszma szünetel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chess synchronization error</source>
-        <translation>Sakk szinkronizálási hiba</translation>
+        <translation>Sakkszinkronizálási hiba</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3826,133 +3826,133 @@ Eredmény: %3
 %1
 
 Open Debug to save the report.</source>
-        <translation>A táblák nincsenek szinkronban, és a játék szünetel.
+        <translation>A táblák nincsenek szinkronban, ezért a játszma szünetel.
 
 %1
 
-Nyissa meg a Debug programot a jelentés mentéséhez.</translation>
+A jelentés mentéséhez nyisd meg a Hibakeresést.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
-        <translation>Megszakadt a kapcsolat az ellenféllel. A lépését a rendszer újraküldi, amikor visszatér.</translation>
+        <translation>Megszakadt a kapcsolat az ellenféllel. A lépésedet újra elküldjük, ha helyreáll.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
-        <translation>Nem sikerült elérni az ellenfelet. Az utolsó lépés nem történt meg.</translation>
+        <translation>Az ellenfél nem érhető el. Az utolsó lépés nem lett kézbesítve.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Connection to your opponent is back.</source>
-        <translation>Visszaállt a kapcsolat az ellenféllel.</translation>
+        <translation>Helyreállt a kapcsolat az ellenféllel.</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Malformed move packet</source>
-        <translation>Rosszul formázott mozgatási csomag</translation>
+        <translation>Hibás lépéscsomag</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Expected move sequence %1 but received %2</source>
-        <translation>A várt mozgássorozat %1, de érkezett: %2</translation>
+        <translation>A várt lépés sorszáma %1, de %2 érkezett</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Move packet contains an invalid square</source>
-        <translation>Az áthelyezési csomag érvénytelen négyzetet tartalmaz</translation>
+        <translation>A lépéscsomag érvénytelen mezőt tartalmaz</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Received move %1%2 for the wrong piece or turn</source>
-        <translation>Kapott lépés %1%2 rossz figuráért vagy körért</translation>
+        <translation>A kapott %1%2 lépés rossz bábuhoz vagy körhöz tartozik</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Received move %1 is rejected by ChessPosition: %2</source>
-        <translation>A fogadott lépést %1 a ChessPosition elutasította: %2</translation>
+        <translation>A kapott %1 lépést a ChessPosition elutasította: %2</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Received move %1%2 is illegal in the local position</source>
-        <translation>A fogadott lépés %1%2 illegális a helyi pozícióban</translation>
+        <translation>A kapott %1%2 lépés a helyi állásban szabálytalan</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>ChessPosition could not synchronize: %1</source>
-        <translation>A ChessPosition nem szinkronizálható: %1</translation>
+        <translation>A ChessPosition nem tudott szinkronizálni: %1</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Position hash differs after move %1: local %2, remote %3</source>
-        <translation>A pozíciókivonat eltér az áthelyezés után %1: helyi %2, távoli %3</translation>
+        <translation>Az állás ellenőrzőösszege eltér a(z) %1. lépés után: helyi %2, távoli %3</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+12"/>
         <source>Draw by threefold repetition</source>
-        <translation>Rajzolj háromszoros ismétléssel</translation>
+        <translation>Döntetlen háromszori ismétléssel</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 50-move rule</source>
-        <translation>Rajzolj az 50 lépéses szabály szerint</translation>
+        <translation>Döntetlen az 50 lépéses szabállyal</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+62"/>
         <source>Draw offered by a player</source>
-        <translation>Egy játékos által felajánlott sorsolás</translation>
+        <translation>Egy játékos döntetlent ajánlott</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Draw offer</source>
-        <translation>Sorsolás ajánlatot</translation>
+        <translation>Döntetlenajánlat</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent offers a draw. Accept?</source>
-        <translation>Ellenfeled döntetlent ajánl. Elfogadni?</translation>
+        <translation>Az ellenfél döntetlent ajánl. Elfogadod?</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Draw offer declined</source>
-        <translation>A sorsolási ajánlat elutasítva</translation>
+        <translation>A döntetlenajánlatot elutasították</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Rematch request declined</source>
-        <translation>A visszavágó kérelmet elutasították</translation>
+        <translation>A visszavágót elutasították</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-9"/>
         <location filename="../gui/chess.cpp" line="+10"/>
         <location line="+12"/>
         <source>Game aborted</source>
-        <translation>A játék megszakadt</translation>
+        <translation>A játszma megszakítva</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+0"/>
         <source>Opponent aborted the game</source>
-        <translation>Az ellenfél megszakította a játékot</translation>
+        <translation>Az ellenfél megszakította a játszmát</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-1"/>
         <source>Opponent aborted</source>
-        <translation>Az ellenfél félbeszakadt</translation>
+        <translation>Az ellenfél megszakította</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+29"/>
         <source>Player resigned</source>
-        <translation>A játékos lemondott</translation>
+        <translation>A játékos feladta</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+13"/>
         <source>Draw agreed</source>
-        <translation>Draw egyetértett</translation>
+        <translation>Megegyezés döntetlenben</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>on time</source>
-        <translation>időben</translation>
+        <translation>időtúllépéssel</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3977,44 +3977,44 @@ Nyissa meg a Debug programot a jelentés mentéséhez.</translation>
     <message>
         <location line="+7"/>
         <source>Draw by dead position</source>
-        <translation>Rajzolj holt pozíció szerint</translation>
+        <translation>Döntetlen holt állás miatt</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Draw by fivefold repetition</source>
-        <translation>Rajzolj ötszörös ismétléssel</translation>
+        <translation>Döntetlen ötszöri ismétléssel</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 75-move rule</source>
-        <translation>Rajzolj a 75 lépéses szabály szerint</translation>
+        <translation>Döntetlen a 75 lépéses szabállyal</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+132"/>
         <location line="+3"/>
         <source>Check</source>
-        <translation>Ellenőrizze</translation>
+        <translation>Sakk</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-4"/>
         <source>Draw by stalemate</source>
-        <translation>Döntetlen patthelyzet szerint</translation>
+        <translation>Döntetlen pattal</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+15"/>
         <location line="+1"/>
         <source>Win</source>
-        <translation>Nyerj</translation>
+        <translation>Győzelem</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-12"/>
         <source>by checkmate</source>
-        <translation>sakkmatt által</translation>
+        <translation>mattal</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opponent left the game</source>
-        <translation>Az ellenfél elhagyta a meccset</translation>
+        <translation>Az ellenfél kilépett a játszmából</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+25"/>
@@ -4024,22 +4024,22 @@ Nyissa meg a Debug programot a jelentés mentéséhez.</translation>
     <message>
         <location line="+7"/>
         <source> has left</source>
-        <translation> távozott</translation>
+        <translation> kilépett</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Opponent&apos;s turn</source>
-        <translation>Az ellenfél sora</translation>
+        <translation>Az ellenfél következik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your turn</source>
-        <translation>Ön a sor</translation>
+        <translation>Te következel</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Waiting for opponent</source>
-        <translation>Várja az ellenfelet</translation>
+        <translation>Várakozás ellenfélre</translation>
     </message>
 </context>
 </TS>

@@ -1,5 +1,8 @@
 <RCC>
   <qresource prefix="/lang">
+    <file>RetroChess_af.qm</file>
+    <file>RetroChess_ar.qm</file>
+    <file>RetroChess_bg.qm</file>
     <file>RetroChess_ca_ES.qm</file>
     <file>RetroChess_cs.qm</file>
     <file>RetroChess_da.qm</file>
@@ -7,17 +10,30 @@
     <file>RetroChess_el.qm</file>
     <file>RetroChess_en.qm</file>
     <file>RetroChess_es.qm</file>
+    <file>RetroChess_et.qm</file>
     <file>RetroChess_fi.qm</file>
     <file>RetroChess_fr.qm</file>
+    <file>RetroChess_ga.qm</file>
+    <file>RetroChess_hr.qm</file>
     <file>RetroChess_hu.qm</file>
     <file>RetroChess_it.qm</file>
     <file>RetroChess_ja_JP.qm</file>
     <file>RetroChess_ko.qm</file>
+    <file>RetroChess_lt.qm</file>
+    <file>RetroChess_lv.qm</file>
+    <file>RetroChess_mt.qm</file>
+    <file>RetroChess_nb.qm</file>
     <file>RetroChess_nl.qm</file>
     <file>RetroChess_pl.qm</file>
+    <file>RetroChess_pt.qm</file>
+    <file>RetroChess_ro.qm</file>
     <file>RetroChess_ru.qm</file>
+    <file>RetroChess_sk.qm</file>
+    <file>RetroChess_sl.qm</file>
+    <file>RetroChess_sr.qm</file>
     <file>RetroChess_sv.qm</file>
     <file>RetroChess_tr.qm</file>
     <file>RetroChess_zh_CN.qm</file>
+    <file>RetroChess_zh_TW.qm</file>
   </qresource>
 </RCC>

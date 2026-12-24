@@ -2282,7 +2282,7 @@ Resultado: %3
     <message>
         <location line="+4"/>
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
-        <translation>&lt;br/&gt;  *Colaboradores:  Chozabu,Texas-C&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;  *Colaboradores:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>

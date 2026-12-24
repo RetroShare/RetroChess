@@ -179,6 +179,9 @@ RESOURCES += lang/RetroChess_lang.qrc
 # sources, "lrelease RetroChess.pro" compiles them into the .qm files that
 # lang/RetroChess_lang.qrc builds into the plugin (as in FeedReader).
 TRANSLATIONS += \
+			lang/RetroChess_af.ts \
+			lang/RetroChess_ar.ts \
+			lang/RetroChess_bg.ts \
 			lang/RetroChess_ca_ES.ts \
 			lang/RetroChess_cs.ts \
 			lang/RetroChess_da.ts \
@@ -186,18 +189,31 @@ TRANSLATIONS += \
 			lang/RetroChess_el.ts \
 			lang/RetroChess_en.ts \
 			lang/RetroChess_es.ts \
+			lang/RetroChess_et.ts \
 			lang/RetroChess_fi.ts \
 			lang/RetroChess_fr.ts \
+			lang/RetroChess_ga.ts \
+			lang/RetroChess_hr.ts \
 			lang/RetroChess_hu.ts \
 			lang/RetroChess_it.ts \
 			lang/RetroChess_ja_JP.ts \
 			lang/RetroChess_ko.ts \
+			lang/RetroChess_lt.ts \
+			lang/RetroChess_lv.ts \
+			lang/RetroChess_mt.ts \
+			lang/RetroChess_nb.ts \
 			lang/RetroChess_nl.ts \
 			lang/RetroChess_pl.ts \
+			lang/RetroChess_pt.ts \
+			lang/RetroChess_ro.ts \
 			lang/RetroChess_ru.ts \
+			lang/RetroChess_sk.ts \
+			lang/RetroChess_sl.ts \
+			lang/RetroChess_sr.ts \
 			lang/RetroChess_sv.ts \
 			lang/RetroChess_tr.ts \
-			lang/RetroChess_zh_CN.ts
+			lang/RetroChess_zh_CN.ts \
+			lang/RetroChess_zh_TW.ts
 
 # Backgammon (backgammon/) includes "core/...", "gui/..." and "services/..."
 # relative to its own folder, as in the standalone plugin, and needs C++17.

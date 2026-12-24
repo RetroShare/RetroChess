@@ -14,62 +14,62 @@
         <location line="+82"/>
         <location line="+79"/>
         <source>Checker colour</source>
-        <translation>Χρώμα πούλι</translation>
+        <translation>Χρώμα πουλιών</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Accept: the game goes on at twice the stakes and the cube is yours</source>
-        <translation>Αποδοχή: το παιχνίδι συνεχίζεται με διπλάσια πονταρίσματα και ο κύβος είναι δικός σας</translation>
+        <translation>Αποδοχή: το παιχνίδι συνεχίζεται με διπλάσιο στοίχημα και ο κύβος γίνεται δικός σας</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Take</source>
-        <translation>Πάρτε</translation>
+        <translation>Αποδοχή</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Refuse: you lose this game at the current cube value</source>
-        <translation>Άρνηση: χάνετε αυτό το παιχνίδι στην τρέχουσα τιμή κύβου</translation>
+        <translation>Άρνηση: χάνετε αυτό το παιχνίδι με την τρέχουσα αξία του κύβου</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Drop</source>
-        <translation>Πτώση</translation>
+        <translation>Παραίτηση</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Points in this match</source>
-        <translation>Πόντοι σε αυτό το ματς</translation>
+        <translation>Πόντοι σε αυτόν τον αγώνα</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Connecting to opponent…</source>
-        <translation>Σύνδεση με αντίπαλο…</translation>
+        <translation>Σύνδεση με τον αντίπαλο…</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Game log</source>
-        <translation>ημερολόγιο παιχνιδιών</translation>
+        <translation>Αρχείο καταγραφής παιχνιδιού</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Offer to double the stakes before you roll. Your opponent takes (the cube becomes theirs) or drops (and loses the game at the current value).</source>
-        <translation>Προσφέρετε να διπλασιάσετε τα πονταρίσματα πριν ρίξετε. Ο αντίπαλός σας παίρνει (ο κύβος γίνεται δικός του) ή πέφτει (και χάνει το παιχνίδι στην τρέχουσα τιμή).</translation>
+        <translation>Προτείνετε διπλασιασμό του στοιχήματος πριν ρίξετε. Ο αντίπαλος αποδέχεται (ο κύβος γίνεται δικός του) ή παραιτείται (και χάνει το παιχνίδι με την τρέχουσα αξία).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Double</source>
-        <translation>Διπλό</translation>
+        <translation>Διπλασιασμός</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>End turn: play the moves you made</source>
-        <translation>Τέλος στροφής: παίξτε τις κινήσεις που κάνατε</translation>
+        <translation>Τέλος σειράς: παίξτε τις κινήσεις που κάνατε</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>End turn</source>
-        <translation>Τέλος στροφής</translation>
+        <translation>Τέλος σειράς</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -90,7 +90,7 @@
     <message>
         <location line="+27"/>
         <source>Backgammon settings</source>
-        <translation>Ρυθμίσεις τάβλι</translation>
+        <translation>Ρυθμίσεις για το τάβλι</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -106,17 +106,17 @@
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="+308"/>
         <source>Connection to your opponent was lost</source>
-        <translation>Η σύνδεση με τον αντίπαλό σας χάθηκε</translation>
+        <translation>Χάθηκε η σύνδεση με τον αντίπαλο</translation>
     </message>
     <message>
         <location line="+79"/>
         <source>Your opponent resigned — you won the match!</source>
-        <translation>Ο αντίπαλός σας παραιτήθηκε - κερδίσατε τον αγώνα!</translation>
+        <translation>Ο αντίπαλος παραιτήθηκε — κερδίσατε τον αγώνα!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left — you won the match!</source>
-        <translation>Ο αντίπαλός σου έφυγε — κέρδισες τον αγώνα!</translation>
+        <translation>Ο αντίπαλος αποχώρησε — κερδίσατε τον αγώνα!</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -126,17 +126,17 @@
     <message>
         <location line="+3"/>
         <source>Your opponent left</source>
-        <translation>Ο αντίπαλός σου έφυγε</translation>
+        <translation>Ο αντίπαλος αποχώρησε</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>%1 has your invitation. Waiting for an answer…</source>
-        <translation>Το %1 έχει την πρόσκλησή σας. Αναμονή απάντησης…</translation>
+        <translation>Ο/Η %1 έλαβε την πρόσκλησή σας. Αναμονή για απάντηση…</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not verify your opponent&apos;s dice seed. The game was not started.</source>
-        <translation>Δεν ήταν δυνατή η επαλήθευση των ζαριών του αντιπάλου σας. Το παιχνίδι δεν ξεκίνησε.</translation>
+        <translation>Δεν ήταν δυνατή η επαλήθευση του σπόρου των ζαριών του αντιπάλου. Το παιχνίδι δεν ξεκίνησε.</translation>
     </message>
     <message>
         <location line="+127"/>
@@ -146,22 +146,22 @@
     <message>
         <location line="+27"/>
         <source>%1 is online, sending the invitation…</source>
-        <translation>Η %1 είναι online, στέλνει την πρόσκληση…</translation>
+        <translation>Ο/Η %1 είναι σε σύνδεση, αποστολή της πρόσκλησης…</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 could not be reached. They may be offline, or their RetroShare is not connected to the network yet.</source>
-        <translation>Δεν ήταν δυνατή η πρόσβαση στο %1. Μπορεί να είναι εκτός σύνδεσης ή το RetroShare τους να μην είναι ακόμα συνδεδεμένο στο δίκτυο.</translation>
+        <translation>Δεν ήταν δυνατή η επικοινωνία με %1. Ίσως είναι εκτός σύνδεσης ή το RetroShare του δεν έχει συνδεθεί ακόμα στο δίκτυο.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 is online but did not receive the invitation. They may not have the Backgammon plugin installed or enabled.</source>
-        <translation>Το %1 είναι συνδεδεμένο αλλά δεν έλαβε την πρόσκληση. Μπορεί να μην έχουν εγκατεστημένη ή ενεργοποιημένη την προσθήκη Backgammon.</translation>
+        <translation>Ο/Η %1 είναι σε σύνδεση αλλά δεν έλαβε την πρόσκληση. Ίσως δεν έχει εγκαταστήσει ή ενεργοποιήσει το πρόσθετο για το τάβλι.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>%1 did not answer your invitation.</source>
-        <translation>Ο %1 δεν απάντησε στην πρόσκλησή σας.</translation>
+        <translation>Ο/Η %1 δεν απάντησε στην πρόσκλησή σας.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -176,7 +176,7 @@
     <message>
         <location line="+21"/>
         <source>The game did not start in time</source>
-        <translation>Το παιχνίδι δεν ξεκίνησε στην ώρα του</translation>
+        <translation>Το παιχνίδι δεν ξεκίνησε εγκαίρως</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -187,8 +187,8 @@
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184"/>
         <source>First to %n point(s)</source>
         <translation>
-            <numerusform>Πρώτα έως %n πόντους</numerusform>
-            <numerusform>Πρώτα έως %n πόντους</numerusform>
+            <numerusform>Πρώτος στον %n πόντο</numerusform>
+            <numerusform>Πρώτος στους %n πόντους</numerusform>
         </translation>
     </message>
     <message>
@@ -205,39 +205,39 @@
     <message>
         <location line="-450"/>
         <source>%1 · %2 pips</source>
-        <translation>%1 · %2 κουκούτσια</translation>
+        <translation>%1 · %2 pips</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>Λευκό</translation>
+        <translation>Λευκά</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Μαύρο</translation>
+        <translation>Μαύρα</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+224"/>
         <source>You</source>
-        <translation>Εσύ</translation>
+        <translation>Εσείς</translation>
     </message>
     <message>
         <location line="-219"/>
         <location line="+36"/>
         <source>Long Nardy</source>
-        <translation>Λονγκ Νάρντι</translation>
+        <translation>Μακρύ νάρντι</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>%1 vs %2 — %3</source>
-        <translation>%1 vs %2 — %3</translation>
+        <translation>%1 εναντίον %2 — %3</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Resign</source>
-        <translation>Παραιτηθείτε</translation>
+        <translation>Παραίτηση</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -254,8 +254,8 @@
         <location line="+320"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n βαθμοί</numerusform>
-            <numerusform>%n βαθμοί</numerusform>
+            <numerusform>%n πόντος</numerusform>
+            <numerusform>%n πόντοι</numerusform>
         </translation>
     </message>
     <message>
@@ -266,12 +266,12 @@
     <message>
         <location line="+9"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Περιμένετε να δεχτεί ο αντίπαλός σας</translation>
+        <translation>Αναμονή για αποδοχή από τον αντίπαλο</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invites you to play %1 to %2</source>
-        <translation>Σας προσκαλεί να παίξετε %1 έως %2</translation>
+        <translation>Σας προσκαλεί να παίξετε %1, %2</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -281,12 +281,12 @@
     <message>
         <location line="+4"/>
         <source>Waiting for %1 to take or drop your double</source>
-        <translation>Αναμονή για %1 να πάρει ή να αφήσει το διπλό σας</translation>
+        <translation>Αναμονή αν ο/η %1 θα δεχτεί τον διπλασιασμό σας ή θα παραιτηθεί</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles: take or drop?</source>
-        <translation>%1 διπλασιάζει: λήψη ή πτώση;</translation>
+        <translation>Ο/Η %1 διπλασιάζει: αποδοχή ή παραίτηση;</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -296,7 +296,7 @@
     <message>
         <location line="+0"/>
         <source>%1 is rolling</source>
-        <translation>Το %1 κυλάει</translation>
+        <translation>Ο/Η %1 ρίχνει</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -306,7 +306,7 @@
     <message>
         <location line="+0"/>
         <source>%1 is playing</source>
-        <translation>Το %1 παίζει</translation>
+        <translation>Ο/Η %1 παίζει</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -316,17 +316,17 @@
     <message>
         <location line="+45"/>
         <source>You play %1.</source>
-        <translation>Παίζετε %1.</translation>
+        <translation>Παίζετε με τα %1.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>white</source>
-        <translation>λευκό</translation>
+        <translation>λευκά</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>black</source>
-        <translation>μαύρο</translation>
+        <translation>μαύρα</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -341,44 +341,44 @@
     <message>
         <location line="+3"/>
         <source>Opening roll: %1 %2, %3 %4. %5 starts.</source>
-        <translation>Ρολό ανοίγματος: %1 %2, %3 %4. Το %5 ξεκινά.</translation>
+        <translation>Αρχική ζαριά: %1 %2, %3 %4. Ξεκινά ο/η %5.</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>%1 rolled %2-%3</source>
-        <translation>%1 έλασης %2-%3</translation>
+        <translation>Ο/Η %1 έφερε %2-%3</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 cannot move</source>
-        <translation>Το %1 δεν μπορεί να μετακινηθεί</translation>
+        <translation>Ο/Η %1 δεν μπορεί να κινηθεί</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>double dropped</source>
-        <translation>διπλά έπεσε</translation>
+        <translation>ο διπλασιασμός απορρίφθηκε</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>backgammon</source>
-        <translation>τάβλι</translation>
+        <translation>backgammon</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>mars</source>
-        <translation>Άρης</translation>
+        <translation>μαρς</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>gammon</source>
-        <translation>γάμων</translation>
+        <translation>gammon</translation>
     </message>
     <message numerus="yes">
         <location line="+1"/>
         <source>%1 won the game: %n point(s)</source>
         <translation>
-            <numerusform>Ο %1 κέρδισε το παιχνίδι: %n βαθμοί</numerusform>
-            <numerusform>Ο %1 κέρδισε το παιχνίδι: %n βαθμοί</numerusform>
+            <numerusform>Νίκη για %1: %n πόντος</numerusform>
+            <numerusform>Νίκη για %1: %n πόντοι</numerusform>
         </translation>
     </message>
     <message>
@@ -404,17 +404,17 @@
     <message>
         <location line="+12"/>
         <source>You take, the cube is at %1</source>
-        <translation>Παίρνετε, ο κύβος είναι στο %1</translation>
+        <translation>Αποδέχεστε, ο κύβος είναι στο %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You drop</source>
-        <translation>Πέφτεις</translation>
+        <translation>Παραιτείστε</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Your opponent sent a move that is not legal. The game was stopped.</source>
-        <translation>Ο αντίπαλός σας έστειλε μια κίνηση που δεν είναι νόμιμη. Το παιχνίδι διακόπηκε.</translation>
+        <translation>Ο αντίπαλος έστειλε μη επιτρεπτή κίνηση. Το παιχνίδι σταμάτησε.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -424,37 +424,37 @@
     <message>
         <location line="+18"/>
         <source>%1 doubles to %2</source>
-        <translation>Το %1 διπλασιάζεται σε %2</translation>
+        <translation>Ο/Η %1 διπλασιάζει σε %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles to %2. Take and play on for %2 points, or drop and lose %3?</source>
-        <translation>Το %1 διπλασιάζεται σε %2. Πάρτε και παίξτε για %2 πόντους ή χάσετε %3;</translation>
+        <translation>Ο/Η %1 διπλασιάζει σε %2. Αποδέχεστε και συνεχίζετε για %2 πόντους ή παραιτείστε και χάνετε %3;</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 takes, the cube is at %2</source>
-        <translation>Ο %1 παίρνει, ο κύβος είναι στο %2</translation>
+        <translation>Ο/Η %1 αποδέχεται, ο κύβος είναι στο %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 drops</source>
-        <translation>%1 πέφτει</translation>
+        <translation>Ο/Η %1 παραιτείται</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You won!</source>
-        <translation>Κέρδισες!</translation>
+        <translation>Κερδίσατε!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation>Έχασες</translation>
+        <translation>Χάσατε</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Game over</source>
-        <translation>Το παιχνίδι τελείωσε</translation>
+        <translation>Τέλος παιχνιδιού</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -470,12 +470,12 @@
         <location line="+6"/>
         <location line="+15"/>
         <source>You resigned</source>
-        <translation>Παραιτήθηκες</translation>
+        <translation>Παραιτηθήκατε</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Leaving now resigns the match. Leave anyway?</source>
-        <translation>Φεύγοντας τώρα παραιτείται από το ματς. Να φύγω πάντως;</translation>
+        <translation>Αν φύγετε τώρα, παραιτείστε από τον αγώνα. Αποχώρηση ούτως ή άλλως;</translation>
     </message>
 </context>
 <context>
@@ -483,27 +483,27 @@
     <message>
         <location filename="../backgammon/gui/BackgammonResultDialog.ui" line="+20"/>
         <source>Game over</source>
-        <translation>Το παιχνίδι τελείωσε</translation>
+        <translation>Τέλος παιχνιδιού</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>OK</source>
-        <translation>ΟΚ</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Close this message and look at the board</source>
-        <translation>Κλείστε αυτό το μήνυμα και κοιτάξτε τον πίνακα</translation>
+        <translation>Κλείστε αυτό το μήνυμα και δείτε το ταμπλό</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Close game</source>
-        <translation>Κλείσιμο παιχνίδι</translation>
+        <translation>Κλείσιμο παιχνιδιού</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Close the game window</source>
-        <translation>Κλείστε το παράθυρο του παιχνιδιού</translation>
+        <translation>Κλείσιμο του παραθύρου παιχνιδιού</translation>
     </message>
 </context>
 <context>
@@ -511,12 +511,12 @@
     <message>
         <location filename="../backgammon/services/BackgammonService.cpp" line="-265"/>
         <source>The tunnel service is not available.</source>
-        <translation>Η υπηρεσία σήραγγας δεν είναι διαθέσιμη.</translation>
+        <translation>Η υπηρεσία σηράγγων δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not open a tunnel to this identity (error %1).</source>
-        <translation>Δεν ήταν δυνατό να ανοίξει μια σήραγγα σε αυτήν την ταυτότητα (σφάλμα %1).</translation>
+        <translation>Δεν ήταν δυνατό το άνοιγμα σήραγγας προς αυτή την ταυτότητα (σφάλμα %1).</translation>
     </message>
     <message>
         <location line="+403"/>
@@ -536,27 +536,27 @@
     <message>
         <location line="+1"/>
         <source>Starting</source>
-        <translation>Ξεκινώντας</translation>
+        <translation>Έναρξη</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Playing, reconnecting</source>
-        <translation>Παίζοντας, επανασύνδεση</translation>
+        <translation>Σε εξέλιξη, επανασύνδεση</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Playing, game %1</source>
-        <translation>Παίζοντας, παιχνίδι %1</translation>
+        <translation>Σε εξέλιξη, παιχνίδι %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Match over</source>
-        <translation>Ταίριασμα πάνω</translation>
+        <translation>Ο αγώνας τελείωσε</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Idle (kept for a rematch)</source>
-        <translation>Αδράνεια (κρατήθηκε για ρεβάνς)</translation>
+        <translation>Αδρανές (διατηρείται για ρεβάνς)</translation>
     </message>
 </context>
 <context>
@@ -564,7 +564,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsDialog.ui" line="+20"/>
         <source>Backgammon Settings</source>
-        <translation>Ρυθμίσεις τάβλι</translation>
+        <translation>Ρυθμίσεις για το τάβλι</translation>
     </message>
 </context>
 <context>
@@ -573,14 +573,14 @@
         <location filename="../backgammon/gui/BackgammonSettingsWidget.ui" line="+39"/>
         <location line="+33"/>
         <source>General</source>
-        <translation>Στρατηγός</translation>
+        <translation>Γενικά</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+97"/>
         <location line="+7"/>
         <source>Board</source>
-        <translation>Διοικητικό Συμβούλιο</translation>
+        <translation>Ταμπλό</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -593,7 +593,7 @@
         <location line="+272"/>
         <location line="+7"/>
         <source>Debug</source>
-        <translation>Εντοπισμός σφαλμάτων</translation>
+        <translation>Αποσφαλμάτωση</translation>
     </message>
     <message>
         <location line="-254"/>
@@ -603,27 +603,27 @@
     <message>
         <location line="+6"/>
         <source>Open the game window when an invitation arrives</source>
-        <translation>Ανοίξτε το παράθυρο του παιχνιδιού όταν φτάσει μια πρόσκληση</translation>
+        <translation>Άνοιγμα του παραθύρου παιχνιδιού όταν φτάνει πρόσκληση</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>When off, invitations wait in &quot;Your games&quot; on the Backgammon page</source>
-        <translation>Όταν είναι απενεργοποιημένη, οι προσκλήσεις περιμένουν στην ενότητα &quot;Τα παιχνίδια σας&quot; στη σελίδα &quot;Τάβλι&quot;.</translation>
+        <translation>Όταν είναι ανενεργό, οι προσκλήσεις περιμένουν στα «Παιχνίδια σας» στη σελίδα για το τάβλι</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Only accept invitations from my contacts</source>
-        <translation>Δέχομαι προσκλήσεις μόνο από τις επαφές μου</translation>
+        <translation>Αποδοχή προσκλήσεων μόνο από τις επαφές μου</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations from identities that are not in your contacts are ignored. Banned identities are always ignored.</source>
-        <translation>Προσκλήσεις από ταυτότητες που δεν υπάρχουν στις επαφές σας αγνοούνται. Οι απαγορευμένες ταυτότητες πάντα αγνοούνται.</translation>
+        <translation>Οι προσκλήσεις από ταυτότητες που δεν είναι στις επαφές σας αγνοούνται. Οι αποκλεισμένες ταυτότητες αγνοούνται πάντα.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Show a toaster for new invitations</source>
-        <translation>Δείξτε μια τοστιέρα για νέες προσκλήσεις</translation>
+        <translation>Εμφάνιση αναδυόμενης ειδοποίησης για νέες προσκλήσεις</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -633,12 +633,12 @@
     <message>
         <location line="+32"/>
         <source>Game window background in the board&apos;s colours</source>
-        <translation>Φόντο παραθύρου παιχνιδιού στα χρώματα του πίνακα</translation>
+        <translation>Φόντο παραθύρου στα χρώματα του ταμπλό</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Fill the game window around the board with a colour that suits the board: green for the wooden boards, dark red for Marrakesh, ...</source>
-        <translation>Γεμίστε το παράθυρο του παιχνιδιού γύρω από τον πίνακα με ένα χρώμα που ταιριάζει στον πίνακα: πράσινο για τις ξύλινες σανίδες, σκούρο κόκκινο για το Μαρακές, ...</translation>
+        <translation>Γέμισμα του παραθύρου γύρω από το ταμπλό με χρώμα που του ταιριάζει: πράσινο για τα ξύλινα, σκούρο κόκκινο για το Μαρακές, ...</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -648,52 +648,52 @@
     <message>
         <location line="+46"/>
         <source>Play sounds</source>
-        <translation>Παίξτε ήχους</translation>
+        <translation>Αναπαραγωγή ήχων</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Volume:</source>
-        <translation>Όγκος:</translation>
+        <translation>Ένταση ήχου:</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Play a sound when (double-click an entry to hear it):</source>
-        <translation>Παίξτε έναν ήχο όταν (κάντε διπλό κλικ σε μια καταχώριση για να τον ακούσετε):</translation>
+        <translation>Αναπαραγωγή ήχου όταν (διπλό κλικ σε μια καταχώριση για να τον ακούσετε):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>No sound plays while RetroShare&apos;s sounds are muted.</source>
-        <translation>Δεν αναπαράγεται ήχος ενώ οι ήχοι του RetroShare είναι σε σίγαση.</translation>
+        <translation>Δεν αναπαράγεται ήχος όσο οι ήχοι του RetroShare είναι σε σίγαση.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Log tunnel activity</source>
-        <translation>Δραστηριότητα σήραγγας κορμού</translation>
+        <translation>Καταγραφή δραστηριότητας σηράγγων</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tunnel requests, status changes, packets sent and received, reconnections and closed tunnels (backgammon_tunnels.log)</source>
-        <translation>Αιτήματα για σήραγγες, αλλαγές κατάστασης, αποστολή και λήψη πακέτων, επανασυνδέσεις και κλειστές σήραγγες (backgammon_tunnels.log)</translation>
+        <translation>Αιτήματα σηράγγων, αλλαγές κατάστασης, πακέτα που στάλθηκαν και ελήφθησαν, επανασυνδέσεις και κλειστές σήραγγες (backgammon_tunnels.log)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Log game activity</source>
-        <translation>Δραστηριότητα παιχνιδιών καταγραφής</translation>
+        <translation>Καταγραφή δραστηριότητας παιχνιδιών</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations (also the ones refused, and why), match start and end, dice, turns and doubles (backgammon_activity.log)</source>
-        <translation>Προσκλήσεις (επίσης όσες απορρίφθηκαν και γιατί), έναρξη και λήξη αγώνα, ζάρια, στροφές και διπλά (τάβλι_activity.log)</translation>
+        <translation>Προσκλήσεις (και όσες απορρίφθηκαν, και γιατί), έναρξη και λήξη αγώνων, ζάρια, σειρές και διπλασιασμοί (backgammon_activity.log)</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Debug window…</source>
-        <translation>Παράθυρο εντοπισμού σφαλμάτων…</translation>
+        <translation>Παράθυρο αποσφαλμάτωσης…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Open the RetroChess debug window: Backgammon packets, tunnels and matches next to the chess ones. Works without logging.</source>
-        <translation>Ανοίξτε το παράθυρο εντοπισμού σφαλμάτων RetroChess: Πακέτα τάβλι, τούνελ και αγώνες δίπλα στα σκακιστικά. Λειτουργεί χωρίς καταγραφή.</translation>
+        <translation>Άνοιγμα του παραθύρου αποσφαλμάτωσης του RetroChess: πακέτα, σήραγγες και αγώνες ταβλιού δίπλα σε αυτά του σκακιού. Λειτουργεί χωρίς καταγραφή.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -703,12 +703,12 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsWidget.cpp" line="+113"/>
         <source>Logs are written to the console only.</source>
-        <translation>Τα αρχεία καταγραφής εγγράφονται μόνο στην κονσόλα.</translation>
+        <translation>Τα αρχεία καταγραφής γράφονται μόνο στην κονσόλα.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Log files are written to %1</source>
-        <translation>Τα αρχεία καταγραφής εγγράφονται στο %1</translation>
+        <translation>Τα αρχεία καταγραφής γράφονται στο %1</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -727,7 +727,7 @@
     <message>
         <location line="+1"/>
         <source>Match starts</source>
-        <translation>Έναρξη αγώνα</translation>
+        <translation>Ο αγώνας ξεκινά</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -737,22 +737,22 @@
     <message>
         <location line="+1"/>
         <source>Dice rolled</source>
-        <translation>Έριξαν ζάρια</translation>
+        <translation>Ρίχτηκαν τα ζάρια</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You move a checker</source>
-        <translation>Κουνάς πούλι</translation>
+        <translation>Μετακινείτε ένα πούλι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Opponent plays a turn</source>
-        <translation>Ο αντίπαλος παίζει μια στροφή</translation>
+        <translation>Ο αντίπαλος παίζει τη σειρά του</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No legal move (dance)</source>
-        <translation>Χωρίς νόμιμη κίνηση (χορός)</translation>
+        <translation>Καμία επιτρεπτή κίνηση (χορός)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -762,37 +762,37 @@
     <message>
         <location line="+1"/>
         <source>Game won</source>
-        <translation>Το παιχνίδι κέρδισε</translation>
+        <translation>Νίκη στο παιχνίδι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game lost</source>
-        <translation>Το παιχνίδι χάθηκε</translation>
+        <translation>Ήττα στο παιχνίδι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match won</source>
-        <translation>Κερδισμένος αγώνας</translation>
+        <translation>Νίκη στον αγώνα</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match lost</source>
-        <translation>Χαμένος αγώνας</translation>
+        <translation>Ήττα στον αγώνα</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double offered</source>
-        <translation>Προσφέρεται διπλό</translation>
+        <translation>Προτάθηκε διπλασιασμός</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double taken</source>
-        <translation>Διπλή λήψη</translation>
+        <translation>Ο διπλασιασμός έγινε δεκτός</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double dropped</source>
-        <translation>Διπλό έπεσε</translation>
+        <translation>Ο διπλασιασμός απορρίφθηκε</translation>
     </message>
 </context>
 <context>
@@ -806,12 +806,12 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="-8"/>
         <source>Backgammon invitation</source>
-        <translation>Προσκλητήριο τάβλι</translation>
+        <translation>Πρόσκληση για τάβλι</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Long Nardy</source>
-        <translation>Λονγκ Νάρντι</translation>
+        <translation>Μακρύ νάρντι</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -821,14 +821,14 @@
     <message>
         <location line="+1"/>
         <source>%1 invites you to play %2 to %3.</source>
-        <translation>Το %1 σας προσκαλεί να παίξετε %2 έως %3.</translation>
+        <translation>Ο/Η %1 σας προσκαλεί να παίξετε %2, %3.</translation>
     </message>
     <message numerus="yes">
         <location line="+2"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n βαθμοί</numerusform>
-            <numerusform>%n βαθμοί</numerusform>
+            <numerusform>%n πόντος</numerusform>
+            <numerusform>%n πόντοι</numerusform>
         </translation>
     </message>
     <message>
@@ -847,7 +847,7 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToasterNotify.cpp" line="+46"/>
         <source>Backgammon invitations</source>
-        <translation>Προσκλητήρια για τάβλι</translation>
+        <translation>Προσκλήσεις για τάβλι</translation>
     </message>
 </context>
 <context>
@@ -856,17 +856,17 @@
         <location filename="../backgammon/gui/BoardWidget.cpp" line="+402"/>
         <location line="+567"/>
         <source>Double</source>
-        <translation>Διπλό</translation>
+        <translation>Διπλασιασμός</translation>
     </message>
     <message>
         <location line="-561"/>
         <source>You can double before rolling when the cube is in the middle or yours (not in the Crawford game).</source>
-        <translation>Μπορείτε να διπλασιάσετε πριν το ρολό όταν ο κύβος είναι στη μέση ή ο δικός σας (όχι στο παιχνίδι Crawford).</translation>
+        <translation>Μπορείτε να διπλασιάσετε πριν ρίξετε όταν ο κύβος είναι στη μέση ή δικός σας (όχι στο παιχνίδι Crawford).</translation>
     </message>
     <message>
         <location line="+556"/>
         <source>Roll</source>
-        <translation>Ρολό</translation>
+        <translation>Ρίξιμο</translation>
     </message>
 </context>
 <context>
@@ -874,7 +874,7 @@
     <message>
         <location filename="../gui/ChessDebugWidget.cpp" line="+48"/>
         <source>RetroChess Debug</source>
-        <translation>RetroChess Debug</translation>
+        <translation>Αποσφαλμάτωση RetroChess</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -899,7 +899,7 @@
     <message>
         <location line="+21"/>
         <source>Save chess debug report</source>
-        <translation>Αποθήκευση αναφοράς εντοπισμού σφαλμάτων σκακιού</translation>
+        <translation>Αποθήκευση αναφοράς αποσφαλμάτωσης σκακιού</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -914,7 +914,7 @@
     <message>
         <location line="+31"/>
         <source>Position hash: %1</source>
-        <translation>Κατακερματισμός θέσης: %1</translation>
+        <translation>Hash θέσης: %1</translation>
     </message>
 </context>
 <context>
@@ -922,7 +922,7 @@
     <message>
         <location filename="../gui/ChessGameReviewDialog.cpp" line="+85"/>
         <source>Review: %1 vs %2</source>
-        <translation>Αξιολόγηση: %1 vs %2</translation>
+        <translation>Επισκόπηση: %1 εναντίον %2</translation>
     </message>
     <message>
         <location line="+108"/>
@@ -930,8 +930,8 @@
 Black: %2
 Result: %3
 %4</source>
-        <translation>Λευκό: %1
-Μαύρο: %2
+        <translation>Λευκά: %1
+Μαύρα: %2
 Αποτέλεσμα: %3
 %4</translation>
     </message>
@@ -943,12 +943,12 @@ Result: %3
     <message>
         <location line="+0"/>
         <source>White</source>
-        <translation>Λευκό</translation>
+        <translation>Λευκά</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Μαύρο</translation>
+        <translation>Μαύρα</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -964,7 +964,7 @@ Result: %3
         <location line="+1"/>
         <location line="+94"/>
         <source>Play</source>
-        <translation>Παίξτε</translation>
+        <translation>Αναπαραγωγή</translation>
     </message>
     <message>
         <location line="-93"/>
@@ -984,7 +984,7 @@ Result: %3
     <message>
         <location line="+63"/>
         <source>Checkmate</source>
-        <translation>ματ</translation>
+        <translation>Ματ</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -994,12 +994,12 @@ Result: %3
     <message>
         <location line="+3"/>
         <source>Time out</source>
-        <translation>Τάιμ άουτ</translation>
+        <translation>Τέλος χρόνου</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Abandoned</source>
-        <translation>Εγκαταλελειμμένο</translation>
+        <translation>Αποχώρησε</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1009,17 +1009,17 @@ Result: %3
     <message>
         <location line="+70"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Μια ισοπαλία από αδιέξοδο συμβαίνει όταν ο παίκτης του οποίου είναι η σειρά δεν έχει νόμιμες κινήσεις, αλλά ο βασιλιάς του δεν είναι υπό έλεγχο.</translation>
+        <translation>Ισοπαλία με πατ υπάρχει όταν ο παίκτης που έχει σειρά δεν έχει καμία επιτρεπτή κίνηση, αλλά ο βασιλιάς του δεν απειλείται με σαχ.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>Αδιέξοδο (½)</translation>
+        <translation>Πατ (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Η ισοπαλία με επανάληψη συμβαίνει όταν η ίδια θέση εμφανίζεται τρεις φορές στο παιχνίδι με τον ίδιο παίκτη να κινείται και τις ίδιες πιθανές κινήσεις.</translation>
+        <translation>Ισοπαλία με επανάληψη υπάρχει όταν η ίδια θέση εμφανίζεται τρεις φορές στην παρτίδα, με τον ίδιο παίκτη να έχει σειρά και τις ίδιες δυνατές κινήσεις.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1029,37 +1029,37 @@ Result: %3
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Η ισοπαλία με τον κανόνα των 50 κινήσεων συμβαίνει όταν δεν έχει γίνει σύλληψη και κανένα πιόνι δεν έχει μετακινηθεί στις τελευταίες 50 κινήσεις.</translation>
+        <translation>Ισοπαλία με τον κανόνα των 50 κινήσεων υπάρχει όταν στις τελευταίες 50 κινήσεις δεν έγινε καμία αιχμαλωσία και δεν κινήθηκε κανένα πιόνι.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Κανόνας σχεδίασης με 50 κινήσεις (½)</translation>
+        <translation>Ισοπαλία με τον κανόνα των 50 κινήσεων (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Η ισοπαλία συμβαίνει όταν κανένας παίκτης δεν έχει αρκετό υλικό για να κάνει ματ τον αντίπαλο King.</translation>
+        <translation>Ισοπαλία υπάρχει όταν κανένας παίκτης δεν έχει αρκετό υλικό για να κάνει ματ στον αντίπαλο βασιλιά.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Σχεδιάστε με ανεπαρκές υλικό (½)</translation>
+        <translation>Ισοπαλία λόγω ανεπαρκούς υλικού (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Η ισοπαλία συμφωνήθηκε με κοινή συμφωνία μεταξύ των δύο παικτών.</translation>
+        <translation>Ισοπαλία με κοινή συμφωνία των δύο παικτών.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Κλήρωση κατόπιν συμφωνίας (½)</translation>
+        <translation>Ισοπαλία με συμφωνία (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The game ended in a draw.</source>
-        <translation>Το παιχνίδι έληξε ισόπαλο.</translation>
+        <translation>Η παρτίδα έληξε ισόπαλη.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1074,7 +1074,7 @@ Result: %3
     <message>
         <location line="+7"/>
         <source>Game ended</source>
-        <translation>Το παιχνίδι τελείωσε</translation>
+        <translation>Η παρτίδα έληξε</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1098,22 +1098,22 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>Real time</source>
-        <translation>πραγματικό χρόνο</translation>
+        <translation>Πραγματικός χρόνος</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Your side</source>
-        <translation>Η πλευρά σου</translation>
+        <translation>Η πλευρά σας</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>White</source>
-        <translation>Λευκό</translation>
+        <translation>Λευκά</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Μαύρο</translation>
+        <translation>Μαύρα</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1123,12 +1123,12 @@ Result: %3
     <message>
         <location line="+27"/>
         <source>Create lobby game</source>
-        <translation>Δημιουργήστε παιχνίδι λόμπι</translation>
+        <translation>Δημιουργία παιχνιδιού στο λόμπι</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Take all the time you need</source>
-        <translation>Πάρτε όλο τον χρόνο που χρειάζεστε</translation>
+        <translation>Πάρτε όσο χρόνο χρειάζεστε</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -1138,7 +1138,7 @@ Result: %3
     <message>
         <location line="+27"/>
         <source>Increment in seconds</source>
-        <translation>Αύξηση σε δευτερόλεπτα</translation>
+        <translation>Προσαύξηση σε δευτερόλεπτα</translation>
     </message>
 </context>
 <context>
@@ -1146,27 +1146,27 @@ Result: %3
     <message>
         <location filename="../gui/ChessSpectatorsWidget.cpp" line="+36"/>
         <source>Nobody is watching through you.</source>
-        <translation>Κανείς δεν σε παρακολουθεί.</translation>
+        <translation>Κανείς δεν παρακολουθεί μέσω εσάς.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Show spectators connected through you. Viewers connected through your opponent are not included.</source>
-        <translation>Δείξτε θεατές που συνδέονται μέσω εσάς. Οι θεατές που συνδέονται μέσω του αντιπάλου σας δεν περιλαμβάνονται.</translation>
+        <translation>Εμφάνιση θεατών που συνδέονται μέσω εσάς. Όσοι συνδέονται μέσω του αντιπάλου δεν περιλαμβάνονται.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Watching your game</source>
-        <translation>Παρακολουθώντας το παιχνίδι σας</translation>
+        <translation>Παρακολουθούν την παρτίδα σας</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Spectators connected through you</source>
-        <translation>Οι θεατές συνδέονται μέσω εσάς</translation>
+        <translation>Θεατές που συνδέονται μέσω εσάς</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Watchers</source>
-        <translation>Παρατηρητές</translation>
+        <translation>Θεατές</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -1179,7 +1179,7 @@ Result: %3
     <message>
         <location filename="../gui/toaster/ChessToaster.ui" line="+177"/>
         <source>Accept Chess invite</source>
-        <translation>Αποδεχτείτε την πρόσκληση για σκάκι</translation>
+        <translation>Αποδοχή πρόσκλησης για σκάκι</translation>
     </message>
     <message>
         <location filename="../gui/toaster/ChessToaster.cpp" line="+34"/>
@@ -1194,17 +1194,17 @@ Result: %3
     <message>
         <location line="+4"/>
         <source>Player wants to join</source>
-        <translation>Ο παίκτης θέλει να συμμετάσχει</translation>
+        <translation>Ένας παίκτης θέλει να συμμετάσχει</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 wants to join your unlimited game.</source>
-        <translation>Ο %1 θέλει να συμμετάσχει στο απεριόριστο παιχνίδι σας.</translation>
+        <translation>Ο/Η %1 θέλει να συμμετάσχει στην παρτίδα σας χωρίς όριο χρόνου.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 wants to join your %2 game.</source>
-        <translation>Ο %1 θέλει να συμμετάσχει στο %2 παιχνίδι σας.</translation>
+        <translation>Ο/Η %1 θέλει να συμμετάσχει στην παρτίδα σας %2.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1221,32 +1221,32 @@ Result: %3
     <message>
         <location line="-18"/>
         <source>Chess challenge</source>
-        <translation>Σκακιστική πρόκληση</translation>
+        <translation>Πρόκληση για σκάκι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 offers a %2 game.</source>
-        <translation>Το %1 προσφέρει ένα παιχνίδι %2.</translation>
+        <translation>Ο/Η %1 προτείνει παρτίδα %2.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept challenge</source>
-        <translation>Αποδεχτείτε την πρόκληση</translation>
+        <translation>Αποδοχή πρόκλησης</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chess invitation</source>
-        <translation>Προσκλητήριο για σκάκι</translation>
+        <translation>Πρόσκληση για σκάκι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 is inviting you to play chess.</source>
-        <translation>Το %1 σας προσκαλεί να παίξετε σκάκι.</translation>
+        <translation>Ο/Η %1 σας προσκαλεί να παίξετε σκάκι.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Accept chess invite</source>
-        <translation>Αποδεχτείτε την πρόσκληση για σκάκι</translation>
+        <translation>Αποδοχή πρόσκλησης για σκάκι</translation>
     </message>
 </context>
 <context>
@@ -1255,27 +1255,27 @@ Result: %3
         <location filename="../4connect/FourConnect.cpp" line="+264"/>
         <location line="+54"/>
         <source>Connect Four</source>
-        <translation>Συνδέστε το Four</translation>
+        <translation>Σκορ 4</translation>
     </message>
     <message>
         <location line="-36"/>
         <source>Opponent · Yellow</source>
-        <translation>Αντίπαλος · Κίτρινο</translation>
+        <translation>Αντίπαλος · Κίτρινα</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent · Red</source>
-        <translation>Αντίπαλος · Κόκκινο</translation>
+        <translation>Αντίπαλος · Κόκκινα</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You · Red</source>
-        <translation>Εσύ · Κόκκινο</translation>
+        <translation>Εσείς · Κόκκινα</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You · Yellow</source>
-        <translation>Εσύ · Κίτρινο</translation>
+        <translation>Εσείς · Κίτρινα</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -1285,12 +1285,12 @@ Result: %3
     <message>
         <location line="+7"/>
         <source>Leaving now resigns the game. Leave anyway?</source>
-        <translation>Φεύγοντας τώρα παραιτείται από το παιχνίδι. Να φύγω πάντως;</translation>
+        <translation>Αν φύγετε τώρα, παραιτείστε από το παιχνίδι. Αποχώρηση ούτως ή άλλως;</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You resigned.</source>
-        <translation>Παραιτήθηκες.</translation>
+        <translation>Παραιτηθήκατε.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1300,7 +1300,7 @@ Result: %3
     <message>
         <location line="+0"/>
         <source>Resign</source>
-        <translation>Παραιτηθείτε</translation>
+        <translation>Παραίτηση</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1310,22 +1310,22 @@ Result: %3
     <message>
         <location line="+11"/>
         <source>Row %1, column %2</source>
-        <translation>Σειρά %1, στήλη %2</translation>
+        <translation>Γραμμή %1, στήλη %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Connecting to opponent…</source>
-        <translation>Σύνδεση με αντίπαλο…</translation>
+        <translation>Σύνδεση με τον αντίπαλο…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Περιμένετε να δεχτεί ο αντίπαλός σας</translation>
+        <translation>Αναμονή για αποδοχή από τον αντίπαλο</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited you to play Connect Four</source>
-        <translation>Σας προσκάλεσε να παίξετε το Connect Four</translation>
+        <translation>Σας προσκάλεσε να παίξετε Σκορ 4</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1335,7 +1335,7 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Your turn — choose a column</source>
-        <translation>Σειρά σας — επιλέξτε μια στήλη</translation>
+        <translation>Σειρά σας — επιλέξτε στήλη</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1350,12 +1350,12 @@ Result: %3
     <message>
         <location line="+30"/>
         <source>You won!</source>
-        <translation>Κέρδισες!</translation>
+        <translation>Κερδίσατε!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You lost</source>
-        <translation>Έχασες</translation>
+        <translation>Χάσατε</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1365,32 +1365,32 @@ Result: %3
     <message>
         <location line="+14"/>
         <source>Connect Four — %1</source>
-        <translation>Connect Four — %1</translation>
+        <translation>Σκορ 4 — %1</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Game over</source>
-        <translation>Το παιχνίδι τελείωσε</translation>
+        <translation>Τέλος παιχνιδιού</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>%1. Col %2, %3</source>
-        <translation>%1. Συνταγματάρχης %2, %3</translation>
+        <translation>%1. Στήλη %2, %3</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Four in a row — well played.</source>
-        <translation>Τέσσερα στη σειρά — καλά παιγμένα.</translation>
+        <translation>Τέσσερα στη σειρά — ωραία παίξατε.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent connected four.</source>
-        <translation>Ο αντίπαλός σας συνέδεσε τέσσερα.</translation>
+        <translation>Ο αντίπαλος έκανε τέσσερα στη σειρά.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>The board is full.</source>
-        <translation>Ο πίνακας είναι γεμάτος.</translation>
+        <translation>Το ταμπλό είναι γεμάτο.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1404,17 +1404,17 @@ Result: %3
         <location filename="../4connect/FourResultDialog.ui" line="+20"/>
         <location line="+47"/>
         <source>Game over</source>
-        <translation>Το παιχνίδι τελείωσε</translation>
+        <translation>Τέλος παιχνιδιού</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Close game</source>
-        <translation>Κλείσιμο παιχνίδι</translation>
+        <translation>Κλείσιμο παιχνιδιού</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Rematch</source>
-        <translation>ρεβάνς</translation>
+        <translation>Ρεβάνς</translation>
     </message>
 </context>
 <context>
@@ -1427,33 +1427,33 @@ Result: %3
     <message>
         <location line="+70"/>
         <source>RetroChess</source>
-        <translation>Ρετρόσκάκι</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+44"/>
         <location filename="../gui/NEMainpage.cpp" line="+1301"/>
         <source>Chess Room</source>
-        <translation>Αίθουσα Σκακιού</translation>
+        <translation>Αίθουσα σκακιού</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>font-size: 18pt; font-weight: bold;</source>
-        <translation>μέγεθος γραμματοσειράς: 18 pt; βάρος γραμματοσειράς: έντονη γραφή;</translation>
+        <translation>font-size: 18pt; font-weight: bold;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Official RetroChess Room</source>
-        <translation>Επίσημη αίθουσα ρετρό σκακιού</translation>
+        <translation>Επίσημη αίθουσα RetroChess</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Meet RetroChess players and arrange games in the official RetroShare chat room.</source>
-        <translation>Γνωρίστε τους παίκτες του RetroChess και κανονίστε παιχνίδια στο επίσημο chat room του RetroShare.</translation>
+        <translation>Γνωρίστε παίκτες του RetroChess και κανονίστε παρτίδες στην επίσημη αίθουσα συνομιλίας του RetroShare.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Searching for the official room…</source>
-        <translation>Αναζήτηση για το επίσημο δωμάτιο…</translation>
+        <translation>Αναζήτηση της επίσημης αίθουσας…</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -1475,7 +1475,7 @@ Result: %3
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Show only online players&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Εμφάνιση μόνο διαδικτυακών παικτών&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Εμφάνιση μόνο παικτών σε σύνδεση&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -1514,7 +1514,7 @@ Result: %3
     <message>
         <location line="+8"/>
         <source>Open Game Setup to create a lobby game seek</source>
-        <translation>Ανοίξτε το Game Setup για να δημιουργήσετε μια αναζήτηση παιχνιδιού στο λόμπι</translation>
+        <translation>Ανοίξτε τη ρύθμιση παιχνιδιού για να προτείνετε παρτίδα στο λόμπι</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1526,7 +1526,7 @@ Result: %3
     <message>
         <location line="+30"/>
         <source>Tell other chess players that you are not available for a new game.</source>
-        <translation>Πείτε στους άλλους σκακιστές ότι δεν είστε διαθέσιμοι για ένα νέο παιχνίδι.</translation>
+        <translation>Ενημερώστε τους άλλους σκακιστές ότι δεν είστε διαθέσιμοι για νέα παρτίδα.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1542,7 +1542,7 @@ Result: %3
     <message>
         <location line="+11"/>
         <source>Chess and Backgammon settings</source>
-        <translation>Ρυθμίσεις για το σκάκι και το τάβλι</translation>
+        <translation>Ρυθμίσεις για σκάκι και τάβλι</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1553,7 +1553,7 @@ Result: %3
         <location line="+59"/>
         <location filename="../gui/NEMainpage.cpp" line="-343"/>
         <source>Action</source>
-        <translation>Δράση</translation>
+        <translation>Ενέργεια</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1563,7 +1563,7 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>Mode</source>
-        <translation>Λειτουργία</translation>
+        <translation>Τρόπος παιχνιδιού</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1595,7 +1595,7 @@ Result: %3
         <location line="+29"/>
         <location filename="../gui/NEMainpage.cpp" line="-581"/>
         <source>Game ID</source>
-        <translation>Αναγνωριστικό παιχνιδιού</translation>
+        <translation>ID παιχνιδιού</translation>
     </message>
     <message>
         <location line="+174"/>
@@ -1605,12 +1605,12 @@ Result: %3
     <message>
         <location line="+29"/>
         <source>Game History</source>
-        <translation>Ιστορία Παιχνιδιού</translation>
+        <translation>Ιστορικό παιχνιδιών</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Saved games will appear here for replay and analysis.</source>
-        <translation>Τα αποθηκευμένα παιχνίδια θα εμφανιστούν εδώ για επανάληψη και ανάλυση.</translation>
+        <translation>Οι αποθηκευμένες παρτίδες θα εμφανίζονται εδώ για αναπαραγωγή και ανάλυση.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1618,7 +1618,7 @@ Result: %3
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
         <location line="+1392"/>
         <source>Review</source>
-        <translation>Επανεξέταση</translation>
+        <translation>Επισκόπηση</translation>
     </message>
     <message>
         <location line="-49"/>
@@ -1640,12 +1640,12 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>White</source>
-        <translation>Λευκό</translation>
+        <translation>Λευκά</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Black</source>
-        <translation>Μαύρο</translation>
+        <translation>Μαύρα</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1660,7 +1660,7 @@ Result: %3
     <message>
         <location line="+9"/>
         <source>Leaderboard</source>
-        <translation>Leaderboard</translation>
+        <translation>Κατάταξη</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1670,12 +1670,12 @@ Result: %3
     <message>
         <location line="+10"/>
         <source>Each game has its own leaderboard</source>
-        <translation>Κάθε παιχνίδι έχει τον δικό του βαθμολογικό πίνακα</translation>
+        <translation>Κάθε παιχνίδι έχει τη δική του κατάταξη</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Chess</source>
-        <translation>σκάκι</translation>
+        <translation>Σκάκι</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1687,7 +1687,7 @@ Result: %3
     <message>
         <location line="+23"/>
         <source>Standard Glicko-2 rating. A game is counted after both players publish the same signed result.</source>
-        <translation>Τυπική βαθμολογία Glicko-2. Ένα παιχνίδι μετράται αφού και οι δύο παίκτες δημοσιεύσουν το ίδιο υπογεγραμμένο αποτέλεσμα.</translation>
+        <translation>Τυπική βαθμολογία Glicko-2. Μια παρτίδα μετρά αφού και οι δύο παίκτες δημοσιεύσουν το ίδιο υπογεγραμμένο αποτέλεσμα.</translation>
     </message>
     <message>
         <location line="+80"/>
@@ -1697,17 +1697,17 @@ Result: %3
     <message>
         <location line="+3"/>
         <source>Board, pieces, sounds, notifications and identities of RetroChess</source>
-        <translation>Ταμπλό, κομμάτια, ήχοι, ειδοποιήσεις και ταυτότητες του RetroChess</translation>
+        <translation>Σκακιέρα, κομμάτια, ήχοι, ειδοποιήσεις και ταυτότητες του RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Backgammon settings...</source>
-        <translation>Ρυθμίσεις τάβλι...</translation>
+        <translation>Ρυθμίσεις για το τάβλι...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Board, sounds, invitations and debug settings of Backgammon</source>
-        <translation>Ρυθμίσεις πίνακα, ήχοι, προσκλήσεις και εντοπισμός σφαλμάτων του Backgammon</translation>
+        <translation>Ρυθμίσεις ταμπλό, ήχων, προσκλήσεων και αποσφαλμάτωσης για το τάβλι</translation>
     </message>
     <message>
         <location filename="../gui/NEMainpage.cpp" line="-819"/>
@@ -1720,12 +1720,12 @@ Result: %3
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
-        <translation>Φέρτε αυτό το ενεργό παράθυρο παιχνιδιού μπροστά</translation>
+        <translation>Μεταφορά αυτού του ενεργού παραθύρου παιχνιδιού μπροστά</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>Watch Game</source>
-        <translation>Παρακολουθήστε το παιχνίδι</translation>
+        <translation>Παρακολούθηση παρτίδας</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1733,7 +1733,7 @@ Result: %3
         <location line="+28"/>
         <location line="+75"/>
         <source>Watch this live chess game as a spectator</source>
-        <translation>Παρακολουθήστε αυτό το παιχνίδι σκακιού ζωντανά ως θεατής</translation>
+        <translation>Παρακολουθήστε ζωντανά αυτή την παρτίδα σκακιού ως θεατής</translation>
     </message>
     <message>
         <location line="-821"/>
@@ -1746,7 +1746,7 @@ Result: %3
         <location line="+838"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
-        <translation>Φέρτε αυτό το τάβλι στο μπροστινό μέρος</translation>
+        <translation>Μεταφορά αυτού του αγώνα ταβλιού μπροστά</translation>
     </message>
     <message>
         <location line="-772"/>
@@ -1757,7 +1757,7 @@ Result: %3
         <location line="+1717"/>
         <location line="+50"/>
         <source>Chess invitation</source>
-        <translation>Προσκλητήριο για σκάκι</translation>
+        <translation>Πρόσκληση για σκάκι</translation>
     </message>
     <message>
         <location line="-2280"/>
@@ -1767,7 +1767,7 @@ Result: %3
     <message>
         <location line="+165"/>
         <source>Delete (%1 games)</source>
-        <translation>Διαγραφή (%1 παιχνίδια)</translation>
+        <translation>Διαγραφή (%1 παρτίδες)</translation>
     </message>
     <message>
         <location line="+93"/>
@@ -1782,12 +1782,12 @@ Result: %3
     <message>
         <location line="+0"/>
         <source>Available</source>
-        <translation>Διαθέσιμο</translation>
+        <translation>Διαθέσιμος</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Playing</source>
-        <translation>Παίζοντας</translation>
+        <translation>Παίζει</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1812,12 +1812,12 @@ Result: %3
     <message>
         <location line="+2"/>
         <source>Invited to play %1. Click to accept.</source>
-        <translation>Προσκλήθηκε να παίξει %1. Κάντε κλικ για αποδοχή.</translation>
+        <translation>Πρόσκληση για %1. Κάντε κλικ για αποδοχή.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited by player. Click to accept and start the game.</source>
-        <translation>Προσκεκλημένος από παίκτη. Κάντε κλικ για αποδοχή και έναρξη του παιχνιδιού.</translation>
+        <translation>Πρόσκληση από παίκτη. Κάντε κλικ για αποδοχή και έναρξη της παρτίδας.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1827,12 +1827,12 @@ Result: %3
     <message>
         <location line="+2"/>
         <source>Backgammon invitation sent (%1). Click to cancel it.</source>
-        <translation>Στάλθηκε πρόσκληση για τάβλι (%1). Κάντε κλικ για να το ακυρώσετε.</translation>
+        <translation>Η πρόσκληση για τάβλι στάλθηκε (%1). Κάντε κλικ για ακύρωση.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to cancel invitation</source>
-        <translation>Κάντε κλικ για να ακυρώσετε την πρόσκληση</translation>
+        <translation>Κάντε κλικ για ακύρωση της πρόσκλησης</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -1843,12 +1843,12 @@ Result: %3
     <message>
         <location line="-1851"/>
         <source>Play</source>
-        <translation>Παίξτε</translation>
+        <translation>Αναπαραγωγή</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept %1 challenge</source>
-        <translation>Αποδεχτείτε την πρόκληση %1</translation>
+        <translation>Αποδοχή πρόκλησης %1</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1859,12 +1859,12 @@ Result: %3
         <location line="+1"/>
         <location line="+1810"/>
         <source>Invite to chess</source>
-        <translation>Πρόσκληση στο σκάκι</translation>
+        <translation>Πρόσκληση για σκάκι</translation>
     </message>
     <message>
         <location line="-1796"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
-        <translation>Επιλέξτε τη σκακιστική σας ταυτότητα στο Chess προφίλ πριν προσκαλέσετε παίκτες.</translation>
+        <translation>Επιλέξτε τη σκακιστική σας ταυτότητα στο προφίλ σκακιού πριν προσκαλέσετε παίκτες.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -1875,7 +1875,7 @@ Result: %3
     <message>
         <location line="-1841"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Βαθμολογία: %1 (%2, %3 παιχνίδια)</translation>
+        <translation>Βαθμολογία: %1 (%2, %3 παρτίδες)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1885,12 +1885,12 @@ Result: %3
     <message>
         <location line="+0"/>
         <source>Rated</source>
-        <translation>Βαθμολογήθηκε</translation>
+        <translation>Βαθμολογημένη</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Απόκλιση βαθμολογίας: %1 (χαμηλότερη σημαίνει πιο αξιόπιστη)</translation>
+        <translation>Απόκλιση βαθμολογίας: %1 (μικρότερη σημαίνει πιο αξιόπιστη)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1905,12 +1905,12 @@ Result: %3
     <message>
         <location line="+2"/>
         <source>Default rating: 1500 (Provisional, no games recorded yet)</source>
-        <translation>Προεπιλεγμένη βαθμολογία: 1500 (Προσωρινή, δεν έχουν εγγραφεί ακόμα παιχνίδια)</translation>
+        <translation>Προεπιλεγμένη βαθμολογία: 1500 (Προσωρινή, δεν υπάρχουν ακόμα παρτίδες)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Default RD: 350 (Provisional)</source>
-        <translation>Προεπιλεγμένο RD: 350 (Προσωρινό)</translation>
+        <translation>Προεπιλεγμένη RD: 350 (Προσωρινή)</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1922,12 +1922,12 @@ Result: %3
         <location line="-81"/>
         <location line="+82"/>
         <source>Casual</source>
-        <translation>Casual</translation>
+        <translation>Φιλική</translation>
     </message>
     <message>
         <location line="-77"/>
         <source>Sent / received</source>
-        <translation>Στάλθηκε / παραλήφθηκε</translation>
+        <translation>Στάλθηκε / ελήφθη</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1942,17 +1942,17 @@ Result: %3
     <message>
         <location line="+2"/>
         <source>Backgammon received</source>
-        <translation>Τάβλι έλαβε</translation>
+        <translation>Τάβλι: ελήφθη</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Backgammon sent</source>
-        <translation>Το τάβλι εστάλη</translation>
+        <translation>Τάβλι: στάλθηκε</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Reject the invitation (chess first, then Backgammon)</source>
-        <translation>Απόρριψη της πρόσκλησης (πρώτα σκάκι και μετά τάβλι)</translation>
+        <translation>Απόρριψη της πρόσκλησης (πρώτα σκάκι, μετά τάβλι)</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -1967,7 +1967,7 @@ Result: %3
     <message>
         <location line="+9"/>
         <source>Waiting for opponent</source>
-        <translation>Περιμένοντας τον αντίπαλο</translation>
+        <translation>Αναμονή αντιπάλου</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -1983,24 +1983,24 @@ Result: %3
     <message>
         <location line="-1601"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
-        <translation>Οι αποθηκευμένες επαφές σκακιού διατηρούν όλους τους αποθηκευμένους παίκτες, συμπεριλαμβανομένων των επαφών εκτός σύνδεσης. Οι διαθέσιμοι ή προσκεκλημένοι παίκτες εμφανίζουν παίκτες έτοιμους για ένα παιχνίδι και εισερχόμενες ή εξερχόμενες προσκλήσεις. Κάντε δεξί κλικ ή διπλό κλικ σε ένα πρόγραμμα αναπαραγωγής για ενέργειες.</translation>
+        <translation>Οι αποθηκευμένες επαφές σκακιού κρατούν όλους τους αποθηκευμένους παίκτες, ακόμα και όσους είναι εκτός σύνδεσης. Οι διαθέσιμοι ή προσκεκλημένοι παίκτες δείχνουν όσους είναι έτοιμοι για παρτίδα και τις εισερχόμενες ή εξερχόμενες προσκλήσεις. Κάντε δεξί ή διπλό κλικ σε έναν παίκτη για ενέργειες.</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Watch</source>
-        <translation>Παρακολουθήστε</translation>
+        <translation>Παρακολούθηση</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+73"/>
         <source>%1 — %2 (Contact Match)</source>
-        <translation>%1 — %2 (Αντιστοίχιση επαφής)</translation>
+        <translation>%1 — %2 (αγώνας επαφών)</translation>
     </message>
     <message>
         <location line="-69"/>
         <location line="+80"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
-        <translation>Ενεργή αντιστοίχιση μεταξύ %1 (%2) και %3 (%4)</translation>
+        <translation>Ενεργός αγώνας μεταξύ %1 (%2) και %3 (%4)</translation>
     </message>
     <message>
         <location line="-43"/>
@@ -2010,102 +2010,102 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Backgammon match between %1 (%2) and %3 (%4)</source>
-        <translation>Αγώνας τάβλι μεταξύ %1 (%2) και %3 (%4)</translation>
+        <translation>Αγώνας ταβλιού μεταξύ %1 (%2) και %3 (%4)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon matches cannot be watched</source>
-        <translation>Οι αγώνες τάβλι δεν μπορούν να παρακολουθηθούν</translation>
+        <translation>Δεν είναι δυνατή η παρακολούθηση αγώνων ταβλιού</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>White: %1 — Black: %2 (%3)</source>
-        <translation>Λευκό: %1 — Μαύρο: %2 (%3)</translation>
+        <translation>Λευκά: %1 — Μαύρα: %2 (%3)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your Backgammon match: %1</source>
-        <translation>Ο αγώνας σας στο τάβλι: %1</translation>
+        <translation>Ο αγώνας ταβλιού σας: %1</translation>
     </message>
     <message>
         <location line="+76"/>
         <location line="+49"/>
         <source>Connected to the official RetroChess lobby.</source>
-        <translation>Συνδεδεμένο με το επίσημο λόμπι του RetroChess.</translation>
+        <translation>Συνδεθήκατε στο επίσημο λόμπι του RetroChess.</translation>
     </message>
     <message>
         <location line="-32"/>
         <source>Searching for official lobby 0174BD3E49231CDA…</source>
-        <translation>Αναζήτηση για επίσημο λόμπι 0174BD3E49231CDA…</translation>
+        <translation>Αναζήτηση του επίσημου λόμπι 0174BD3E49231CDA…</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>A PGP-linked GXS identity is required to join this lobby.</source>
-        <translation>Απαιτείται ταυτότητα GXS συνδεδεμένη με PGP για συμμετοχή σε αυτό το λόμπι.</translation>
+        <translation>Απαιτείται ταυτότητα GXS συνδεδεμένη με PGP για την είσοδο σε αυτό το λόμπι.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The official lobby was found, but joining failed. Retrying…</source>
-        <translation>Το επίσημο λόμπι βρέθηκε, αλλά η ένταξη απέτυχε. Επανάληψη προσπάθειας…</translation>
+        <translation>Το επίσημο λόμπι βρέθηκε, αλλά η είσοδος απέτυχε. Νέα προσπάθεια…</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>The official lobby could not be opened.</source>
-        <translation>Το επίσημο λόμπι δεν μπορούσε να ανοίξει.</translation>
+        <translation>Δεν ήταν δυνατό το άνοιγμα του επίσημου λόμπι.</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. Longer matches count more. A match counts after both players exchange matching signed receipts.</source>
-        <translation>Αξιολογήσεις FIBS για αγώνες Backgammon και Long Nardy, συγχρονισμένες μέσω τούνελ GXS. Τα ματς μεγαλύτερης διάρκειας μετρούν περισσότερο. Ένας αγώνας μετράει αφού και οι δύο παίκτες ανταλλάξουν αντίστοιχες υπογεγραμμένες αποδείξεις.</translation>
+        <translation>Βαθμολογίες FIBS για αγώνες ταβλιού και μακριού νάρντι, συγχρονισμένες μέσω σηράγγων GXS. Οι μεγαλύτεροι αγώνες μετρούν περισσότερο. Ένας αγώνας μετρά αφού οι δύο παίκτες ανταλλάξουν υπογεγραμμένες αποδείξεις που συμφωνούν.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts.</source>
-        <translation>Τυπικές αξιολογήσεις Glicko-2 συγχρονισμένες μέσω τούνελ GXS. Τα παιχνίδια μετράνε αφού και οι δύο παίκτες ανταλλάξουν αντίστοιχες υπογεγραμμένες αποδείξεις.</translation>
+        <translation>Τυπικές βαθμολογίες Glicko-2 συγχρονισμένες μέσω σηράγγων GXS. Οι παρτίδες μετρούν αφού οι δύο παίκτες ανταλλάξουν υπογεγραμμένες αποδείξεις που συμφωνούν.</translation>
     </message>
     <message>
         <location line="+150"/>
         <location line="+276"/>
         <source>Waiting for opponent to accept rematch</source>
-        <translation>Περιμένοντας τον αντίπαλο να δεχτεί τον ρεβάνς</translation>
+        <translation>Αναμονή να δεχτεί ο αντίπαλος τη ρεβάνς</translation>
     </message>
     <message>
         <location line="-262"/>
         <location line="+194"/>
         <source>Rematch</source>
-        <translation>ρεβάνς</translation>
+        <translation>Ρεβάνς</translation>
     </message>
     <message>
         <location line="-194"/>
         <location line="+194"/>
         <source>Your opponent requests a rematch. Accept?</source>
-        <translation>Ο αντίπαλός σας ζητά ρεβάνς. Αποδέχομαι;</translation>
+        <translation>Ο αντίπαλος ζητά ρεβάνς. Αποδοχή;</translation>
     </message>
     <message>
         <location line="+184"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Όνομα ταυτότητας: %1&lt;br/&gt;Αναγνωριστικό ταυτότητας: %2</translation>
+        <translation>Όνομα ταυτότητας: %1&lt;br/&gt;ID ταυτότητας: %2</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Review and replay this game</source>
-        <translation>Ελέγξτε και επαναλάβετε αυτό το παιχνίδι</translation>
+        <translation>Επισκόπηση και αναπαραγωγή αυτής της παρτίδας</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Double-click a saved game to replay every position.</source>
-        <translation>Κάντε διπλό κλικ σε ένα αποθηκευμένο παιχνίδι για να επαναλάβετε κάθε θέση.</translation>
+        <translation>Κάντε διπλό κλικ σε μια αποθηκευμένη παρτίδα για αναπαραγωγή κάθε θέσης.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No saved games yet. Finished and interrupted games will appear here.</source>
-        <translation>Δεν υπάρχουν ακόμα αποθηκευμένα παιχνίδια. Τα παιχνίδια που έχουν τελειώσει και διακοπεί θα εμφανιστούν εδώ.</translation>
+        <translation>Δεν υπάρχουν ακόμα αποθηκευμένες παρτίδες. Οι ολοκληρωμένες και οι διακοπείσες παρτίδες θα εμφανίζονται εδώ.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+16"/>
         <source>Export chess game</source>
-        <translation>Εξαγωγή παιχνίδι σκακιού</translation>
+        <translation>Εξαγωγή παρτίδας σκακιού</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -2120,22 +2120,22 @@ Result: %3
     <message>
         <location line="+11"/>
         <source>Delete saved game</source>
-        <translation>Διαγραφή αποθηκευμένου παιχνιδιού</translation>
+        <translation>Διαγραφή αποθηκευμένης παρτίδας</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the saved game between %1 and %2?</source>
-        <translation>Διαγραφή του αποθηκευμένου παιχνιδιού μεταξύ %1 και %2;</translation>
+        <translation>Διαγραφή της αποθηκευμένης παρτίδας μεταξύ %1 και %2;</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Delete saved games</source>
-        <translation>Διαγραφή αποθηκευμένων παιχνιδιών</translation>
+        <translation>Διαγραφή αποθηκευμένων παρτίδων</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Delete the %1 selected saved games?</source>
-        <translation>Διαγραφή των %1 επιλεγμένων αποθηκευμένων παιχνιδιών;</translation>
+        <translation>Διαγραφή των %1 επιλεγμένων αποθηκευμένων παρτίδων;</translation>
     </message>
     <message>
         <location line="+247"/>
@@ -2149,7 +2149,7 @@ Result: %3
         <location line="+374"/>
         <location line="+8"/>
         <source>Show only online chess players</source>
-        <translation>Εμφάνιση μόνο διαδικτυακών σκακιστών</translation>
+        <translation>Εμφάνιση μόνο σκακιστών σε σύνδεση</translation>
     </message>
     <message>
         <location line="-238"/>
@@ -2164,12 +2164,12 @@ Result: %3
     <message>
         <location line="+8"/>
         <source>Show column …</source>
-        <translation>Εμφάνιση στήλης…</translation>
+        <translation>Εμφάνιση στήλης …</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Fit Splitter to Columns</source>
-        <translation>Προσαρμογή διαχωριστή σε στήλες</translation>
+        <translation>Προσαρμογή διαχωριστικού στις στήλες</translation>
     </message>
     <message>
         <location line="+68"/>
@@ -2179,7 +2179,7 @@ Result: %3
     <message>
         <location line="+4"/>
         <source>Accept invitation</source>
-        <translation>Αποδεχτείτε την πρόσκληση</translation>
+        <translation>Αποδοχή πρόσκλησης</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2189,17 +2189,17 @@ Result: %3
     <message>
         <location line="+3"/>
         <source>Start private chat</source>
-        <translation>Ξεκινήστε την ιδιωτική συνομιλία</translation>
+        <translation>Έναρξη ιδιωτικής συνομιλίας</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Remove chess contact</source>
-        <translation>Αφαιρέστε τη σκακιστική επαφή</translation>
+        <translation>Αφαίρεση επαφής σκακιού</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Save chess contact</source>
-        <translation>Αποθήκευση σκακιστικής επαφής</translation>
+        <translation>Αποθήκευση επαφής σκακιού</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -2209,7 +2209,7 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Please select or create an identity before starting a private chat.</source>
-        <translation>Επιλέξτε ή δημιουργήστε μια ταυτότητα πριν ξεκινήσετε μια ιδιωτική συνομιλία.</translation>
+        <translation>Επιλέξτε ή δημιουργήστε μια ταυτότητα πριν ξεκινήσετε ιδιωτική συνομιλία.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2219,7 +2219,7 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Signature mismatch.</source>
-        <translation>Αναντιστοιχία υπογραφής.</translation>
+        <translation>Η υπογραφή δεν ταιριάζει.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2229,7 +2229,7 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Unknown hash.</source>
-        <translation>Άγνωστος κατακερματισμός.</translation>
+        <translation>Άγνωστο hash.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2244,7 +2244,7 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Private chat could not be initiated: %1 (code %2)</source>
-        <translation>Δεν ήταν δυνατή η έναρξη της ιδιωτικής συνομιλίας: %1 (κωδικός %2)</translation>
+        <translation>Δεν ήταν δυνατή η έναρξη ιδιωτικής συνομιλίας: %1 (κωδικός %2)</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -2259,12 +2259,12 @@ Result: %3
     <message>
         <location line="+68"/>
         <source>Create lobby game</source>
-        <translation>Δημιουργήστε παιχνίδι λόμπι</translation>
+        <translation>Δημιουργία παιχνιδιού στο λόμπι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select your chess identity in Chess profile before creating a game.</source>
-        <translation>Επιλέξτε τη σκακιστική σας ταυτότητα στο προφίλ σκακιού πριν δημιουργήσετε ένα παιχνίδι.</translation>
+        <translation>Επιλέξτε τη σκακιστική σας ταυτότητα στο προφίλ σκακιού πριν δημιουργήσετε παιχνίδι.</translation>
     </message>
 </context>
 <context>
@@ -2272,7 +2272,7 @@ Result: %3
     <message>
         <location filename="../RetroChessPlugin.cpp" line="+158"/>
         <source>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</source>
-        <translation>&lt;h3&gt;Πρόσθετο RetroShare RetroChess&lt;/h3&gt;</translation>
+        <translation>&lt;h3&gt;Πρόσθετο RetroChess για το RetroShare&lt;/h3&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2282,22 +2282,22 @@ Result: %3
     <message>
         <location line="+4"/>
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
-        <translation>&lt;br/&gt; *Συνεισφέροντες: Chozabu,Texas-C&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;  *Συνεισφέροντες:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;Η προσθήκη RetroChess προσθέτει online σκάκι και τάβλι στο RetroShare.&lt;UL&gt;</translation>
+        <translation>&lt;br/&gt;Το πρόσθετο RetroChess προσθέτει διαδικτυακό σκάκι και τάβλι στο RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
-        <translation>Δεν ήταν δυνατή η αποστολή αποδοχής</translation>
+        <translation>Δεν ήταν δυνατή η αποστολή της αποδοχής</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Game start timed out</source>
-        <translation>Λήξη χρονικού ορίου έναρξης του παιχνιδιού</translation>
+        <translation>Έληξε ο χρόνος για την έναρξη του παιχνιδιού</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2307,12 +2307,12 @@ Result: %3
     <message>
         <location line="+8"/>
         <source>Could not send invitation</source>
-        <translation>Δεν ήταν δυνατή η αποστολή πρόσκλησης</translation>
+        <translation>Δεν ήταν δυνατή η αποστολή της πρόσκλησης</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Connect Four</source>
-        <translation>Συνδέστε το Four</translation>
+        <translation>Σκορ 4</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2337,12 +2337,12 @@ Result: %3
     <message>
         <location line="+38"/>
         <source>Your opponent resigned.</source>
-        <translation>Ο αντίπαλός σου παραιτήθηκε.</translation>
+        <translation>Ο αντίπαλος παραιτήθηκε.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left the game.</source>
-        <translation>Ο αντίπαλός σου έφυγε από το παιχνίδι.</translation>
+        <translation>Ο αντίπαλος αποχώρησε από το παιχνίδι.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2352,7 +2352,7 @@ Result: %3
     <message>
         <location line="+25"/>
         <source>Invite to Connect Four</source>
-        <translation>Πρόσκληση στο Connect Four</translation>
+        <translation>Πρόσκληση για Σκορ 4</translation>
     </message>
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="+71"/>
@@ -2368,52 +2368,52 @@ Result: %3
     <message>
         <location line="+38"/>
         <source>Invite to Backgammon</source>
-        <translation>Πρόσκληση στο τάβλι</translation>
+        <translation>Πρόσκληση για τάβλι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invite to Backgammon (use the Backgammon plugin)</source>
-        <translation>Πρόσκληση στο Backgammon (χρησιμοποιήστε την προσθήκη Backgammon)</translation>
+        <translation>Πρόσκληση για τάβλι (με το πρόσθετο για το τάβλι)</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Long Nardy</source>
-        <translation>Λονγκ Νάρντι</translation>
+        <translation>Μακρύ νάρντι</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1, 1 point</source>
-        <translation>%1, 1 βαθμός</translation>
+        <translation>%1, 1 πόντος</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1, %2 points</source>
-        <translation>%1, %2 βαθμοί</translation>
+        <translation>%1, %2 πόντοι</translation>
     </message>
     <message>
         <location line="+138"/>
         <source>You</source>
-        <translation>Εσύ</translation>
+        <translation>Εσείς</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+104"/>
         <source>In</source>
-        <translation>Σε</translation>
+        <translation>Εισερχόμενα</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Out</source>
-        <translation>Έξω</translation>
+        <translation>Εξερχόμενα</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dropped</source>
-        <translation>Έπεσε</translation>
+        <translation>Απορρίφθηκε</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tunnel</source>
-        <translation>σήραγγα</translation>
+        <translation>Σήραγγα</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2428,17 +2428,17 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Down – looking for a route</source>
-        <translation>Κάτω – αναζήτηση διαδρομής</translation>
+        <translation>Εκτός λειτουργίας – αναζήτηση διαδρομής</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Can talk</source>
-        <translation>Μπορεί να μιλήσει</translation>
+        <translation>Μπορεί να επικοινωνεί</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remotely closed</source>
-        <translation>Κλειστό από απόσταση</translation>
+        <translation>Έκλεισε από την άλλη πλευρά</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2453,17 +2453,17 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>%1 s</source>
-        <translation>%1 s</translation>
+        <translation>%1 δ</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 min</source>
-        <translation>%1 min</translation>
+        <translation>%1 λ</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 h</source>
-        <translation>%1 h</translation>
+        <translation>%1 ώ</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2478,17 +2478,17 @@ Result: %3
     <message>
         <location line="+6"/>
         <source>FEN must contain eight ranks</source>
-        <translation>Το FEN πρέπει να περιέχει οκτώ βαθμίδες</translation>
+        <translation>Το FEN πρέπει να περιέχει οκτώ γραμμές</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>FEN contains an invalid piece or rank</source>
-        <translation>Το FEN περιέχει μη έγκυρο κομμάτι ή κατάταξη</translation>
+        <translation>Το FEN περιέχει μη έγκυρο κομμάτι ή γραμμή</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Every FEN rank must contain eight squares</source>
-        <translation>Κάθε κατάταξη FEN πρέπει να περιέχει οκτώ τετράγωνα</translation>
+        <translation>Κάθε γραμμή του FEN πρέπει να περιέχει οκτώ τετράγωνα</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2498,52 +2498,52 @@ Result: %3
     <message>
         <location line="+4"/>
         <source>Invalid side-to-move field</source>
-        <translation>Μη έγκυρο πεδίο side-to-move</translation>
+        <translation>Μη έγκυρο πεδίο πλευράς που έχει σειρά</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid castling rights</source>
-        <translation>Μη έγκυρα δικαιώματα castling</translation>
+        <translation>Μη έγκυρα δικαιώματα ροκέ</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid en-passant square</source>
-        <translation>Μη έγκυρο τετράγωνο en-passant</translation>
+        <translation>Μη έγκυρο τετράγωνο αν πασάν</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters</source>
-        <translation>Μη έγκυροι μετρητές κίνησης FEN</translation>
+        <translation>Μη έγκυροι μετρητές κινήσεων FEN</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Move contains an invalid square</source>
-        <translation>Η μετακίνηση περιέχει ένα μη έγκυρο τετράγωνο</translation>
+        <translation>Η κίνηση περιέχει μη έγκυρο τετράγωνο</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Source square is empty</source>
-        <translation>Το τετράγωνο της πηγής είναι κενό</translation>
+        <translation>Το τετράγωνο αφετηρίας είναι κενό</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wrong side to move</source>
-        <translation>Λάθος πλευρά για κίνηση</translation>
+        <translation>Δεν είναι η σειρά αυτής της πλευράς</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Destination contains a friendly piece</source>
-        <translation>Ο προορισμός περιέχει ένα φιλικό κομμάτι</translation>
+        <translation>Στον προορισμό υπάρχει δικό σας κομμάτι</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Piece cannot legally reach the destination</source>
-        <translation>Το κομμάτι δεν μπορεί να φτάσει νόμιμα στον προορισμό</translation>
+        <translation>Το κομμάτι δεν μπορεί να φτάσει στον προορισμό σύμφωνα με τους κανόνες</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Move leaves the king in check</source>
-        <translation>Η κίνηση αφήνει τον βασιλιά υπό έλεγχο</translation>
+        <translation>Η κίνηση αφήνει τον βασιλιά σε σαχ</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="+225"/>
@@ -2578,12 +2578,12 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Checkers</source>
-        <translation>πούλια</translation>
+        <translation>Καρό</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Purple</source>
-        <translation>Μωβ</translation>
+        <translation>Μοβ</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2621,12 +2621,12 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Long Nardy, 1 point</source>
-        <translation>Λονγκ Νάρντι, 1 πόντος</translation>
+        <translation>Μακρύ νάρντι, 1 πόντος</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 3 points</source>
-        <translation>Λονγκ Νάρντι, 3 πόντοι</translation>
+        <translation>Μακρύ νάρντι, 3 πόντοι</translation>
     </message>
 </context>
 <context>
@@ -2634,7 +2634,7 @@ Result: %3
     <message>
         <location filename="../gui/RetroChessChatWidgetHolder.cpp" line="+93"/>
         <source>Invite to Chess</source>
-        <translation>Πρόσκληση στο Σκάκι</translation>
+        <translation>Πρόσκληση για σκάκι</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -2644,18 +2644,18 @@ Result: %3
         <location line="+50"/>
         <location line="+98"/>
         <source>Chess Status</source>
-        <translation>Σκακιστική Κατάσταση</translation>
+        <translation>Κατάσταση σκακιού</translation>
     </message>
     <message>
         <location line="-307"/>
         <location line="+160"/>
         <source>%1 is currently busy and cannot accept a chess invitation.</source>
-        <translation>Ο %1 είναι απασχολημένος αυτήν τη στιγμή και δεν μπορεί να δεχτεί μια πρόσκληση για σκάκι.</translation>
+        <translation>Ο/Η %1 είναι απασχολημένος/η και δεν μπορεί να δεχτεί πρόσκληση για σκάκι.</translation>
     </message>
     <message>
         <location line="-142"/>
         <source>%1 inviting you to start Chess. Do you want to accept or decline the invitation?</source>
-        <translation>%1 σας προσκαλεί να ξεκινήσετε το Σκάκι. Θέλετε να αποδεχτείτε ή να απορρίψετε την πρόσκληση;</translation>
+        <translation>Ο/Η %1 σας προσκαλεί να ξεκινήσετε μια παρτίδα σκάκι. Θέλετε να αποδεχτείτε ή να απορρίψετε την πρόσκληση;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2667,19 +2667,19 @@ Result: %3
         <location line="+87"/>
         <source>%1 is inviting you to play chess. Do you want to accept?
 </source>
-        <translation>Το %1 σας προσκαλεί να παίξετε σκάκι. Θέλετε να δεχτείτε;
+        <translation>Ο/Η %1 σας προσκαλεί να παίξετε σκάκι. Θέλετε να αποδεχτείτε;
 </translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+1"/>
         <source>Accept chess invite</source>
-        <translation>Αποδεχτείτε την πρόσκληση για σκάκι</translation>
+        <translation>Αποδοχή πρόσκλησης για σκάκι</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>RetroChess invitation is being prepared...</source>
-        <translation>Ετοιμάζεται πρόσκληση RetroChess...</translation>
+        <translation>Προετοιμάζεται η πρόσκληση RetroChess...</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2687,37 +2687,37 @@ Result: %3
         <location line="+6"/>
         <location line="+90"/>
         <source>RetroChess</source>
-        <translation>Ρετρόσκάκι</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="-104"/>
         <source>Chess invite could not be sent. Please wait for the connection and try again.</source>
-        <translation>Δεν ήταν δυνατή η αποστολή της πρόσκλησης για σκάκι. Περιμένετε για τη σύνδεση και δοκιμάστε ξανά.</translation>
+        <translation>Δεν ήταν δυνατή η αποστολή της πρόσκλησης για σκάκι. Περιμένετε τη σύνδεση και δοκιμάστε ξανά.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Chess invite queued for %1 — will send when connection is ready.</source>
-        <translation>Η πρόσκληση για σκάκι βρίσκεται στην ουρά για %1 — θα σταλεί όταν η σύνδεση είναι έτοιμη.</translation>
+        <translation>Η πρόσκληση για σκάκι προς %1 είναι σε αναμονή — θα σταλεί όταν η σύνδεση είναι έτοιμη.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Chess invite queued — connecting to contact, will send automatically...</source>
-        <translation>Η πρόσκληση για σκάκι βρίσκεται στην ουρά — σύνδεση με επαφή, θα σταλεί αυτόματα...</translation>
+        <translation>Η πρόσκληση για σκάκι είναι σε αναμονή — σύνδεση με την επαφή, θα σταλεί αυτόματα...</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You&apos;re now inviting %1 to play Chess</source>
-        <translation>Τώρα προσκαλείτε τον %1 να παίξει Σκάκι</translation>
+        <translation>Προσκαλείτε τώρα τον/την %1 να παίξει σκάκι</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Connection to chess partner was lost. You can invite them again.</source>
-        <translation>Η σύνδεση με τον συνεργάτη του σκακιού χάθηκε. Μπορείτε να τους προσκαλέσετε ξανά.</translation>
+        <translation>Η σύνδεση με τον συμπαίκτη σας χάθηκε. Μπορείτε να τον προσκαλέσετε ξανά.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>%1 left the chess game. The game has ended.</source>
-        <translation>Ο %1 αποχώρησε από την παρτίδα σκακιού. Το παιχνίδι τελείωσε.</translation>
+        <translation>Ο/Η %1 αποχώρησε από την παρτίδα σκακιού. Η παρτίδα έληξε.</translation>
     </message>
 </context>
 <context>
@@ -2725,12 +2725,12 @@ Result: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.ui" line="+14"/>
         <source>RetroChess – Debug</source>
-        <translation>RetroChess – Εντοπισμός σφαλμάτων</translation>
+        <translation>RetroChess – Αποσφαλμάτωση</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Traffic</source>
-        <translation>Κυκλοφορία</translation>
+        <translation>Κίνηση δεδομένων</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -2740,12 +2740,12 @@ Result: %3
     <message>
         <location line="+10"/>
         <source>Show only one area of RetroChess</source>
-        <translation>Εμφάνιση μόνο μιας περιοχής του RetroChess</translation>
+        <translation>Εμφάνιση μόνο ενός τομέα του RetroChess</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Failed sends, dropped or ignored packets, timeouts, tunnels going down, desynchronizations</source>
-        <translation>Αποτυχημένες αποστολές, πακέτα που απορρίφθηκαν ή αγνοήθηκαν, χρονικά όρια, σήραγγες που πέφτουν, αποσυγχρονισμοί</translation>
+        <translation>Αποτυχημένες αποστολές, πακέτα που απορρίφθηκαν ή αγνοήθηκαν, λήξεις χρόνου, πτώσεις σηράγγων, απώλειες συγχρονισμού</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2755,7 +2755,7 @@ Result: %3
     <message>
         <location line="+7"/>
         <source>Stop adding new lines; they are added when you uncheck it</source>
-        <translation>Σταματήστε να προσθέτετε νέες γραμμές. προστίθενται όταν το καταργείτε</translation>
+        <translation>Διακοπή προσθήκης νέων γραμμών· προστίθενται όταν καταργήσετε την επιλογή</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2765,22 +2765,22 @@ Result: %3
     <message>
         <location line="+20"/>
         <source>Copy the shown lines, e.g. to send them to a developer</source>
-        <translation>Αντιγράψτε τις εμφανιζόμενες γραμμές, π.χ. για να τα στείλετε σε έναν προγραμματιστή</translation>
+        <translation>Αντιγραφή των γραμμών που εμφανίζονται, π.χ. για αποστολή σε προγραμματιστή</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy all</source>
-        <translation>Αντιγράψτε όλα</translation>
+        <translation>Αντιγραφή όλων</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forget all lines kept so far</source>
-        <translation>Ξεχάστε όλες τις γραμμές που κρατήθηκαν μέχρι τώρα</translation>
+        <translation>Διαγραφή όλων των γραμμών που έχουν κρατηθεί ως τώρα</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Clear</source>
-        <translation>Καθαρό</translation>
+        <translation>Εκκαθάριση</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -2795,20 +2795,20 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>Area</source>
-        <translation>Περιοχή</translation>
+        <translation>Τομέας</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+78"/>
         <source>Peer</source>
-        <translation>Ομότιμος</translation>
+        <translation>Άλλη πλευρά</translation>
     </message>
     <message>
         <location line="-73"/>
         <location line="+68"/>
         <location line="+128"/>
         <source>Tunnel</source>
-        <translation>σήραγγα</translation>
+        <translation>Σήραγγα</translation>
     </message>
     <message>
         <location line="-191"/>
@@ -2818,7 +2818,7 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>Bytes</source>
-        <translation>Bytes</translation>
+        <translation>Byte</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2833,13 +2833,13 @@ Result: %3
     <message>
         <location line="+21"/>
         <source>GXS tunnels used by RetroChess. &quot;RetroChess&quot; says what the tunnel is used for. &quot;Pending&quot; packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
-        <translation>Σήραγγες GXS που χρησιμοποιούνται από την RetroChess. Το &quot;RetroChess&quot; λέει σε τι χρησιμοποιείται το τούνελ. Τα πακέτα &quot;σε εκκρεμότητα&quot; στάλθηκαν αλλά δεν έχουν αναγνωριστεί ακόμη από την άλλη πλευρά. Τα σύνολα byte περιλαμβάνουν τη διαχείριση σήραγγας και άλλες υπηρεσίες που μοιράζονται τη σήραγγα.</translation>
+        <translation>Σήραγγες GXS που χρησιμοποιεί το RetroChess. Το «RetroChess» δείχνει σε τι χρησιμεύει η σήραγγα. Τα πακέτα «Σε εκκρεμότητα» στάλθηκαν αλλά δεν έχουν επιβεβαιωθεί ακόμα από την άλλη πλευρά. Τα σύνολα byte περιλαμβάνουν τη διαχείριση της σήραγγας και άλλες υπηρεσίες που τη μοιράζονται.</translation>
     </message>
     <message>
         <location line="+33"/>
         <location line="+88"/>
         <source>Own identity</source>
-        <translation>Δική ταυτότητα</translation>
+        <translation>Δική μου ταυτότητα</translation>
     </message>
     <message>
         <location line="-83"/>
@@ -2854,7 +2854,7 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>RetroChess</source>
-        <translation>Ρετρόσκάκι</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2864,12 +2864,12 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>Bytes out</source>
-        <translation>Bytes έξω</translation>
+        <translation>Εξερχόμενα byte</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes in</source>
-        <translation>Bytes σε</translation>
+        <translation>Εισερχόμενα byte</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -2879,12 +2879,12 @@ Result: %3
     <message>
         <location line="+21"/>
         <source>Every chess contact and every identity RetroChess has a tunnel, game or invitation with. Presence is checked with a probe over the tunnel; after 7 probes in a row without answer the contact is dormant and checked rarely.</source>
-        <translation>Κάθε σκακιστική επαφή και κάθε ταυτότητα Το RetroChess έχει ένα τούνελ, παιχνίδι ή πρόσκληση με. Η παρουσία ελέγχεται με έναν καθετήρα πάνω από τη σήραγγα. μετά από 7 συνεχείς ανιχνευτές χωρίς απάντηση η επαφή είναι αδρανής και ελέγχεται σπάνια.</translation>
+        <translation>Κάθε επαφή σκακιού και κάθε ταυτότητα με την οποία το RetroChess έχει σήραγγα, παιχνίδι ή πρόσκληση. Η παρουσία ελέγχεται με ερώτημα μέσω της σήραγγας· μετά από 7 συνεχόμενα ερωτήματα χωρίς απάντηση, η επαφή θεωρείται αδρανής και ελέγχεται σπάνια.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Contact</source>
-        <translation>Επικοινωνία</translation>
+        <translation>Επαφή</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2904,12 +2904,12 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>Next probe</source>
-        <translation>Επόμενος ανιχνευτής</translation>
+        <translation>Επόμενο ερώτημα</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Reply due</source>
-        <translation>Απάντηση οφειλόμενη</translation>
+        <translation>Αναμενόμενη απάντηση</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2929,22 +2929,22 @@ Result: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+25"/>
         <source>All areas</source>
-        <translation>Όλες οι περιοχές</translation>
+        <translation>Όλοι οι τομείς</translation>
     </message>
     <message>
         <location line="+136"/>
         <source>%1 packets in, %2 out, %3 problems</source>
-        <translation>%1 πακέτα μέσα, %2 έξω, %3 προβλήματα</translation>
+        <translation>%1 πακέτα εισερχόμενα, %2 εξερχόμενα, %3 προβλήματα</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>we opened it</source>
-        <translation>το ανοίξαμε</translation>
+        <translation>την ανοίξαμε εμείς</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>opened by the peer</source>
-        <translation>άνοιξε ο συνομήλικος</translation>
+        <translation>την άνοιξε η άλλη πλευρά</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2955,12 +2955,12 @@ Result: %3
     <message>
         <location line="+6"/>
         <source>no GXS tunnels used by RetroChess or Backgammon</source>
-        <translation>δεν υπάρχουν σήραγγες GXS που χρησιμοποιούνται από το RetroChess ή το Backgammon</translation>
+        <translation>το RetroChess και το τάβλι δεν χρησιμοποιούν καμία σήραγγα GXS</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>tunnel statistics are unavailable</source>
-        <translation>Τα στατιστικά στοιχεία της σήραγγας δεν είναι διαθέσιμα</translation>
+        <translation>τα στατιστικά σηράγγων δεν είναι διαθέσιμα</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -2970,7 +2970,7 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>, waiting for the peer to dial</source>
-        <translation>, περιμένοντας να καλέσει ο ομότιμος</translation>
+        <translation>, αναμονή να συνδεθεί η άλλη πλευρά</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2980,7 +2980,7 @@ Result: %3
     <message>
         <location line="+0"/>
         <source>%1 ago</source>
-        <translation>%1 πριν</translation>
+        <translation>πριν από %1</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2991,7 +2991,7 @@ Result: %3
     <message>
         <location line="-1"/>
         <source>now / running</source>
-        <translation>τώρα / τρέχει</translation>
+        <translation>τώρα / σε εξέλιξη</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3001,20 +3001,20 @@ Result: %3
     <message>
         <location line="+7"/>
         <source>gone</source>
-        <translation>έφυγε</translation>
+        <translation>χάθηκε</translation>
     </message>
     <message numerus="yes">
         <location line="+4"/>
         <source>, %n not acknowledged</source>
         <translation>
-            <numerusform>, %n δεν αναγνωρίζεται</numerusform>
-            <numerusform>, %n δεν αναγνωρίζεται</numerusform>
+            <numerusform>, %n χωρίς επιβεβαίωση</numerusform>
+            <numerusform>, %n χωρίς επιβεβαίωση</numerusform>
         </translation>
     </message>
     <message>
         <location line="+12"/>
         <source>no chess contacts, games or invitations, no Backgammon matches</source>
-        <translation>χωρίς επαφές στο σκάκι, παιχνίδια ή προσκλήσεις, χωρίς αγώνες τάβλι</translation>
+        <translation>καμία επαφή, παρτίδα ή πρόσκληση για σκάκι, κανένας αγώνας ταβλιού</translation>
     </message>
 </context>
 <context>
@@ -3042,7 +3042,7 @@ Result: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Rated</source>
-        <translation>Βαθμολογήθηκε</translation>
+        <translation>Βαθμολογημένη</translation>
     </message>
     <message>
         <location line="-138"/>
@@ -3054,12 +3054,12 @@ Result: %3
         <location line="-21"/>
         <location line="+21"/>
         <source>Games</source>
-        <translation>Παιχνίδια</translation>
+        <translation>Παρτίδες</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>ID:</source>
-        <translation>Αναγνωριστικό:</translation>
+        <translation>ID:</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -3087,13 +3087,13 @@ Result: %3
         <location line="+1"/>
         <location line="+3"/>
         <source>W</source>
-        <translation>W</translation>
+        <translation>Ν</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>L</source>
-        <translation>Λ</translation>
+        <translation>Η</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -3105,37 +3105,37 @@ Result: %3
         <location line="-3"/>
         <location line="+3"/>
         <source>Last played</source>
-        <translation>Τελευταίο παιχνίδι</translation>
+        <translation>Τελευταία παρτίδα</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>D</source>
-        <translation>Δ</translation>
+        <translation>Ι</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Όνομα ταυτότητας: %1&lt;br/&gt;Αναγνωριστικό ταυτότητας: %2</translation>
+        <translation>Όνομα ταυτότητας: %1&lt;br/&gt;ID ταυτότητας: %2</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>FIBS rating: %1 (%2, %3 matches)</source>
-        <translation>Αξιολόγηση FIBS: %1 (%2, %3 αγώνες)</translation>
+        <translation>Βαθμολογία FIBS: %1 (%2, %3 αγώνες)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Experience: %1 points of rated matches (below 400 the rating moves faster)</source>
-        <translation>Εμπειρία: %1 πόντοι βαθμολογημένων αγώνων (κάτω από 400 η βαθμολογία κινείται πιο γρήγορα)</translation>
+        <translation>Εμπειρία: %1 πόντοι από βαθμολογημένους αγώνες (κάτω από 400 η βαθμολογία αλλάζει πιο γρήγορα)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Βαθμολογία: %1 (%2, %3 παιχνίδια)</translation>
+        <translation>Βαθμολογία: %1 (%2, %3 παρτίδες)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Απόκλιση βαθμολογίας: %1 (χαμηλότερη σημαίνει πιο αξιόπιστη)</translation>
+        <translation>Απόκλιση βαθμολογίας: %1 (μικρότερη σημαίνει πιο αξιόπιστη)</translation>
     </message>
 </context>
 <context>
@@ -3162,7 +3162,7 @@ Result: %3
         <location line="+7"/>
         <location line="+14"/>
         <source>General</source>
-        <translation>Στρατηγός</translation>
+        <translation>Γενικά</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -3174,7 +3174,7 @@ Result: %3
         <location line="-91"/>
         <location line="+141"/>
         <source>Boards</source>
-        <translation>σανίδες</translation>
+        <translation>Σκακιέρες</translation>
     </message>
     <message>
         <location line="-140"/>
@@ -3211,27 +3211,27 @@ Result: %3
     <message>
         <location line="+11"/>
         <source>Always Promote to Queen</source>
-        <translation>Πάντα προαγωγή σε Queen</translation>
+        <translation>Πάντα προαγωγή σε βασίλισσα</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Confirm Resign or Draw</source>
-        <translation>Επιβεβαιώστε την παραίτηση ή την κλήρωση</translation>
+        <translation>Επιβεβαίωση παραίτησης ή ισοπαλίας</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Debug</source>
-        <translation>Εντοπισμός σφαλμάτων</translation>
+        <translation>Αποσφαλμάτωση</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Log tunnel activity</source>
-        <translation>Δραστηριότητα σήραγγας κορμού</translation>
+        <translation>Καταγραφή δραστηριότητας σηράγγων</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes every tunnel request, status change, close and packet sent/received by RetroChess to retrochess_tunnels.log in your RetroShare profile folder, plus a tunnel overview every minute.</source>
-        <translation>Γράφει κάθε αίτημα σήραγγας, αλλαγή κατάστασης, κλείσιμο και πακέτο που αποστέλλεται/λαμβάνεται από το RetroChess στο retrochess_tunnels.log στον φάκελο του προφίλ σας RetroShare, καθώς και μια επισκόπηση τούνελ κάθε λεπτό.</translation>
+        <translation>Γράφει κάθε αίτημα σήραγγας, αλλαγή κατάστασης, κλείσιμο και πακέτο που στέλνει ή λαμβάνει το RetroChess στο retrochess_tunnels.log, στον φάκελο του προφίλ σας RetroShare, καθώς και μια σύνοψη των σηράγγων κάθε λεπτό.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3241,22 +3241,22 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Writes leaderboard results and sync, invitations and toasters, games and moves, spectators, and leaderboard file load/save to retrochess_activity.log in your RetroShare profile folder.</source>
-        <translation>Γράφει αποτελέσματα και συγχρονισμό του leaderboard, προσκλήσεις και φρυγανιέρες, παιχνίδια και κινήσεις, θεατές και αρχείο leaderboard φόρτωση/αποθήκευση στο retrochess_activity.log στον φάκελο του προφίλ σας RetroShare.</translation>
+        <translation>Γράφει τα αποτελέσματα και τον συγχρονισμό της κατάταξης, προσκλήσεις και ειδοποιήσεις, παρτίδες και κινήσεις, θεατές και τη φόρτωση/αποθήκευση του αρχείου κατάταξης στο retrochess_activity.log, στον φάκελο του προφίλ σας RetroShare.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Debug window…</source>
-        <translation>Παράθυρο εντοπισμού σφαλμάτων…</translation>
+        <translation>Παράθυρο αποσφαλμάτωσης…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Live traffic (works without the log files), tunnels, and chess contacts with their presence state, games and invitations.</source>
-        <translation>Ζωντανή κίνηση (λειτουργεί χωρίς τα αρχεία καταγραφής), τούνελ και επαφές σκακιού με την κατάσταση παρουσίας τους, παιχνίδια και προσκλήσεις.</translation>
+        <translation>Ζωντανή κίνηση δεδομένων (λειτουργεί χωρίς τα αρχεία καταγραφής), σήραγγες και επαφές σκακιού με την παρουσία, τις παρτίδες και τις προσκλήσεις τους.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Enable the identities that can receive game requests. Choose the identity used for new connections.</source>
-        <translation>Ενεργοποιήστε τις ταυτότητες που μπορούν να λαμβάνουν αιτήματα παιχνιδιών. Επιλέξτε την ταυτότητα που χρησιμοποιείται για νέες συνδέσεις.</translation>
+        <translation>Ενεργοποιήστε τις ταυτότητες που μπορούν να λαμβάνουν αιτήματα για παιχνίδι. Επιλέξτε την ταυτότητα για τις νέες συνδέσεις.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3266,12 +3266,12 @@ Result: %3
     <message>
         <location line="+42"/>
         <source>Choose a board theme.</source>
-        <translation>Επιλέξτε ένα θέμα πίνακα.</translation>
+        <translation>Επιλέξτε θέμα σκακιέρας.</translation>
     </message>
     <message>
         <location line="+103"/>
         <source>Choose which RetroChess events are allowed to play a sound. Preview buttons play a sample.</source>
-        <translation>Επιλέξτε ποια γεγονότα RetroChess επιτρέπεται να παίζουν έναν ήχο. Τα κουμπιά προεπισκόπησης αναπαράγουν ένα δείγμα.</translation>
+        <translation>Επιλέξτε ποια συμβάντα του RetroChess μπορούν να αναπαράγουν ήχο. Τα κουμπιά προεπισκόπησης αναπαράγουν ένα δείγμα.</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -3281,42 +3281,42 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>After a normal chess move</source>
-        <translation>Μετά από μια κανονική σκακιστική κίνηση</translation>
+        <translation>Μετά από μια κανονική κίνηση στο σκάκι</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Piece capture</source>
-        <translation>Λήψη κομματιού</translation>
+        <translation>Αιχμαλωσία κομματιού</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a piece is captured</source>
-        <translation>Αφού συλληφθεί ένα κομμάτι</translation>
+        <translation>Μετά την αιχμαλωσία κομματιού</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Game result</source>
-        <translation>Αποτέλεσμα παιχνιδιού</translation>
+        <translation>Αποτέλεσμα παρτίδας</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When a game ends with a win, draw, or defeat</source>
-        <translation>Όταν ένα παιχνίδι τελειώνει με νίκη, ισοπαλία ή ήττα</translation>
+        <translation>Όταν μια παρτίδα λήγει με νίκη, ισοπαλία ή ήττα</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Chess invitation</source>
-        <translation>Προσκλητήριο για σκάκι</translation>
+        <translation>Πρόσκληση για σκάκι</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>When an invitation toaster is received</source>
-        <translation>Όταν λαμβάνεται μια πρόσκληση τοστιέρα</translation>
+        <translation>Όταν λαμβάνεται ειδοποίηση πρόσκλησης</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose a piece theme. Classic is the default.</source>
-        <translation>Επιλέξτε ένα θέμα κομματιού. Η κλασική είναι η προεπιλογή.</translation>
+        <translation>Επιλέξτε θέμα κομματιών. Το κλασικό είναι η προεπιλογή.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -3329,7 +3329,7 @@ Result: %3
     <message>
         <location filename="../gui/toaster/RetroChessToasterNotify.cpp" line="+78"/>
         <source>Chess invitations</source>
-        <translation>Προσκλητήρια για σκάκι</translation>
+        <translation>Προσκλήσεις για σκάκι</translation>
     </message>
 </context>
 <context>
@@ -3347,7 +3347,7 @@ Result: %3
     <message>
         <location line="+13"/>
         <source>Black:</source>
-        <translation>Μαύρο:</translation>
+        <translation>Μαύρα:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3357,17 +3357,17 @@ Result: %3
     <message>
         <location line="+7"/>
         <source>Player1</source>
-        <translation>Παίκτης 1</translation>
+        <translation>Player1</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>StatusBar</source>
-        <translation>Γραμμή κατάστασης</translation>
+        <translation>StatusBar</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>White:</source>
-        <translation>Λευκό:</translation>
+        <translation>Λευκά:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3377,7 +3377,7 @@ Result: %3
     <message>
         <location line="+7"/>
         <source>Player2</source>
-        <translation>Παίκτης 2</translation>
+        <translation>Player2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3392,17 +3392,17 @@ Result: %3
     <message>
         <location filename="../gui/chess.cpp" line="+327"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
-        <translation>Παρακολούθηση: %1 (Λευκό) εναντίον %2 (Μαύρο) [Λειτουργία θεατών]</translation>
+        <translation>Παρακολούθηση: %1 (Λευκά) εναντίον %2 (Μαύρα) [Λειτουργία θεατή]</translation>
     </message>
     <message>
         <location line="+183"/>
         <source>White</source>
-        <translation>Λευκό</translation>
+        <translation>Λευκά</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Black</source>
-        <translation>Μαύρο</translation>
+        <translation>Μαύρα</translation>
     </message>
     <message>
         <location line="+56"/>
@@ -3427,12 +3427,12 @@ Result: %3
     <message>
         <location line="+27"/>
         <source>Pieces captured by opponent</source>
-        <translation>Κομμάτια που συλλαμβάνονται από αντίπαλο</translation>
+        <translation>Κομμάτια που αιχμαλώτισε ο αντίπαλος</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pieces captured by you</source>
-        <translation>Κομμάτια που καταγράφηκαν από εσάς</translation>
+        <translation>Κομμάτια που αιχμαλωτίσατε</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -3443,7 +3443,7 @@ Result: %3
     <message>
         <location line="+19"/>
         <source>Abort</source>
-        <translation>Ακύρωση</translation>
+        <translation>Ματαίωση</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+271"/>
@@ -3459,40 +3459,40 @@ Result: %3
         <location filename="../gui/chess.cpp" line="-1994"/>
         <location line="+66"/>
         <source>Resign</source>
-        <translation>Παραιτηθείτε</translation>
+        <translation>Παραίτηση</translation>
     </message>
     <message>
         <location line="-63"/>
         <location line="+1"/>
         <source>Debug</source>
-        <translation>Εντοπισμός σφαλμάτων</translation>
+        <translation>Αποσφαλμάτωση</translation>
     </message>
     <message>
         <location line="+14"/>
         <location line="+37"/>
         <location line="+3406"/>
         <source>Abort game</source>
-        <translation>Ακύρωση παιχνιδιού</translation>
+        <translation>Ματαίωση παρτίδας</translation>
     </message>
     <message>
         <location line="-3442"/>
         <source>Offer a draw or claim a rule-based draw</source>
-        <translation>Προσφέρετε μια κλήρωση ή διεκδικήστε μια κλήρωση βάσει κανόνων</translation>
+        <translation>Πρόταση ισοπαλίας ή διεκδίκησή της βάσει των κανόνων</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resign the game</source>
-        <translation>Παραιτηθείτε από το παιχνίδι</translation>
+        <translation>Παραίτηση από την παρτίδα</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Flip Board</source>
-        <translation>Flip Board</translation>
+        <translation>Αναστροφή σκακιέρας</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Flip board view</source>
-        <translation>Αναποδογυρίστε την προβολή του πίνακα</translation>
+        <translation>Αναστροφή της προβολής της σκακιέρας</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3504,53 +3504,53 @@ Result: %3
         <location line="-290"/>
         <location line="+274"/>
         <source>Your opponent is not responding. You can claim the win or keep waiting.</source>
-        <translation>Ο αντίπαλός σας δεν ανταποκρίνεται. Μπορείτε να διεκδικήσετε τη νίκη ή να συνεχίσετε να περιμένετε.</translation>
+        <translation>Ο αντίπαλος δεν ανταποκρίνεται. Μπορείτε να διεκδικήσετε τη νίκη ή να συνεχίσετε να περιμένετε.</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>Abort this game?</source>
-        <translation>Διακοπή αυτού του παιχνιδιού;</translation>
+        <translation>Ματαίωση αυτής της παρτίδας;</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+3404"/>
         <source>You can only abort until both players have moved. Use Resign instead.</source>
-        <translation>Μπορείτε να ακυρώσετε μόνο μέχρι να παίξουν και οι δύο παίκτες. Αντί γι&apos; αυτό, παραιτηθείτε.</translation>
+        <translation>Μπορείτε να ματαιώσετε την παρτίδα μόνο μέχρι να παίξουν και οι δύο παίκτες. Χρησιμοποιήστε την Παραίτηση.</translation>
     </message>
     <message>
         <location line="-3396"/>
         <source>Are you sure you want to resign?</source>
-        <translation>Είστε σίγουροι ότι θέλετε να παραιτηθείτε;</translation>
+        <translation>Θέλετε σίγουρα να παραιτηθείτε;</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Are you sure you want to offer a draw?</source>
-        <translation>Είστε βέβαιοι ότι θέλετε να προσφέρετε μια ισοπαλία;</translation>
+        <translation>Θέλετε σίγουρα να προτείνετε ισοπαλία;</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Draw offer sent</source>
-        <translation>Η προσφορά κλήρωσης εστάλη</translation>
+        <translation>Η πρόταση ισοπαλίας στάλθηκε</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-221"/>
         <source>Game window closed before completion</source>
-        <translation>Το παράθυρο του παιχνιδιού έκλεισε πριν την ολοκλήρωση</translation>
+        <translation>Το παράθυρο έκλεισε πριν ολοκληρωθεί η παρτίδα</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+480"/>
         <source>White: %1 — Black: %2</source>
-        <translation>Λευκό: %1 — Μαύρο: %2</translation>
+        <translation>Λευκά: %1 — Μαύρα: %2</translation>
     </message>
     <message>
         <location line="+922"/>
         <source>Pawn promotion</source>
-        <translation>Προώθηση πιόνι</translation>
+        <translation>Προαγωγή πιονιού</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Promote pawn to:</source>
-        <translation>Προωθήστε το πιόνι σε:</translation>
+        <translation>Προαγωγή του πιονιού σε:</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3560,36 +3560,36 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Rook</source>
-        <translation>Ρουκ</translation>
+        <translation>Πύργος</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bishop</source>
-        <translation>Επίσκοπος</translation>
+        <translation>Αξιωματικός</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Knight</source>
-        <translation>Ιππότης</translation>
+        <translation>Ίππος</translation>
     </message>
     <message>
         <location line="+364"/>
         <location line="+16"/>
         <location line="+36"/>
         <source>Game over</source>
-        <translation>Το παιχνίδι τελείωσε</translation>
+        <translation>Τέλος παιχνιδιού</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+52"/>
         <location line="+622"/>
         <source>The game ended in a draw.</source>
-        <translation>Το παιχνίδι έληξε ισόπαλο.</translation>
+        <translation>Η παρτίδα έληξε ισόπαλη.</translation>
     </message>
     <message>
         <location line="-674"/>
         <source>The game is over.</source>
-        <translation>Το παιχνίδι τελείωσε.</translation>
+        <translation>Η παρτίδα έληξε.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3619,22 +3619,22 @@ Result: %3
     <message>
         <location line="+1608"/>
         <source>You won!</source>
-        <translation>Κέρδισες!</translation>
+        <translation>Κερδίσατε!</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You lost</source>
-        <translation>Έχασες</translation>
+        <translation>Χάσατε</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Congratulations — the game is over.</source>
-        <translation>Συγχαρητήρια - το παιχνίδι τελείωσε.</translation>
+        <translation>Συγχαρητήρια — η παρτίδα έληξε.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The game is over. Ready for another one?</source>
-        <translation>Το παιχνίδι τελείωσε. Έτοιμοι για άλλο ένα;</translation>
+        <translation>Η παρτίδα έληξε. Έτοιμοι για άλλη μία;</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3644,67 +3644,67 @@ Result: %3
     <message>
         <location line="+1"/>
         <source>Rematch</source>
-        <translation>ρεβάνς</translation>
+        <translation>Ρεβάνς</translation>
     </message>
     <message>
         <location line="+37"/>
         <location line="+3"/>
         <source>%1 won the game %2</source>
-        <translation>Ο %1 κέρδισε το παιχνίδι %2</translation>
+        <translation>Ο/Η %1 κέρδισε την παρτίδα %2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw: %1</source>
-        <translation>Κλήρωση: %1</translation>
+        <translation>Ισοπαλία: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+617"/>
         <location line="+561"/>
         <source>Game ended</source>
-        <translation>Το παιχνίδι τελείωσε</translation>
+        <translation>Η παρτίδα έληξε</translation>
     </message>
     <message>
         <location line="-1030"/>
         <source>Interrupted game restored</source>
-        <translation>Το παιχνίδι που διακόπηκε αποκαταστάθηκε</translation>
+        <translation>Η παρτίδα που είχε διακοπεί αποκαταστάθηκε</translation>
     </message>
     <message>
         <location line="+211"/>
         <source>Pieces captured by opponent (%1 %2)</source>
-        <translation>Κομμάτια που καταγράφηκαν από τον αντίπαλο (%1 %2)</translation>
+        <translation>Κομμάτια που αιχμαλώτισε ο αντίπαλος (%1 %2)</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+13"/>
         <source>point</source>
-        <translation>σημείο</translation>
+        <translation>πόντος</translation>
     </message>
     <message>
         <location line="-13"/>
         <location line="+13"/>
         <source>points</source>
-        <translation>σημεία</translation>
+        <translation>πόντοι</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>Pieces captured by you (%1 %2)</source>
-        <translation>Κομμάτια που τραβήξατε εσείς (%1 %2)</translation>
+        <translation>Κομμάτια που αιχμαλωτίσατε (%1 %2)</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Μια ισοπαλία από αδιέξοδο συμβαίνει όταν ο παίκτης του οποίου είναι η σειρά δεν έχει νόμιμες κινήσεις, αλλά ο βασιλιάς του δεν είναι υπό έλεγχο.</translation>
+        <translation>Ισοπαλία με πατ υπάρχει όταν ο παίκτης που έχει σειρά δεν έχει καμία επιτρεπτή κίνηση, αλλά ο βασιλιάς του δεν απειλείται με σαχ.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>Αδιέξοδο (½)</translation>
+        <translation>Πατ (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Η ισοπαλία με επανάληψη συμβαίνει όταν η ίδια θέση εμφανίζεται τρεις φορές στο παιχνίδι με τον ίδιο παίκτη να κινείται και τις ίδιες πιθανές κινήσεις.</translation>
+        <translation>Ισοπαλία με επανάληψη υπάρχει όταν η ίδια θέση εμφανίζεται τρεις φορές στην παρτίδα, με τον ίδιο παίκτη να έχει σειρά και τις ίδιες δυνατές κινήσεις.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3714,32 +3714,32 @@ Result: %3
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Η ισοπαλία με τον κανόνα των 50 κινήσεων συμβαίνει όταν δεν έχει γίνει σύλληψη και κανένα πιόνι δεν έχει μετακινηθεί στις τελευταίες 50 κινήσεις.</translation>
+        <translation>Ισοπαλία με τον κανόνα των 50 κινήσεων υπάρχει όταν στις τελευταίες 50 κινήσεις δεν έγινε καμία αιχμαλωσία και δεν κινήθηκε κανένα πιόνι.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Κανόνας σχεδίασης με 50 κινήσεις (½)</translation>
+        <translation>Ισοπαλία με τον κανόνα των 50 κινήσεων (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Η ισοπαλία συμβαίνει όταν κανένας παίκτης δεν έχει αρκετό υλικό για να κάνει ματ τον αντίπαλο King.</translation>
+        <translation>Ισοπαλία υπάρχει όταν κανένας παίκτης δεν έχει αρκετό υλικό για να κάνει ματ στον αντίπαλο βασιλιά.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Σχεδιάστε με ανεπαρκές υλικό (½)</translation>
+        <translation>Ισοπαλία λόγω ανεπαρκούς υλικού (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Η ισοπαλία συμφωνήθηκε με κοινή συμφωνία μεταξύ των δύο παικτών.</translation>
+        <translation>Ισοπαλία με κοινή συμφωνία των δύο παικτών.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Κλήρωση κατόπιν συμφωνίας (½)</translation>
+        <translation>Ισοπαλία με συμφωνία (½)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3756,7 +3756,7 @@ Result: %3
     <message>
         <location line="-761"/>
         <source>Checkmate</source>
-        <translation>ματ</translation>
+        <translation>Ματ</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3767,12 +3767,12 @@ Result: %3
         <location line="+3"/>
         <location line="+632"/>
         <source>Time out</source>
-        <translation>Τάιμ άουτ</translation>
+        <translation>Τέλος χρόνου</translation>
     </message>
     <message>
         <location line="-625"/>
         <source>Abandoned</source>
-        <translation>Εγκαταλελειμμένο</translation>
+        <translation>Αποχώρησε</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3787,12 +3787,12 @@ Result: %3
     <message>
         <location line="+5"/>
         <source>Invalid board or side-to-move field.</source>
-        <translation>Μη έγκυρο πεδίο πλακέτας ή πεδίο για μετακίνηση.</translation>
+        <translation>Μη έγκυρη σκακιέρα ή πεδίο πλευράς που έχει σειρά.</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Every FEN rank must contain eight squares.</source>
-        <translation>Κάθε κατάταξη FEN πρέπει να περιέχει οκτώ τετράγωνα.</translation>
+        <translation>Κάθε γραμμή του FEN πρέπει να περιέχει οκτώ τετράγωνα.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -3802,22 +3802,22 @@ Result: %3
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters.</source>
-        <translation>Μη έγκυροι μετρητές κίνησης FEN.</translation>
+        <translation>Μη έγκυροι μετρητές κινήσεων FEN.</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Invalid FEN en-passant square.</source>
-        <translation>Μη έγκυρη πλατεία FEN en-passant.</translation>
+        <translation>Μη έγκυρο τετράγωνο αν πασάν στο FEN.</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Boards out of sync: %1</source>
-        <translation>Πίνακες εκτός συγχρονισμού: %1</translation>
+        <translation>Οι σκακιέρες δεν είναι συγχρονισμένες: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Boards are out of sync — game paused</source>
-        <translation>Οι πίνακες δεν είναι συγχρονισμένοι — το παιχνίδι έχει διακοπεί</translation>
+        <translation>Οι σκακιέρες δεν είναι συγχρονισμένες — η παρτίδα είναι σε παύση</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3831,56 +3831,56 @@ Result: %3
 %1
 
 Open Debug to save the report.</source>
-        <translation>Οι πίνακες δεν είναι συγχρονισμένοι και το παιχνίδι έχει διακοπεί.
+        <translation>Οι σκακιέρες δεν είναι συγχρονισμένες και η παρτίδα τέθηκε σε παύση.
 
 %1
 
-Ανοίξτε το Debug για να αποθηκεύσετε την αναφορά.</translation>
+Ανοίξτε την Αποσφαλμάτωση για να αποθηκεύσετε την αναφορά.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
-        <translation>Η σύνδεση με τον αντίπαλό σας χάθηκε. Η μετακίνησή σας θα αποσταλεί ξανά όταν επιστρέψει.</translation>
+        <translation>Η σύνδεση με τον αντίπαλο χάθηκε. Η κίνησή σας θα σταλεί ξανά όταν αποκατασταθεί.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
-        <translation>Δεν ήταν δυνατή η προσέγγιση του αντιπάλου σας. Η τελευταία κίνηση δεν έχει παραδοθεί.</translation>
+        <translation>Δεν ήταν δυνατή η επικοινωνία με τον αντίπαλο. Η τελευταία κίνηση δεν παραδόθηκε.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Connection to your opponent is back.</source>
-        <translation>Η σύνδεση με τον αντίπαλό σας επέστρεψε.</translation>
+        <translation>Η σύνδεση με τον αντίπαλο αποκαταστάθηκε.</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Malformed move packet</source>
-        <translation>Δυσμορφωμένο πακέτο μετακίνησης</translation>
+        <translation>Εσφαλμένο πακέτο κίνησης</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Expected move sequence %1 but received %2</source>
-        <translation>Αναμενόταν η ακολουθία μετακίνησης %1 αλλά έλαβε %2</translation>
+        <translation>Αναμενόταν η κίνηση αρ. %1 αλλά ελήφθη η %2</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Move packet contains an invalid square</source>
-        <translation>Το πακέτο μετακίνησης περιέχει ένα μη έγκυρο τετράγωνο</translation>
+        <translation>Το πακέτο κίνησης περιέχει μη έγκυρο τετράγωνο</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Received move %1%2 for the wrong piece or turn</source>
-        <translation>Λήφθηκε κίνηση %1%2 για λάθος κομμάτι ή στροφή</translation>
+        <translation>Ελήφθη η κίνηση %1%2 για λάθος κομμάτι ή λάθος σειρά</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Received move %1 is rejected by ChessPosition: %2</source>
-        <translation>Η κίνηση %1 που ελήφθη απορρίπτεται από το ChessPosition: %2</translation>
+        <translation>Η κίνηση %1 που ελήφθη απορρίφθηκε από το ChessPosition: %2</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Received move %1%2 is illegal in the local position</source>
-        <translation>Η ληφθείσα κίνηση %1%2 είναι παράνομη στην τοπική θέση</translation>
+        <translation>Η κίνηση %1%2 που ελήφθη δεν επιτρέπεται στην τοπική θέση</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -3890,12 +3890,12 @@ Open Debug to save the report.</source>
     <message>
         <location line="+8"/>
         <source>Position hash differs after move %1: local %2, remote %3</source>
-        <translation>Ο κατακερματισμός θέσης διαφέρει μετά τη μετακίνηση %1: τοπικό %2, απομακρυσμένο %3</translation>
+        <translation>Το hash της θέσης διαφέρει μετά την κίνηση %1: τοπικό %2, απομακρυσμένο %3</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+12"/>
         <source>Draw by threefold repetition</source>
-        <translation>Σχεδιάστε με τριπλή επανάληψη</translation>
+        <translation>Ισοπαλία με τριπλή επανάληψη</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3905,44 +3905,44 @@ Open Debug to save the report.</source>
     <message>
         <location filename="../gui/chess.cpp" line="+62"/>
         <source>Draw offered by a player</source>
-        <translation>Η κλήρωση προσφέρεται από έναν παίκτη</translation>
+        <translation>Ένας παίκτης πρότεινε ισοπαλία</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Draw offer</source>
-        <translation>Κλήρωση προσφοράς</translation>
+        <translation>Πρόταση ισοπαλίας</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent offers a draw. Accept?</source>
-        <translation>Ο αντίπαλός σας προσφέρει ισοπαλία. Αποδέχομαι;</translation>
+        <translation>Ο αντίπαλος προτείνει ισοπαλία. Αποδοχή;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Draw offer declined</source>
-        <translation>Η προσφορά κλήρωσης απορρίφθηκε</translation>
+        <translation>Η πρόταση ισοπαλίας απορρίφθηκε</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Rematch request declined</source>
-        <translation>Το αίτημα ρεβάνς απορρίφθηκε</translation>
+        <translation>Το αίτημα για ρεβάνς απορρίφθηκε</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-9"/>
         <location filename="../gui/chess.cpp" line="+10"/>
         <location line="+12"/>
         <source>Game aborted</source>
-        <translation>Το παιχνίδι ματαιώθηκε</translation>
+        <translation>Η παρτίδα ματαιώθηκε</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+0"/>
         <source>Opponent aborted the game</source>
-        <translation>Ο αντίπαλος διέκοψε το παιχνίδι</translation>
+        <translation>Ο αντίπαλος ματαίωσε την παρτίδα</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-1"/>
         <source>Opponent aborted</source>
-        <translation>Ο αντίπαλος ματαίωση</translation>
+        <translation>Ματαίωση από τον αντίπαλο</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+29"/>
@@ -3952,12 +3952,12 @@ Open Debug to save the report.</source>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+13"/>
         <source>Draw agreed</source>
-        <translation>Η ισοπαλία συμφωνήθηκε</translation>
+        <translation>Συμφωνήθηκε ισοπαλία</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>on time</source>
-        <translation>στην ώρα τους</translation>
+        <translation>στον χρόνο</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3977,17 +3977,17 @@ Open Debug to save the report.</source>
     <message>
         <location line="+1"/>
         <source>Your opponent claimed the win, but this could not be confirmed. The game is not rated.</source>
-        <translation>Ο αντίπαλός σας διεκδίκησε τη νίκη, αλλά αυτό δεν μπόρεσε να επιβεβαιωθεί. Η παρτίδα δεν βαθμολογείται.</translation>
+        <translation>Ο αντίπαλος διεκδίκησε τη νίκη, αλλά αυτό δεν μπόρεσε να επιβεβαιωθεί. Η παρτίδα δεν βαθμολογείται.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Draw by dead position</source>
-        <translation>Ισοπαλία με νεκρή θέση</translation>
+        <translation>Ισοπαλία λόγω νεκρής θέσης</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Draw by fivefold repetition</source>
-        <translation>Σχεδιάστε με πενταπλάσια επανάληψη</translation>
+        <translation>Ισοπαλία με πενταπλή επανάληψη</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3998,18 +3998,18 @@ Open Debug to save the report.</source>
         <location filename="../gui/chess.cpp" line="+132"/>
         <location line="+3"/>
         <source>Check</source>
-        <translation>Έλεγχος</translation>
+        <translation>Σαχ</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-4"/>
         <source>Draw by stalemate</source>
-        <translation>Ισοπαλία με αδιέξοδο</translation>
+        <translation>Ισοπαλία με πατ</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+15"/>
         <location line="+1"/>
         <source>Win</source>
-        <translation>Κερδίστε</translation>
+        <translation>Νίκη</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-12"/>
@@ -4019,7 +4019,7 @@ Open Debug to save the report.</source>
     <message>
         <location line="+3"/>
         <source>Opponent left the game</source>
-        <translation>Ο αντίπαλος αποχώρησε από το παιχνίδι</translation>
+        <translation>Ο αντίπαλος αποχώρησε από την παρτίδα</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+25"/>
@@ -4029,7 +4029,7 @@ Open Debug to save the report.</source>
     <message>
         <location line="+7"/>
         <source> has left</source>
-        <translation> έχει φύγει</translation>
+        <translation> αποχώρησε</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -4039,12 +4039,12 @@ Open Debug to save the report.</source>
     <message>
         <location line="+1"/>
         <source>Your turn</source>
-        <translation>Σειρά σου</translation>
+        <translation>Σειρά σας</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Waiting for opponent</source>
-        <translation>Περιμένοντας τον αντίπαλο</translation>
+        <translation>Αναμονή αντιπάλου</translation>
     </message>
 </context>
 </TS>

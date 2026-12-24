@@ -14,32 +14,32 @@
         <location line="+82"/>
         <location line="+79"/>
         <source>Checker colour</source>
-        <translation>Tikkun väri</translation>
+        <translation>Nappuloiden väri</translation>
     </message>
     <message>
         <location line="+89"/>
         <source>Accept: the game goes on at twice the stakes and the cube is yours</source>
-        <translation>Hyväksy: peli jatkuu kahdella panoksella ja kuutio on sinun</translation>
+        <translation>Hyväksy: peli jatkuu kaksinkertaisella panoksella ja kuutio on sinun</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Take</source>
-        <translation>Ota</translation>
+        <translation>Hyväksy</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Refuse: you lose this game at the current cube value</source>
-        <translation>Kieltäydy: häviät tämän pelin nykyisellä kuution arvolla</translation>
+        <translation>Kieltäydy: häviät tämän pelin kuution nykyisellä arvolla</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Drop</source>
-        <translation>Pudota</translation>
+        <translation>Luovuta</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Points in this match</source>
-        <translation>Pisteet tässä ottelussa</translation>
+        <translation>Tämän ottelun pisteet</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -54,22 +54,22 @@
     <message>
         <location line="+28"/>
         <source>Offer to double the stakes before you roll. Your opponent takes (the cube becomes theirs) or drops (and loses the game at the current value).</source>
-        <translation>Tarjoa tuplata panokset ennen kuin heittäydyt. Vastustajasi ottaa (kuutiosta tulee hänen) tai pudottaa (ja häviää pelin nykyisellä arvolla).</translation>
+        <translation>Tarjoa panoksen kaksinkertaistamista ennen heittoa. Vastustaja hyväksyy (kuutio siirtyy hänelle) tai luovuttaa (ja häviää pelin nykyisellä arvolla).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Double</source>
-        <translation>Kaksinkertainen</translation>
+        <translation>Tuplaa</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>End turn: play the moves you made</source>
-        <translation>Lopeta vuoro: pelaa tekemiäsi liikkeitä</translation>
+        <translation>Lopeta vuoro: pelaa tekemäsi siirrot</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>End turn</source>
-        <translation>Käännös loppu</translation>
+        <translation>Lopeta vuoro</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -85,7 +85,7 @@
         <location line="+26"/>
         <location line="+3"/>
         <source>Roll the dice</source>
-        <translation>Heitä noppaa</translation>
+        <translation>Heitä nopat</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -111,12 +111,12 @@
     <message>
         <location line="+79"/>
         <source>Your opponent resigned — you won the match!</source>
-        <translation>Vastustajasi erosi – sinä voitit ottelun!</translation>
+        <translation>Vastustaja luovutti — voitit ottelun!</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left — you won the match!</source>
-        <translation>Vastustajasi lähti - sinä voitit ottelun!</translation>
+        <translation>Vastustaja poistui — voitit ottelun!</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -126,37 +126,37 @@
     <message>
         <location line="+3"/>
         <source>Your opponent left</source>
-        <translation>Vastustajasi lähti</translation>
+        <translation>Vastustaja poistui</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>%1 has your invitation. Waiting for an answer…</source>
-        <translation>%1 on saanut kutsusi. Vastausta odotellessa…</translation>
+        <translation>%1 on saanut kutsusi. Odotetaan vastausta…</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not verify your opponent&apos;s dice seed. The game was not started.</source>
-        <translation>Vastustajasi nopan siementä ei voitu vahvistaa. Peliä ei aloitettu.</translation>
+        <translation>Vastustajan nopan siemenlukua ei voitu tarkistaa. Peliä ei aloitettu.</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>Looking for %1 on the network…</source>
-        <translation>Etsitään %1 verkosta…</translation>
+        <translation>Etsitään pelaajaa %1 verkosta…</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>%1 is online, sending the invitation…</source>
-        <translation>%1 on online-tilassa, kutsua lähetetään…</translation>
+        <translation>%1 on paikalla, lähetetään kutsua…</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 could not be reached. They may be offline, or their RetroShare is not connected to the network yet.</source>
-        <translation>%1 ei tavoitettu. He voivat olla offline-tilassa, tai heidän RetroShare ei ole vielä yhteydessä verkkoon.</translation>
+        <translation>%1 ei ole tavoitettavissa. Hän voi olla poissa, tai hänen RetroSharensa ei ole vielä yhteydessä verkkoon.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 is online but did not receive the invitation. They may not have the Backgammon plugin installed or enabled.</source>
-        <translation>%1 on online-tilassa, mutta ei saanut kutsua. Heillä ei ehkä ole asennettuna tai käytössä Backgammon-laajennusta.</translation>
+        <translation>%1 on paikalla, mutta ei saanut kutsua. Backgammon-lisäosaa ei ehkä ole asennettu tai otettu käyttöön.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -166,7 +166,7 @@
     <message>
         <location line="+1"/>
         <source>Invitation expired</source>
-        <translation>Kutsu on vanhentunut</translation>
+        <translation>Kutsu vanheni</translation>
     </message>
     <message>
         <location line="+135"/>
@@ -187,8 +187,8 @@
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="-184"/>
         <source>First to %n point(s)</source>
         <translation>
-            <numerusform>Ensin %n pisteeseen</numerusform>
-            <numerusform>Ensin %n pisteeseen</numerusform>
+            <numerusform>Ensimmäisenä %n pisteeseen</numerusform>
+            <numerusform>Ensimmäisenä %n pisteeseen</numerusform>
         </translation>
     </message>
     <message>
@@ -200,12 +200,12 @@
         <location line="+16"/>
         <location line="+458"/>
         <source>%1 %2 – %3 You</source>
-        <translation>%1 %2 – %3 sinä</translation>
+        <translation>%1 %2 – %3 Sinä</translation>
     </message>
     <message>
         <location line="-450"/>
         <source>%1 · %2 pips</source>
-        <translation>%1 · %2 pistettä</translation>
+        <translation>%1 · %2 pipiä</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -221,23 +221,23 @@
         <location line="+19"/>
         <location line="+224"/>
         <source>You</source>
-        <translation>sinä</translation>
+        <translation>Sinä</translation>
     </message>
     <message>
         <location line="-219"/>
         <location line="+36"/>
         <source>Long Nardy</source>
-        <translation>Pitkä Nardy</translation>
+        <translation>Pitkä nardi</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>%1 vs %2 — %3</source>
-        <translation>%1 vs %2 - %3</translation>
+        <translation>%1 vastaan %2 — %3</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Resign</source>
-        <translation>Eroa</translation>
+        <translation>Luovuta</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -254,69 +254,69 @@
         <location line="+320"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n pistettä</numerusform>
+            <numerusform>%n piste</numerusform>
             <numerusform>%n pistettä</numerusform>
         </translation>
     </message>
     <message>
         <location line="-319"/>
         <source>%1 with %2</source>
-        <translation>%1 ja %2</translation>
+        <translation>%1, vastustaja %2</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Odottaa, että vastustaja hyväksyy</translation>
+        <translation>Odotetaan, että vastustaja hyväksyy</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invites you to play %1 to %2</source>
-        <translation>Kutsuu sinut pelaamaan %1 - %2</translation>
+        <translation>Kutsuu sinut pelaamaan: %1, %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starting the game…</source>
-        <translation>Peli alkaa…</translation>
+        <translation>Aloitetaan peliä…</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Waiting for %1 to take or drop your double</source>
-        <translation>Odotetaan, että %1 ottaa tai pudottaa tuplasi</translation>
+        <translation>Odotetaan, hyväksyykö %1 tuplauksen vai luovuttaako</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles: take or drop?</source>
-        <translation>%1 tuplaa: ota vai pudota?</translation>
+        <translation>%1 tuplaa: hyväksytkö vai luovutatko?</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: roll the dice</source>
-        <translation>Sinun vuorosi: heittää noppaa</translation>
+        <translation>Sinun vuorosi: heitä nopat</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is rolling</source>
-        <translation>%1 pyörii</translation>
+        <translation>%1 heittää</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Your turn: move your checkers</source>
-        <translation>Sinun vuorosi: siirrä tammi</translation>
+        <translation>Sinun vuorosi: siirrä nappuloitasi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 is playing</source>
-        <translation>%1 toistetaan</translation>
+        <translation>%1 pelaa</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>Yhteys katkesi – yhdistetään uudelleen…</translation>
+        <translation>Yhteys katkesi — yhdistetään uudelleen…</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You play %1.</source>
-        <translation>Pelaat %1.</translation>
+        <translation>Sinun värisi: %1.</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -341,22 +341,22 @@
     <message>
         <location line="+3"/>
         <source>Opening roll: %1 %2, %3 %4. %5 starts.</source>
-        <translation>Avausrulla: %1 %2, %3 %4. %5 alkaa.</translation>
+        <translation>Aloitusheitto: %1 %2, %3 %4. %5 aloittaa.</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>%1 rolled %2-%3</source>
-        <translation>%1 rullattu %2-%3</translation>
+        <translation>%1 heitti %2-%3</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 cannot move</source>
-        <translation>%1 ei voi liikkua</translation>
+        <translation>%1 ei voi siirtää</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>double dropped</source>
-        <translation>tuplaantunut</translation>
+        <translation>tuplaus hylättiin</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -377,7 +377,7 @@
         <location line="+1"/>
         <source>%1 won the game: %n point(s)</source>
         <translation>
-            <numerusform>%1 voitti pelin: %n pistettä</numerusform>
+            <numerusform>%1 voitti pelin: %n piste</numerusform>
             <numerusform>%1 voitti pelin: %n pistettä</numerusform>
         </translation>
     </message>
@@ -399,22 +399,22 @@
     <message>
         <location line="+13"/>
         <source>You double to %1</source>
-        <translation>Tuplaat %1</translation>
+        <translation>Tuplaat arvoon %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>You take, the cube is at %1</source>
-        <translation>Otathan, kuutio on %1</translation>
+        <translation>Hyväksyt, kuution arvo on %1</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>You drop</source>
-        <translation>Pudotat</translation>
+        <translation>Luovutat</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Your opponent sent a move that is not legal. The game was stopped.</source>
-        <translation>Vastustajasi lähetti liikkeen, joka ei ole laiton. Peli keskeytettiin.</translation>
+        <translation>Vastustaja lähetti sääntöjen vastaisen siirron. Peli keskeytettiin.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -424,27 +424,27 @@
     <message>
         <location line="+18"/>
         <source>%1 doubles to %2</source>
-        <translation>%1 tuplaantuu %2</translation>
+        <translation>%1 tuplaa arvoon %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 doubles to %2. Take and play on for %2 points, or drop and lose %3?</source>
-        <translation>%1 kaksinkertaistuu arvoon %2. Ota ja pelaa %2 pisteellä tai pudota ja menetä %3?</translation>
+        <translation>%1 tuplaa arvoon %2. Hyväksytkö ja jatkat peliä %2 pisteestä, vai luovutatko ja häviät %3?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 takes, the cube is at %2</source>
-        <translation>%1 kestää, kuutio on %2</translation>
+        <translation>%1 hyväksyy, kuution arvo on %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 drops</source>
-        <translation>%1 tippaa</translation>
+        <translation>%1 luovuttaa</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>You won!</source>
-        <translation>Sinä voitit!</translation>
+        <translation>Voitit!</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -454,7 +454,7 @@
     <message>
         <location line="+2"/>
         <source>Game over</source>
-        <translation>Peli ohi</translation>
+        <translation>Peli päättyi</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -464,18 +464,18 @@
     <message>
         <location line="+29"/>
         <source>Resign this match?</source>
-        <translation>Luovuta tämä ottelu?</translation>
+        <translation>Luovutetaanko tämä ottelu?</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+15"/>
         <source>You resigned</source>
-        <translation>Sinä erosit</translation>
+        <translation>Luovutit</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Leaving now resigns the match. Leave anyway?</source>
-        <translation>Poistuminen nyt peruuttaa ottelun. Lähde silti?</translation>
+        <translation>Jos poistut nyt, luovutat ottelun. Poistutaanko silti?</translation>
     </message>
 </context>
 <context>
@@ -483,7 +483,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonResultDialog.ui" line="+20"/>
         <source>Game over</source>
-        <translation>Peli ohi</translation>
+        <translation>Peli päättyi</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -493,7 +493,7 @@
     <message>
         <location line="+3"/>
         <source>Close this message and look at the board</source>
-        <translation>Sulje tämä viesti ja katso taulua</translation>
+        <translation>Sulje tämä viesti ja katso lautaa</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -503,7 +503,7 @@
     <message>
         <location line="+3"/>
         <source>Close the game window</source>
-        <translation>Sulje peliikkuna</translation>
+        <translation>Sulje peli-ikkuna</translation>
     </message>
 </context>
 <context>
@@ -516,12 +516,12 @@
     <message>
         <location line="+11"/>
         <source>Could not open a tunnel to this identity (error %1).</source>
-        <translation>Tunnelia ei voitu avata tälle identiteetille (virhe %1).</translation>
+        <translation>Tunnelia tähän identiteettiin ei voitu avata (virhe %1).</translation>
     </message>
     <message>
         <location line="+403"/>
         <source>Invitation: connecting</source>
-        <translation>Kutsu: yhdistäminen</translation>
+        <translation>Kutsu: yhdistetään</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -531,32 +531,32 @@
     <message>
         <location line="+1"/>
         <source>Invitation received</source>
-        <translation>Kutsu vastaanotettu</translation>
+        <translation>Kutsu saatu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starting</source>
-        <translation>Alkaa</translation>
+        <translation>Aloitetaan</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Playing, reconnecting</source>
-        <translation>Toistaa, muodostaa yhteyden uudelleen</translation>
+        <translation>Peli käynnissä, yhdistetään uudelleen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Playing, game %1</source>
-        <translation>Pelaaminen, peli %1</translation>
+        <translation>Peli käynnissä, peli %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Match over</source>
-        <translation>Ottelu ohi</translation>
+        <translation>Ottelu päättyi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Idle (kept for a rematch)</source>
-        <translation>Tyhjäkäynti (pidetty uusintaottelua varten)</translation>
+        <translation>Joutilas (säilytetään uusintaottelua varten)</translation>
     </message>
 </context>
 <context>
@@ -564,7 +564,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSettingsDialog.ui" line="+20"/>
         <source>Backgammon Settings</source>
-        <translation>Backgammon-asetukset</translation>
+        <translation>Backgammonin asetukset</translation>
     </message>
 </context>
 <context>
@@ -573,14 +573,14 @@
         <location filename="../backgammon/gui/BackgammonSettingsWidget.ui" line="+39"/>
         <location line="+33"/>
         <source>General</source>
-        <translation>Kenraali</translation>
+        <translation>Yleiset</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+97"/>
         <location line="+7"/>
         <source>Board</source>
-        <translation>hallitus</translation>
+        <translation>Lauta</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -593,7 +593,7 @@
         <location line="+272"/>
         <location line="+7"/>
         <source>Debug</source>
-        <translation>Debug</translation>
+        <translation>Vianetsintä</translation>
     </message>
     <message>
         <location line="-254"/>
@@ -608,22 +608,22 @@
     <message>
         <location line="+3"/>
         <source>When off, invitations wait in &quot;Your games&quot; on the Backgammon page</source>
-        <translation>Kun pois päältä, kutsut odottavat Backgammon-sivun &quot;Omat pelit&quot; -kohdassa</translation>
+        <translation>Kun tämä on pois käytöstä, kutsut odottavat Backgammon-sivun kohdassa ”Omat pelisi”</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Only accept invitations from my contacts</source>
-        <translation>Hyväksy kutsut vain yhteyshenkilöiltäni</translation>
+        <translation>Hyväksy kutsut vain yhteystiedoistani</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations from identities that are not in your contacts are ignored. Banned identities are always ignored.</source>
-        <translation>Kutsut henkilöllisiltä, jotka eivät ole yhteystiedoissasi, ohitetaan. Kielletyt henkilöllisyydet jätetään aina huomiotta.</translation>
+        <translation>Kutsut identiteeteiltä, jotka eivät ole yhteystiedoissasi, ohitetaan. Estetyt identiteetit ohitetaan aina.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Show a toaster for new invitations</source>
-        <translation>Näytä leivänpaahdin uusia kutsuja varten</translation>
+        <translation>Näytä ponnahdusilmoitus uusista kutsuista</translation>
     </message>
     <message>
         <location line="+51"/>
@@ -638,7 +638,7 @@
     <message>
         <location line="+3"/>
         <source>Fill the game window around the board with a colour that suits the board: green for the wooden boards, dark red for Marrakesh, ...</source>
-        <translation>Täytä peli-ikkuna laudan ympärillä laudalle sopivalla värillä: vihreä puulaudoille, tummanpunainen Marrakeshille, ...</translation>
+        <translation>Täytä laudan ympärys siihen sopivalla värillä: vihreä puulaudoille, tummanpunainen Marrakeshille, ...</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -648,7 +648,7 @@
     <message>
         <location line="+46"/>
         <source>Play sounds</source>
-        <translation>Toista ääniä</translation>
+        <translation>Toista äänet</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -658,42 +658,42 @@
     <message>
         <location line="+38"/>
         <source>Play a sound when (double-click an entry to hear it):</source>
-        <translation>Toista ääni, kun (kaksoisnapsauta merkintää kuullaksesi sen):</translation>
+        <translation>Toista ääni, kun (kuuntele kaksoisnapsauttamalla kohtaa):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>No sound plays while RetroShare&apos;s sounds are muted.</source>
-        <translation>Ääntä ei kuulu, kun RetroSharen äänet on mykistetty.</translation>
+        <translation>Ääniä ei toisteta, kun RetroSharen äänet on mykistetty.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Log tunnel activity</source>
-        <translation>Kirjaa tunnelin toimintaa</translation>
+        <translation>Kirjaa tunnelien toiminta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tunnel requests, status changes, packets sent and received, reconnections and closed tunnels (backgammon_tunnels.log)</source>
-        <translation>Tunnelipyynnöt, tilamuutokset, lähetetyt ja vastaanotetut paketit, uudelleenyhteydet ja suljetut tunnelit (backgammon_tunnels.log)</translation>
+        <translation>Tunnelipyynnöt, tilamuutokset, lähetetyt ja vastaanotetut paketit, uudelleenyhdistämiset ja suljetut tunnelit (backgammon_tunnels.log)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Log game activity</source>
-        <translation>Kirjaa pelitoimintaa</translation>
+        <translation>Kirjaa pelien toiminta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Invitations (also the ones refused, and why), match start and end, dice, turns and doubles (backgammon_activity.log)</source>
-        <translation>Kutsut (myös hylätyt ja miksi), ottelun alku ja loppu, nopat, käännökset ja tuplaukset (backgammon_activity.log)</translation>
+        <translation>Kutsut (myös hylätyt ja syyt), otteluiden alku ja loppu, nopat, vuorot ja tuplaukset (backgammon_activity.log)</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Debug window…</source>
-        <translation>Viankorjausikkuna…</translation>
+        <translation>Vianetsintäikkuna…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Open the RetroChess debug window: Backgammon packets, tunnels and matches next to the chess ones. Works without logging.</source>
-        <translation>Avaa RetroChess-virheenkorjausikkuna: Backgammon-paketit, tunnelit ja ottelut shakkipakettien vieressä. Toimii ilman kirjaamista.</translation>
+        <translation>Avaa RetroChessin vianetsintäikkuna: backgammonin paketit, tunnelit ja ottelut shakin tietojen rinnalla. Toimii ilman lokia.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -708,7 +708,7 @@
     <message>
         <location line="+1"/>
         <source>Log files are written to %1</source>
-        <translation>Lokitiedostot kirjoitetaan osoitteeseen %1</translation>
+        <translation>Lokitiedostot kirjoitetaan sijaintiin %1</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -722,7 +722,7 @@
     <message>
         <location filename="../backgammon/gui/BackgammonSounds.cpp" line="+42"/>
         <source>Invitation received</source>
-        <translation>Kutsu vastaanotettu</translation>
+        <translation>Kutsu saatu</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -732,12 +732,12 @@
     <message>
         <location line="+1"/>
         <source>Invitation declined or opponent left</source>
-        <translation>Kutsu hylättiin tai vastustaja lähti</translation>
+        <translation>Kutsu hylättiin tai vastustaja poistui</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dice rolled</source>
-        <translation>Noppia heitetty</translation>
+        <translation>Nopat heitettiin</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -747,32 +747,32 @@
     <message>
         <location line="+1"/>
         <source>Opponent plays a turn</source>
-        <translation>Vastustaja pelaa vuoroa</translation>
+        <translation>Vastustaja pelaa vuoronsa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No legal move (dance)</source>
-        <translation>Ei laillista liikettä (tanssi)</translation>
+        <translation>Ei laillista siirtoa (tanssi)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resignation</source>
-        <translation>Eroaminen</translation>
+        <translation>Luovutus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game won</source>
-        <translation>Peli voitti</translation>
+        <translation>Peli voitettu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Game lost</source>
-        <translation>Peli menetetty</translation>
+        <translation>Peli hävitty</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Match won</source>
-        <translation>Ottelu voitti</translation>
+        <translation>Ottelu voitettu</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -782,17 +782,17 @@
     <message>
         <location line="+1"/>
         <source>Double offered</source>
-        <translation>Tupla tarjotaan</translation>
+        <translation>Tuplausta tarjottu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double taken</source>
-        <translation>Tupla otettu</translation>
+        <translation>Tuplaus hyväksytty</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double dropped</source>
-        <translation>Tupla putosi</translation>
+        <translation>Tuplaus hylätty</translation>
     </message>
 </context>
 <context>
@@ -806,12 +806,12 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToaster.cpp" line="-8"/>
         <source>Backgammon invitation</source>
-        <translation>Backgammon kutsu</translation>
+        <translation>Backgammon-kutsu</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Long Nardy</source>
-        <translation>Pitkä Nardy</translation>
+        <translation>Pitkä nardi</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -821,20 +821,20 @@
     <message>
         <location line="+1"/>
         <source>%1 invites you to play %2 to %3.</source>
-        <translation>%1 kutsuu sinut pelaamaan %2 - %3.</translation>
+        <translation>%1 kutsuu sinut pelaamaan: %2, %3.</translation>
     </message>
     <message numerus="yes">
         <location line="+2"/>
         <source>%n point(s)</source>
         <translation>
-            <numerusform>%n pistettä</numerusform>
+            <numerusform>%n piste</numerusform>
             <numerusform>%n pistettä</numerusform>
         </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Someone invites you to play Backgammon.</source>
-        <translation>Joku kutsuu sinut pelaamaan Backgammonia.</translation>
+        <translation>Joku kutsuu sinut pelaamaan backgammonia.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -847,7 +847,7 @@
     <message>
         <location filename="../backgammon/gui/toaster/BackgammonToasterNotify.cpp" line="+46"/>
         <source>Backgammon invitations</source>
-        <translation>Backgammon kutsut</translation>
+        <translation>Backgammon-kutsut</translation>
     </message>
 </context>
 <context>
@@ -856,17 +856,17 @@
         <location filename="../backgammon/gui/BoardWidget.cpp" line="+402"/>
         <location line="+567"/>
         <source>Double</source>
-        <translation>Kaksinkertainen</translation>
+        <translation>Tuplaa</translation>
     </message>
     <message>
         <location line="-561"/>
         <source>You can double before rolling when the cube is in the middle or yours (not in the Crawford game).</source>
-        <translation>Voit tuplata ennen heittämistä, kun kuutio on keskellä tai sinun (ei Crawford-pelissä).</translation>
+        <translation>Voit tuplata ennen heittoa, kun kuutio on keskellä tai sinun (ei Crawford-pelissä).</translation>
     </message>
     <message>
         <location line="+556"/>
         <source>Roll</source>
-        <translation>Rullaa</translation>
+        <translation>Heitä</translation>
     </message>
 </context>
 <context>
@@ -874,12 +874,12 @@
     <message>
         <location filename="../gui/ChessDebugWidget.cpp" line="+48"/>
         <source>RetroChess Debug</source>
-        <translation>RetroChess Debug</translation>
+        <translation>RetroChessin vianetsintä</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>FEN position</source>
-        <translation>FEN-asento</translation>
+        <translation>FEN-asema</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -899,7 +899,7 @@
     <message>
         <location line="+21"/>
         <source>Save chess debug report</source>
-        <translation>Tallenna shakkivirheenkorjausraportti</translation>
+        <translation>Tallenna shakin vianetsintäraportti</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -914,7 +914,7 @@
     <message>
         <location line="+31"/>
         <source>Position hash: %1</source>
-        <translation>Sijainti hash: %1</translation>
+        <translation>Aseman tiiviste: %1</translation>
     </message>
 </context>
 <context>
@@ -922,7 +922,7 @@
     <message>
         <location filename="../gui/ChessGameReviewDialog.cpp" line="+85"/>
         <source>Review: %1 vs %2</source>
-        <translation>Arvostelu: %1 vs %2</translation>
+        <translation>Tarkastelu: %1 vastaan %2</translation>
     </message>
     <message>
         <location line="+108"/>
@@ -953,7 +953,7 @@ Tulos: %3
     <message>
         <location line="+81"/>
         <source>First position</source>
-        <translation>Ensimmäinen sijoitus</translation>
+        <translation>Ensimmäinen asema</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -964,7 +964,7 @@ Tulos: %3
         <location line="+1"/>
         <location line="+94"/>
         <source>Play</source>
-        <translation>Pelaa</translation>
+        <translation>Toista</translation>
     </message>
     <message>
         <location line="-93"/>
@@ -984,22 +984,22 @@ Tulos: %3
     <message>
         <location line="+63"/>
         <source>Checkmate</source>
-        <translation>Matti</translation>
+        <translation>Shakkimatti</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Resigned</source>
-        <translation>eronnut</translation>
+        <translation>Luovutti</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Time out</source>
-        <translation>Aika loppu</translation>
+        <translation>Aika loppui</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Abandoned</source>
-        <translation>Hylätty</translation>
+        <translation>Poistui</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1009,62 +1009,62 @@ Tulos: %3
     <message>
         <location line="+70"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Tasapeli pattitilanteessa tapahtuu, kun pelaajalla, jonka vuoro on, ei ole laillisia liikkeitä, mutta hänen kuninkaansa ei ole sökissä.</translation>
+        <translation>Peli päättyy tasan pattiin, kun siirtovuorossa olevalla pelaajalla ei ole laillisia siirtoja, mutta hänen kuninkaansa ei ole shakissa.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>umpikuja (½)</translation>
+        <translation>Patti (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Tasoitus toistolla tapahtuu, kun sama asema esiintyy pelissä kolme kertaa saman pelaajan siirrettävänä ja samoilla mahdollisilla siirroilla.</translation>
+        <translation>Peli päättyy tasan toistoon, kun sama asema esiintyy pelissä kolme kertaa saman pelaajan ollessa siirtovuorossa ja samojen siirtojen ollessa mahdollisia.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Piirrä toistolla (½)</translation>
+        <translation>Tasapeli toistolla (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Tasoitus 50 liikkeen säännön mukaan tapahtuu, kun ei ole otettu kiinni eikä sotilasta ole siirretty viimeisen 50 liikkeen aikana.</translation>
+        <translation>Peli päättyy tasan 50 siirron säännöllä, kun viimeisten 50 siirron aikana ei ole lyöty nappuloita eikä siirretty sotilaita.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Piirrä 50 liikkeen säännöllä (½)</translation>
+        <translation>Tasapeli 50 siirron säännöllä (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Tasapeli tapahtuu, kun kummallakaan pelaajalla ei ole tarpeeksi materiaalia mattimaan vastustajan Kuninkaan.</translation>
+        <translation>Peli päättyy tasan, kun kummallakaan pelaajalla ei ole riittävästi materiaalia vastustajan kuninkaan matittamiseen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Piirrä riittämättömällä materiaalilla (½)</translation>
+        <translation>Tasapeli riittämättömän materiaalin vuoksi (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Arvonta sovitaan molempien pelaajien yhteisellä sopimuksella.</translation>
+        <translation>Tasapeli molempien pelaajien sopimuksesta.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Arvonta sopimuksen mukaan (½)</translation>
+        <translation>Tasapeli sopimuksella (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The game ended in a draw.</source>
-        <translation>Peli päättyi tasapeliin.</translation>
+        <translation>Peli päättyi tasan.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw (½)</source>
-        <translation>Piirrä (½)</translation>
+        <translation>Tasapeli (½)</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -1079,7 +1079,7 @@ Tulos: %3
     <message>
         <location line="+17"/>
         <source>Position %1 of %2</source>
-        <translation>Sijainti %1 / %2</translation>
+        <translation>Asema %1/%2</translation>
     </message>
 </context>
 <context>
@@ -1103,7 +1103,7 @@ Tulos: %3
     <message>
         <location line="+4"/>
         <source>Your side</source>
-        <translation>Sinun puolellasi</translation>
+        <translation>Oma puolesi</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -1118,27 +1118,27 @@ Tulos: %3
     <message>
         <location line="+0"/>
         <source>Random side</source>
-        <translation>Random side</translation>
+        <translation>Satunnainen puoli</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create lobby game</source>
-        <translation>Luo aulapeli</translation>
+        <translation>Luo peli aulaan</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Take all the time you need</source>
-        <translation>Ota kaikki tarvitsemasi aika</translation>
+        <translation>Käytä niin paljon aikaa kuin tarvitset</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Minutes per side</source>
-        <translation>Minutes per side</translation>
+        <translation>Minuutteja pelaajaa kohti</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Increment in seconds</source>
-        <translation>Lisäys sekunneissa</translation>
+        <translation>Lisäys sekunteina</translation>
     </message>
 </context>
 <context>
@@ -1146,22 +1146,22 @@ Tulos: %3
     <message>
         <location filename="../gui/ChessSpectatorsWidget.cpp" line="+36"/>
         <source>Nobody is watching through you.</source>
-        <translation>Kukaan ei katso sinua läpi.</translation>
+        <translation>Kukaan ei katso kauttasi.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Show spectators connected through you. Viewers connected through your opponent are not included.</source>
-        <translation>Näytä katsojat, jotka ovat yhteydessä sinun kauttasi. Vastustajasi kautta yhdistetyt katsojat eivät ole mukana.</translation>
+        <translation>Näytä kauttasi yhdistäneet katsojat. Vastustajan kautta yhdistäneet eivät ole mukana.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Watching your game</source>
-        <translation>Pelisi katsominen</translation>
+        <translation>Katsoo peliäsi</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Spectators connected through you</source>
-        <translation>Katsojat yhtyivät sinun kauttasi</translation>
+        <translation>Kauttasi yhdistäneet katsojat</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1179,17 +1179,17 @@ Tulos: %3
     <message>
         <location filename="../gui/toaster/ChessToaster.ui" line="+177"/>
         <source>Accept Chess invite</source>
-        <translation>Accept Chess invite</translation>
+        <translation>Hyväksy shakkikutsu</translation>
     </message>
     <message>
         <location filename="../gui/toaster/ChessToaster.cpp" line="+34"/>
         <source>A contact</source>
-        <translation>Yhteyshenkilö</translation>
+        <translation>Yhteystieto</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>An identity</source>
-        <translation>An identity</translation>
+        <translation>Identiteetti</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1204,7 +1204,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>%1 wants to join your %2 game.</source>
-        <translation>%1 haluaa liittyä %2 -peliisi.</translation>
+        <translation>%1 haluaa liittyä %2-peliisi.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1226,12 +1226,12 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>%1 offers a %2 game.</source>
-        <translation>%1 tarjoaa %2 pelin.</translation>
+        <translation>%1 tarjoaa %2-peliä.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept challenge</source>
-        <translation>Accept challenge</translation>
+        <translation>Hyväksy haaste</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1246,7 +1246,7 @@ Tulos: %3
     <message>
         <location line="+2"/>
         <source>Accept chess invite</source>
-        <translation>Accept chess invite</translation>
+        <translation>Hyväksy shakkikutsu</translation>
     </message>
 </context>
 <context>
@@ -1255,17 +1255,17 @@ Tulos: %3
         <location filename="../4connect/FourConnect.cpp" line="+264"/>
         <location line="+54"/>
         <source>Connect Four</source>
-        <translation>Connect Four</translation>
+        <translation>Neljän suora</translation>
     </message>
     <message>
         <location line="-36"/>
         <source>Opponent · Yellow</source>
-        <translation>Opponent · Yellow</translation>
+        <translation>Vastustaja · Keltainen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Opponent · Red</source>
-        <translation>Opponent · Red</translation>
+        <translation>Vastustaja · Punainen</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1280,17 +1280,17 @@ Tulos: %3
     <message>
         <location line="+19"/>
         <source>Resign this game?</source>
-        <translation>Luovuta tämä peli?</translation>
+        <translation>Luovutetaanko tämä peli?</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Leaving now resigns the game. Leave anyway?</source>
-        <translation>Poistuminen nyt lopettaa pelin. Lähde silti?</translation>
+        <translation>Jos poistut nyt, luovutat pelin. Poistutaanko silti?</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You resigned.</source>
-        <translation>Sinä erosit.</translation>
+        <translation>Luovutit.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1300,7 +1300,7 @@ Tulos: %3
     <message>
         <location line="+0"/>
         <source>Resign</source>
-        <translation>Eroa</translation>
+        <translation>Luovuta</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1320,22 +1320,22 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Waiting for your opponent to accept</source>
-        <translation>Odottaa, että vastustaja hyväksyy</translation>
+        <translation>Odotetaan, että vastustaja hyväksyy</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited you to play Connect Four</source>
-        <translation>Kutsui sinut pelaamaan Connect Fouria</translation>
+        <translation>Kutsui sinut pelaamaan Neljän suoraa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Confirming game start…</source>
-        <translation>Vahvistetaan pelin alkamista…</translation>
+        <translation>Vahvistetaan pelin alkua…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your turn — choose a column</source>
-        <translation>Sinun vuorosi – valitse sarake</translation>
+        <translation>Sinun vuorosi — valitse sarake</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1345,12 +1345,12 @@ Tulos: %3
     <message>
         <location line="+3"/>
         <source>Connection lost — reconnecting…</source>
-        <translation>Yhteys katkesi – yhdistetään uudelleen…</translation>
+        <translation>Yhteys katkesi — yhdistetään uudelleen…</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>You won!</source>
-        <translation>Sinä voitit!</translation>
+        <translation>Voitit!</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1360,32 +1360,32 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Draw</source>
-        <translation>Piirrä</translation>
+        <translation>Tasapeli</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Connect Four — %1</source>
-        <translation>Yhdistä neljä — %1</translation>
+        <translation>Neljän suora — %1</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Game over</source>
-        <translation>Peli ohi</translation>
+        <translation>Peli päättyi</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>%1. Col %2, %3</source>
-        <translation>%1. Sara %2, %3</translation>
+        <translation>%1. Sar. %2, %3</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Four in a row — well played.</source>
-        <translation>Neljä peräkkäin - hyvin pelattu.</translation>
+        <translation>Neljän suora — hyvin pelattu.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent connected four.</source>
-        <translation>Vastustajasi yhdisti neljä.</translation>
+        <translation>Vastustaja sai neljän suoran.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1404,7 +1404,7 @@ Tulos: %3
         <location filename="../4connect/FourResultDialog.ui" line="+20"/>
         <location line="+47"/>
         <source>Game over</source>
-        <translation>Peli ohi</translation>
+        <translation>Peli päättyi</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -1414,7 +1414,7 @@ Tulos: %3
     <message>
         <location line="+10"/>
         <source>Rematch</source>
-        <translation>Uusintaottelu</translation>
+        <translation>Uusintapeli</translation>
     </message>
 </context>
 <context>
@@ -1427,7 +1427,7 @@ Tulos: %3
     <message>
         <location line="+70"/>
         <source>RetroChess</source>
-        <translation>RetroShakki</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -1438,17 +1438,17 @@ Tulos: %3
     <message>
         <location line="+26"/>
         <source>font-size: 18pt; font-weight: bold;</source>
-        <translation>kirjasinkoko: 18 pt; fontin paino: lihavoitu;</translation>
+        <translation>font-size: 18pt; font-weight: bold;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Official RetroChess Room</source>
-        <translation>Virallinen RetroShakkihuone</translation>
+        <translation>Virallinen RetroChess-huone</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Meet RetroChess players and arrange games in the official RetroShare chat room.</source>
-        <translation>Tapaa RetroChess-pelaajia ja järjestä pelejä virallisessa RetroShare-chat-huoneessa.</translation>
+        <translation>Tapaa RetroChess-pelaajia ja sovi peleistä virallisessa RetroShare-keskusteluhuoneessa.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1470,12 +1470,12 @@ Tulos: %3
     <message>
         <location line="+11"/>
         <source>Search contacts...</source>
-        <translation>Hae yhteystietoja...</translation>
+        <translation>Etsi yhteystietoja...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Show only online players&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Näytä vain online-pelaajat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Näytä vain paikalla olevat pelaajat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -1504,17 +1504,17 @@ Tulos: %3
         <location line="+158"/>
         <location filename="../gui/NEMainpage.cpp" line="+2181"/>
         <source>Last seen</source>
-        <translation>Viimeksi nähty</translation>
+        <translation>Nähty viimeksi</translation>
     </message>
     <message>
         <location line="-149"/>
         <source>Available players</source>
-        <translation>Tarjolla olevat pelaajat</translation>
+        <translation>Vapaat pelaajat</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Open Game Setup to create a lobby game seek</source>
-        <translation>Avaa Game Setup luodaksesi aulapelihaun</translation>
+        <translation>Avaa pelin asetukset ja tarjoa peliä aulassa</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1526,7 +1526,7 @@ Tulos: %3
     <message>
         <location line="+30"/>
         <source>Tell other chess players that you are not available for a new game.</source>
-        <translation>Kerro muille shakinpelaajille, että et ole käytettävissä uuteen peliin.</translation>
+        <translation>Kerro muille shakinpelaajille, ettet ole käytettävissä uuteen peliin.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1542,7 +1542,7 @@ Tulos: %3
     <message>
         <location line="+11"/>
         <source>Chess and Backgammon settings</source>
-        <translation>Shakki- ja Backgammon-asetukset</translation>
+        <translation>Shakin ja backgammonin asetukset</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1553,7 +1553,7 @@ Tulos: %3
         <location line="+59"/>
         <location filename="../gui/NEMainpage.cpp" line="-343"/>
         <source>Action</source>
-        <translation>Toiminta</translation>
+        <translation>Toiminto</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1563,12 +1563,12 @@ Tulos: %3
     <message>
         <location line="+5"/>
         <source>Mode</source>
-        <translation>tila</translation>
+        <translation>Pelimuoto</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating</source>
-        <translation>Luokitus</translation>
+        <translation>Vahvuusluku</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1589,7 +1589,7 @@ Tulos: %3
     <message>
         <location line="+20"/>
         <source>Active Games</source>
-        <translation>Aktiiviset pelit</translation>
+        <translation>Käynnissä olevat pelit</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -1610,7 +1610,7 @@ Tulos: %3
     <message>
         <location line="+8"/>
         <source>Saved games will appear here for replay and analysis.</source>
-        <translation>Tallennetut pelit näkyvät täällä toistettavaksi ja analysoitavaksi.</translation>
+        <translation>Tallennetut pelit näkyvät täällä toistoa ja analysointia varten.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1618,7 +1618,7 @@ Tulos: %3
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
         <location line="+1392"/>
         <source>Review</source>
-        <translation>Tarkista</translation>
+        <translation>Tarkastele</translation>
     </message>
     <message>
         <location line="-49"/>
@@ -1655,7 +1655,7 @@ Tulos: %3
     <message>
         <location line="+10"/>
         <source>Moves</source>
-        <translation>Liikkuu</translation>
+        <translation>Siirrot</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -1670,7 +1670,7 @@ Tulos: %3
     <message>
         <location line="+10"/>
         <source>Each game has its own leaderboard</source>
-        <translation>Jokaisella pelillä on oma tulostaulukko</translation>
+        <translation>Jokaisella pelillä on oma tulostaulukkonsa</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1687,17 +1687,17 @@ Tulos: %3
     <message>
         <location line="+23"/>
         <source>Standard Glicko-2 rating. A game is counted after both players publish the same signed result.</source>
-        <translation>Normaali Glicko-2-luokitus. Peli lasketaan, kun molemmat pelaajat julkaisevat saman allekirjoitetun tuloksen.</translation>
+        <translation>Tavallinen Glicko-2-vahvuusluku. Peli lasketaan, kun molemmat pelaajat ovat julkaisseet saman allekirjoitetun tuloksen.</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Chess settings...</source>
-        <translation>Shakkiasetukset...</translation>
+        <translation>Shakin asetukset...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Board, pieces, sounds, notifications and identities of RetroChess</source>
-        <translation>Taulu, palat, äänet, ilmoitukset ja RetroChessin identiteetit</translation>
+        <translation>RetroChessin lauta, nappulat, äänet, ilmoitukset ja identiteetit</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1707,7 +1707,7 @@ Tulos: %3
     <message>
         <location line="+3"/>
         <source>Board, sounds, invitations and debug settings of Backgammon</source>
-        <translation>Backgammonin taulu, äänet, kutsut ja virheenkorjausasetukset</translation>
+        <translation>Backgammonin lauta-, ääni-, kutsu- ja vianetsintäasetukset</translation>
     </message>
     <message>
         <location filename="../gui/NEMainpage.cpp" line="-819"/>
@@ -1720,12 +1720,12 @@ Tulos: %3
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
-        <translation>Tuo tämä aktiivinen peliikkuna eteen</translation>
+        <translation>Tuo tämä aktiivinen peli-ikkuna eteen</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>Watch Game</source>
-        <translation>Katso Peli</translation>
+        <translation>Katso peliä</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1733,7 +1733,7 @@ Tulos: %3
         <location line="+28"/>
         <location line="+75"/>
         <source>Watch this live chess game as a spectator</source>
-        <translation>Katso tätä live-shakkipeliä katsojana</translation>
+        <translation>Katso tätä shakkipeliä suorana katsojana</translation>
     </message>
     <message>
         <location line="-821"/>
@@ -1746,7 +1746,7 @@ Tulos: %3
         <location line="+838"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
-        <translation>Tuo tämä Backgammon-ottelu eteen</translation>
+        <translation>Tuo tämä backgammonottelu eteen</translation>
     </message>
     <message>
         <location line="-772"/>
@@ -1767,7 +1767,7 @@ Tulos: %3
     <message>
         <location line="+165"/>
         <source>Delete (%1 games)</source>
-        <translation>Poista (%1 pelit)</translation>
+        <translation>Poista (%1 peliä)</translation>
     </message>
     <message>
         <location line="+93"/>
@@ -1782,12 +1782,12 @@ Tulos: %3
     <message>
         <location line="+0"/>
         <source>Available</source>
-        <translation>Saatavilla</translation>
+        <translation>Vapaa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Playing</source>
-        <translation>Pelaaminen</translation>
+        <translation>Pelaa</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1797,7 +1797,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Offline</source>
-        <translation>Offline-tilassa</translation>
+        <translation>Poissa</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -1812,12 +1812,12 @@ Tulos: %3
     <message>
         <location line="+2"/>
         <source>Invited to play %1. Click to accept.</source>
-        <translation>Kutsuttu pelaamaan %1. Napsauta hyväksyäksesi.</translation>
+        <translation>Sinut on kutsuttu pelaamaan: %1. Hyväksy napsauttamalla.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invited by player. Click to accept and start the game.</source>
-        <translation>Pelaajan kutsuma. Napsauta hyväksyäksesi ja aloittaaksesi pelin.</translation>
+        <translation>Pelaaja kutsui sinut. Hyväksy ja aloita peli napsauttamalla.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -1827,12 +1827,12 @@ Tulos: %3
     <message>
         <location line="+2"/>
         <source>Backgammon invitation sent (%1). Click to cancel it.</source>
-        <translation>Backgammon-kutsu lähetetty (%1). Napsauta peruuttaaksesi sen.</translation>
+        <translation>Backgammon-kutsu lähetetty (%1). Peruuta napsauttamalla.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to cancel invitation</source>
-        <translation>Napsauta peruuttaaksesi kutsun</translation>
+        <translation>Peruuta kutsu napsauttamalla</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -1843,12 +1843,12 @@ Tulos: %3
     <message>
         <location line="-1851"/>
         <source>Play</source>
-        <translation>Pelaa</translation>
+        <translation>Toista</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Accept %1 challenge</source>
-        <translation>Hyväksy %1 haaste</translation>
+        <translation>Hyväksy %1-haaste</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1859,12 +1859,12 @@ Tulos: %3
         <location line="+1"/>
         <location line="+1810"/>
         <source>Invite to chess</source>
-        <translation>Kutsu shakkiin</translation>
+        <translation>Kutsu pelaamaan shakkia</translation>
     </message>
     <message>
         <location line="-1796"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
-        <translation>Valitse shakki-identiteettisi Shakkiprofiilissa ennen pelaajien kutsumista.</translation>
+        <translation>Valitse shakki-identiteettisi shakkiprofiilissa ennen pelaajien kutsumista.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -1875,22 +1875,22 @@ Tulos: %3
     <message>
         <location line="-1841"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Arvio: %1 (%2, %3 pelejä)</translation>
+        <translation>Vahvuusluku: %1 (%2, %3 peliä)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Provisional</source>
-        <translation>Väliaikainen</translation>
+        <translation>Alustava</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Rated</source>
-        <translation>Arvioitu</translation>
+        <translation>Vahvistettu</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Luokituksen poikkeama: %1 (pienempi tarkoittaa luotettavampaa)</translation>
+        <translation>Vahvuusluvun hajonta: %1 (pienempi on luotettavampi)</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1905,12 +1905,12 @@ Tulos: %3
     <message>
         <location line="+2"/>
         <source>Default rating: 1500 (Provisional, no games recorded yet)</source>
-        <translation>Oletusarvosana: 1500 (väliaikainen, ei vielä tallennettuja pelejä)</translation>
+        <translation>Oletusvahvuusluku: 1500 (alustava, ei vielä pelejä)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Default RD: 350 (Provisional)</source>
-        <translation>Oletus-RD: 350 (väliaikainen)</translation>
+        <translation>Oletus-RD: 350 (alustava)</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1922,12 +1922,12 @@ Tulos: %3
         <location line="-81"/>
         <location line="+82"/>
         <source>Casual</source>
-        <translation>Rento</translation>
+        <translation>Ystävyyspeli</translation>
     </message>
     <message>
         <location line="-77"/>
         <source>Sent / received</source>
-        <translation>Lähetetty / vastaanotettu</translation>
+        <translation>Lähetetty / saatu</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1937,12 +1937,12 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Received</source>
-        <translation>Vastaanotettu</translation>
+        <translation>Saatu</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon received</source>
-        <translation>Backgammon vastaanotettu</translation>
+        <translation>Backgammon saatu</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -1957,17 +1957,17 @@ Tulos: %3
     <message>
         <location line="+14"/>
         <source>The rejection could not be sent. Please try again.</source>
-        <translation>Hylkäämistä ei voitu lähettää. Yritä uudelleen.</translation>
+        <translation>Hylkäystä ei voitu lähettää. Yritä uudelleen.</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Your open game</source>
-        <translation>Sinun avoin pelisi</translation>
+        <translation>Avoin pelisi</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Waiting for opponent</source>
-        <translation>Vastustajaa odotellessa</translation>
+        <translation>Odotetaan vastustajaa</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -1983,7 +1983,7 @@ Tulos: %3
     <message>
         <location line="-1601"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
-        <translation>Tallennetut shakkiyhteystiedot säilyttää kaikki tallennetut pelaajat, mukaan lukien offline-yhteystiedot. Käytettävissä olevat tai kutsutut pelaajat näyttää pelaajat, jotka ovat valmiita peliin, sekä saapuvat tai lähtevät kutsut. Napsauta soitinta hiiren kakkospainikkeella tai kaksoisnapsauta toimiaksesi.</translation>
+        <translation>Tallennetuissa shakkiyhteystiedoissa säilyvät kaikki tallennetut pelaajat, myös poissa olevat. Vapaat tai kutsutut pelaajat näyttää peliin valmiit pelaajat sekä saapuneet ja lähetetyt kutsut. Avaa toiminnot napsauttamalla pelaajaa hiiren oikealla painikkeella tai kaksoisnapsauttamalla.</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -1994,13 +1994,13 @@ Tulos: %3
         <location line="+19"/>
         <location line="+73"/>
         <source>%1 — %2 (Contact Match)</source>
-        <translation>%1 — %2 (Ota yhteyttä)</translation>
+        <translation>%1 — %2 (yhteystietojen ottelu)</translation>
     </message>
     <message>
         <location line="-69"/>
         <location line="+80"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
-        <translation>Aktiivinen ottelu välillä %1 (%2) ja %3 (%4)</translation>
+        <translation>Käynnissä oleva ottelu: %1 (%2) ja %3 (%4)</translation>
     </message>
     <message>
         <location line="-43"/>
@@ -2010,12 +2010,12 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Backgammon match between %1 (%2) and %3 (%4)</source>
-        <translation>Backgammon-ottelu välillä %1 (%2) ja %3 (%4)</translation>
+        <translation>Backgammonottelu: %1 (%2) ja %3 (%4)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Backgammon matches cannot be watched</source>
-        <translation>Backgammon-otteluita ei voi katsoa</translation>
+        <translation>Backgammonotteluita ei voi katsoa</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -2025,23 +2025,23 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Your Backgammon match: %1</source>
-        <translation>Backgammon-ottelusi: %1</translation>
+        <translation>Backgammonottelusi: %1</translation>
     </message>
     <message>
         <location line="+76"/>
         <location line="+49"/>
         <source>Connected to the official RetroChess lobby.</source>
-        <translation>Yhdistetty viralliseen RetroChess-aulaan.</translation>
+        <translation>Yhteys viralliseen RetroChess-aulaan on muodostettu.</translation>
     </message>
     <message>
         <location line="-32"/>
         <source>Searching for official lobby 0174BD3E49231CDA…</source>
-        <translation>Haetaan virallista aulaa 0174BD3E49231CDA…</translation>
+        <translation>Etsitään virallista aulaa 0174BD3E49231CDA…</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>A PGP-linked GXS identity is required to join this lobby.</source>
-        <translation>Tähän aulaan liittyminen edellyttää PGP-linkitettyä GXS-identiteettiä.</translation>
+        <translation>Tähän aulaan liittyminen vaatii PGP:hen linkitetyn GXS-identiteetin.</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -2056,50 +2056,50 @@ Tulos: %3
     <message>
         <location line="+54"/>
         <source>FIBS ratings for Backgammon and Long Nardy matches, synchronized via GXS tunnels. Longer matches count more. A match counts after both players exchange matching signed receipts.</source>
-        <translation>FIBS-luokitukset Backgammon- ja Long Nardy -otteluissa, synkronoituna GXS-tunnelien kautta. Pidemmät ottelut merkitsevät enemmän. Ottelu lasketaan, kun molemmat pelaajat vaihtavat vastaavat allekirjoitetut kuitit.</translation>
+        <translation>Backgammon- ja pitkä nardi -otteluiden FIBS-vahvuusluvut, synkronoitu GXS-tunnelien kautta. Pidemmät ottelut painavat enemmän. Ottelu lasketaan, kun molemmat pelaajat ovat vaihtaneet toisiaan vastaavat allekirjoitetut kuitit.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Standard Glicko-2 ratings synchronized via GXS tunnels. Games count after both players exchange matching signed receipts.</source>
-        <translation>Standardi Glicko-2-luokitukset synkronoidaan GXS-tunneleiden kautta. Pelit lasketaan sen jälkeen, kun molemmat pelaajat vaihtavat vastaavat allekirjoitetut kuitit.</translation>
+        <translation>Tavalliset Glicko-2-vahvuusluvut, synkronoitu GXS-tunnelien kautta. Pelit lasketaan, kun molemmat pelaajat ovat vaihtaneet toisiaan vastaavat allekirjoitetut kuitit.</translation>
     </message>
     <message>
         <location line="+150"/>
         <location line="+276"/>
         <source>Waiting for opponent to accept rematch</source>
-        <translation>Odotetaan, että vastustaja hyväksyy uusintaottelun</translation>
+        <translation>Odotetaan, että vastustaja hyväksyy uusintapelin</translation>
     </message>
     <message>
         <location line="-262"/>
         <location line="+194"/>
         <source>Rematch</source>
-        <translation>Uusintaottelu</translation>
+        <translation>Uusintapeli</translation>
     </message>
     <message>
         <location line="-194"/>
         <location line="+194"/>
         <source>Your opponent requests a rematch. Accept?</source>
-        <translation>Vastustajasi pyytää uusintaottelua. Hyväksyä?</translation>
+        <translation>Vastustaja pyytää uusintapeliä. Hyväksytkö?</translation>
     </message>
     <message>
         <location line="+184"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Henkilöllisyysnimi: %1&lt;br/&gt;Identiteettitunnus: %2</translation>
+        <translation>Identiteetin nimi: %1&lt;br/&gt;Identiteetin tunnus: %2</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Review and replay this game</source>
-        <translation>Tarkista ja pelaa tämä peli uudelleen</translation>
+        <translation>Tarkastele ja toista tämä peli</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Double-click a saved game to replay every position.</source>
-        <translation>Kaksoisnapsauta tallennettua peliä pelataksesi jokaisen paikan uudelleen.</translation>
+        <translation>Toista kaikki asemat kaksoisnapsauttamalla tallennettua peliä.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No saved games yet. Finished and interrupted games will appear here.</source>
-        <translation>Ei vielä tallennettuja pelejä. Valmiit ja keskeytetyt pelit näkyvät täällä.</translation>
+        <translation>Ei vielä tallennettuja pelejä. Päättyneet ja keskeytyneet pelit näkyvät täällä.</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -2125,7 +2125,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Delete the saved game between %1 and %2?</source>
-        <translation>Poistetaanko tallennettu peli välillä %1 ja %2?</translation>
+        <translation>Poistetaanko tallennettu peli %1 – %2?</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2135,7 +2135,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Delete the %1 selected saved games?</source>
-        <translation>Poistetaanko %1 valitut tallennetut pelit?</translation>
+        <translation>Poistetaanko %1 valittua tallennettua peliä?</translation>
     </message>
     <message>
         <location line="+247"/>
@@ -2149,7 +2149,7 @@ Tulos: %3
         <location line="+374"/>
         <location line="+8"/>
         <source>Show only online chess players</source>
-        <translation>Näytä vain online-shakin pelaajat</translation>
+        <translation>Näytä vain paikalla olevat shakinpelaajat</translation>
     </message>
     <message>
         <location line="-238"/>
@@ -2164,7 +2164,7 @@ Tulos: %3
     <message>
         <location line="+8"/>
         <source>Show column …</source>
-        <translation>Näytä sarake…</translation>
+        <translation>Näytä sarake …</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -2189,12 +2189,12 @@ Tulos: %3
     <message>
         <location line="+3"/>
         <source>Start private chat</source>
-        <translation>Aloita yksityinen chat</translation>
+        <translation>Aloita yksityiskeskustelu</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Remove chess contact</source>
-        <translation>Poista shakkikontakti</translation>
+        <translation>Poista shakkiyhteystieto</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -2204,12 +2204,12 @@ Tulos: %3
     <message>
         <location line="+24"/>
         <source>Private chat</source>
-        <translation>Yksityinen chat</translation>
+        <translation>Yksityiskeskustelu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select or create an identity before starting a private chat.</source>
-        <translation>Valitse tai luo henkilöllisyys ennen yksityisen chatin aloittamista.</translation>
+        <translation>Valitse tai luo identiteetti ennen yksityiskeskustelun aloittamista.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2229,7 +2229,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Unknown hash.</source>
-        <translation>Tuntematon hash.</translation>
+        <translation>Tuntematon tiiviste.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2239,32 +2239,32 @@ Tulos: %3
     <message>
         <location line="+2"/>
         <source>Cannot start private chat</source>
-        <translation>Yksityistä chattia ei voi aloittaa</translation>
+        <translation>Yksityiskeskustelua ei voi aloittaa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Private chat could not be initiated: %1 (code %2)</source>
-        <translation>Yksityistä keskustelua ei voitu aloittaa: %1 (koodi %2)</translation>
+        <translation>Yksityiskeskustelua ei voitu aloittaa: %1 (koodi %2)</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Add Chess Player</source>
-        <translation>Lisää shakkipelaaja</translation>
+        <translation>Lisää shakinpelaaja</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Select GXS identities to add as chess contacts:</source>
-        <translation>Valitse GXS-identiteetit, jotka lisätään shakkikontakteiksi:</translation>
+        <translation>Valitse shakkiyhteystiedoiksi lisättävät GXS-identiteetit:</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Create lobby game</source>
-        <translation>Luo aulapeli</translation>
+        <translation>Luo peli aulaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please select your chess identity in Chess profile before creating a game.</source>
-        <translation>Valitse shakki-identiteettisi Shakkiprofiilissa ennen pelin luomista.</translation>
+        <translation>Valitse shakki-identiteettisi shakkiprofiilissa ennen pelin luomista.</translation>
     </message>
 </context>
 <context>
@@ -2272,22 +2272,22 @@ Tulos: %3
     <message>
         <location filename="../RetroChessPlugin.cpp" line="+158"/>
         <source>&lt;h3&gt;RetroShare RetroChess plugin&lt;/h3&gt;</source>
-        <translation>&lt;h3&gt;RetroShare RetroChess -laajennus&lt;/h3&gt;</translation>
+        <translation>&lt;h3&gt;RetroSharen RetroChess-lisäosa&lt;/h3&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Version %1.%2.%3 (commit %4)&lt;br/&gt;</source>
-        <translation>Versio %1.%2.%3 (sitoudu %4)&lt;br/&gt;</translation>
+        <translation>Versio %1.%2.%3 (commit %4)&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
-        <translation>&lt;br/&gt; *Käyttäjät: Chozabu,Texas-C&lt;br/&gt;</translation>
+        <translation>&lt;br/&gt;  *Tekijät:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;RetroChess-laajennus lisää RetroShareen online-shakin ja backgammonin.&lt;UL&gt;</translation>
+        <translation>&lt;br/&gt;RetroChess-lisäosa tuo RetroShareen verkkoshakin ja backgammonin.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
@@ -2312,7 +2312,7 @@ Tulos: %3
     <message>
         <location line="+9"/>
         <source>Connect Four</source>
-        <translation>Yhdistä neljä</translation>
+        <translation>Neljän suora</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2322,7 +2322,7 @@ Tulos: %3
     <message>
         <location line="+17"/>
         <source>Invitation expired</source>
-        <translation>Kutsu on vanhentunut</translation>
+        <translation>Kutsu vanheni</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -2332,27 +2332,27 @@ Tulos: %3
     <message>
         <location line="+3"/>
         <source>Opponent disconnected</source>
-        <translation>Vastustaja on katkaistu</translation>
+        <translation>Vastustajan yhteys katkesi</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Your opponent resigned.</source>
-        <translation>Vastustajasi erosi.</translation>
+        <translation>Vastustaja luovutti.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your opponent left the game.</source>
-        <translation>Vastustajasi jätti pelin.</translation>
+        <translation>Vastustaja poistui pelistä.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Opponent left the match</source>
-        <translation>Vastustaja jätti ottelun</translation>
+        <translation>Vastustaja poistui ottelusta</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Invite to Connect Four</source>
-        <translation>Kutsu Connect Fouriin</translation>
+        <translation>Kutsu pelaamaan Neljän suoraa</translation>
     </message>
     <message>
         <location filename="../backgammon/RetroChessBackgammon.cpp" line="+71"/>
@@ -2368,17 +2368,17 @@ Tulos: %3
     <message>
         <location line="+38"/>
         <source>Invite to Backgammon</source>
-        <translation>Kutsu Backgammoniin</translation>
+        <translation>Kutsu pelaamaan backgammonia</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invite to Backgammon (use the Backgammon plugin)</source>
-        <translation>Kutsu Backgammoniin (käytä Backgammon-laajennusta)</translation>
+        <translation>Kutsu pelaamaan backgammonia (käytä Backgammon-lisäosaa)</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Long Nardy</source>
-        <translation>Pitkä Nardy</translation>
+        <translation>Pitkä nardi</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2393,12 +2393,12 @@ Tulos: %3
     <message>
         <location line="+138"/>
         <source>You</source>
-        <translation>sinä</translation>
+        <translation>Sinä</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+104"/>
         <source>In</source>
-        <translation>sisään</translation>
+        <translation>Sisään</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2408,7 +2408,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Dropped</source>
-        <translation>Pudonnut</translation>
+        <translation>Hylätty</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2418,7 +2418,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Note</source>
-        <translation>Huom</translation>
+        <translation>Huomautus</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -2428,17 +2428,17 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Down – looking for a route</source>
-        <translation>Alas – reittiä etsimässä</translation>
+        <translation>Alhaalla – etsitään reittiä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Can talk</source>
-        <translation>Osaa puhua</translation>
+        <translation>Voi viestiä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remotely closed</source>
-        <translation>Etäsuljettu</translation>
+        <translation>Toinen osapuoli sulki</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2473,77 +2473,77 @@ Tulos: %3
     <message>
         <location filename="../gui/ChessPosition.cpp" line="+85"/>
         <source>FEN must contain six fields</source>
-        <translation>FEN:ssä on oltava kuusi kenttää</translation>
+        <translation>FENissä on oltava kuusi kenttää</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>FEN must contain eight ranks</source>
-        <translation>FEN:ssä on oltava kahdeksan riviä</translation>
+        <translation>FENissä on oltava kahdeksan riviä</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>FEN contains an invalid piece or rank</source>
-        <translation>FEN sisältää virheellisen palan tai arvosanan</translation>
+        <translation>FENissä on virheellinen nappula tai rivi</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Every FEN rank must contain eight squares</source>
-        <translation>Jokaisessa FEN-luokassa on oltava kahdeksan ruutua</translation>
+        <translation>Jokaisella FEN-rivillä on oltava kahdeksan ruutua</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain one king of each colour</source>
-        <translation>FEN:ssä on oltava yksi kuningas jokaisesta väristä</translation>
+        <translation>FENissä on oltava yksi kumpaakin väriä oleva kuningas</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Invalid side-to-move field</source>
-        <translation>Virheellinen sivulta siirtoon -kenttä</translation>
+        <translation>Virheellinen siirtovuoron kenttä</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid castling rights</source>
-        <translation>Virheelliset casting-oikeudet</translation>
+        <translation>Virheelliset tornitusoikeudet</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid en-passant square</source>
-        <translation>Virheellinen en-passant-neliö</translation>
+        <translation>Virheellinen ohestalyöntiruutu</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters</source>
-        <translation>Virheelliset FEN-siirtolaskurit</translation>
+        <translation>Virheelliset FENin siirtolaskurit</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Move contains an invalid square</source>
-        <translation>Siirto sisältää virheellisen neliön</translation>
+        <translation>Siirrossa on virheellinen ruutu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Source square is empty</source>
-        <translation>Lähderuutu on tyhjä</translation>
+        <translation>Lähtöruutu on tyhjä</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wrong side to move</source>
-        <translation>Väärä puoli siirtää</translation>
+        <translation>Siirtovuoro on toisella puolella</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Destination contains a friendly piece</source>
-        <translation>Kohde sisältää ystävällisen palan</translation>
+        <translation>Kohderuudussa on oma nappula</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Piece cannot legally reach the destination</source>
-        <translation>Pala ei pääse laillisesti määränpäähän</translation>
+        <translation>Nappula ei voi laillisesti siirtyä kohderuutuun</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Move leaves the king in check</source>
-        <translation>Move jättää kuninkaan kuriin</translation>
+        <translation>Siirto jättää kuninkaan shakkiin</translation>
     </message>
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="+225"/>
@@ -2563,7 +2563,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Sky</source>
-        <translation>Sky</translation>
+        <translation>Taivas</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2578,7 +2578,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Checkers</source>
-        <translation>Tammi</translation>
+        <translation>Ruudullinen</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2621,12 +2621,12 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Long Nardy, 1 point</source>
-        <translation>Long Nardy, 1 piste</translation>
+        <translation>Pitkä nardi, 1 piste</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Long Nardy, 3 points</source>
-        <translation>Long Nardy, 3 pistettä</translation>
+        <translation>Pitkä nardi, 3 pistettä</translation>
     </message>
 </context>
 <context>
@@ -2634,7 +2634,7 @@ Tulos: %3
     <message>
         <location filename="../gui/RetroChessChatWidgetHolder.cpp" line="+93"/>
         <source>Invite to Chess</source>
-        <translation>Kutsu shakkiin</translation>
+        <translation>Kutsu pelaamaan shakkia</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -2650,12 +2650,12 @@ Tulos: %3
         <location line="-307"/>
         <location line="+160"/>
         <source>%1 is currently busy and cannot accept a chess invitation.</source>
-        <translation>%1 on tällä hetkellä kiireinen eikä voi hyväksyä shakkikutsua.</translation>
+        <translation>%1 on juuri nyt varattu eikä voi hyväksyä shakkikutsua.</translation>
     </message>
     <message>
         <location line="-142"/>
         <source>%1 inviting you to start Chess. Do you want to accept or decline the invitation?</source>
-        <translation>%1 kutsuu sinut aloittamaan shakin. Haluatko hyväksyä vai hylätä kutsun?</translation>
+        <translation>%1 kutsuu sinut aloittamaan shakkipelin. Haluatko hyväksyä vai hylätä kutsun?</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2687,7 +2687,7 @@ Tulos: %3
         <location line="+6"/>
         <location line="+90"/>
         <source>RetroChess</source>
-        <translation>RetroShakki</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="-104"/>
@@ -2697,27 +2697,27 @@ Tulos: %3
     <message>
         <location line="+10"/>
         <source>Chess invite queued for %1 — will send when connection is ready.</source>
-        <translation>Shakkikutsu jonossa %1 — lähetetään, kun yhteys on valmis.</translation>
+        <translation>Shakkikutsu pelaajalle %1 on jonossa — se lähetetään, kun yhteys on valmis.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Chess invite queued — connecting to contact, will send automatically...</source>
-        <translation>Shakkikutsu jonossa — muodostetaan yhteys kontaktiin, lähetetään automaattisesti...</translation>
+        <translation>Shakkikutsu on jonossa — yhdistetään yhteystietoon, lähetetään automaattisesti...</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>You&apos;re now inviting %1 to play Chess</source>
-        <translation>Kutsut nyt %1 pelaamaan shakkia</translation>
+        <translation>Kutsut nyt pelaajan %1 pelaamaan shakkia</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Connection to chess partner was lost. You can invite them again.</source>
-        <translation>Yhteys shakkikumppaniin katkesi. Voit kutsua heidät uudelleen.</translation>
+        <translation>Yhteys shakkikumppaniin katkesi. Voit kutsua hänet uudelleen.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>%1 left the chess game. The game has ended.</source>
-        <translation>%1 jätti shakkipelin. Peli on päättynyt.</translation>
+        <translation>%1 poistui shakkipelistä. Peli on päättynyt.</translation>
     </message>
 </context>
 <context>
@@ -2725,7 +2725,7 @@ Tulos: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.ui" line="+14"/>
         <source>RetroChess – Debug</source>
-        <translation>RetroChess – Debug</translation>
+        <translation>RetroChess – vianetsintä</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -2735,22 +2735,22 @@ Tulos: %3
     <message>
         <location line="+26"/>
         <source>Filter: name, tunnel, message, note…</source>
-        <translation>Suodatin: nimi, tunneli, viesti, muistiinpano…</translation>
+        <translation>Suodatin: nimi, tunneli, viesti, huomautus…</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Show only one area of RetroChess</source>
-        <translation>Näytä vain yksi RetroChess-alue</translation>
+        <translation>Näytä vain yksi RetroChessin osa-alue</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Failed sends, dropped or ignored packets, timeouts, tunnels going down, desynchronizations</source>
-        <translation>Epäonnistuneet lähetykset, pudotetut tai huomiotta jätetyt paketit, aikakatkaisut, tunnelien katoaminen, synkronointi</translation>
+        <translation>Epäonnistuneet lähetykset, hylätyt tai ohitetut paketit, aikakatkaisut, tunnelien katkeamiset, synkronoinnin menetykset</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Only problems</source>
-        <translation>Vain ongelmia</translation>
+        <translation>Vain ongelmat</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -2765,7 +2765,7 @@ Tulos: %3
     <message>
         <location line="+20"/>
         <source>Copy the shown lines, e.g. to send them to a developer</source>
-        <translation>Kopioi näytetyt rivit, esim. lähettää ne kehittäjälle</translation>
+        <translation>Kopioi näkyvät rivit esimerkiksi kehittäjälle lähetettäväksi</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2775,12 +2775,12 @@ Tulos: %3
     <message>
         <location line="+7"/>
         <source>Forget all lines kept so far</source>
-        <translation>Unohda kaikki tähän mennessä pidetyt rivit</translation>
+        <translation>Unohda kaikki tähän asti säilytetyt rivit</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Clear</source>
-        <translation>Selkeä</translation>
+        <translation>Tyhjennä</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -2790,18 +2790,18 @@ Tulos: %3
     <message>
         <location line="+5"/>
         <source>What</source>
-        <translation>Mitä</translation>
+        <translation>Mikä</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Area</source>
-        <translation>Alue</translation>
+        <translation>Osa-alue</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+78"/>
         <source>Peer</source>
-        <translation>Peer</translation>
+        <translation>Vastapuoli</translation>
     </message>
     <message>
         <location line="-73"/>
@@ -2818,12 +2818,12 @@ Tulos: %3
     <message>
         <location line="+5"/>
         <source>Bytes</source>
-        <translation>tavua</translation>
+        <translation>Tavua</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Note</source>
-        <translation>Huom</translation>
+        <translation>Huomautus</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -2833,7 +2833,7 @@ Tulos: %3
     <message>
         <location line="+21"/>
         <source>GXS tunnels used by RetroChess. &quot;RetroChess&quot; says what the tunnel is used for. &quot;Pending&quot; packets were sent but not acknowledged by the other side yet. Byte totals include tunnel management and other services sharing the tunnel.</source>
-        <translation>RetroChessin käyttämät GXS-tunnelit. &quot;RetroChess&quot; kertoo mihin tunnelia käytetään. &quot;Odottavat&quot; paketit lähetettiin, mutta toinen osapuoli ei ole vielä kuitannut. Tavujen kokonaismäärät sisältävät tunnelinhallinnan ja muut tunnelin jakavat palvelut.</translation>
+        <translation>RetroChessin käyttämät GXS-tunnelit. ”RetroChess” kertoo, mihin tunnelia käytetään. ”Odottavat” paketit on lähetetty, mutta toinen osapuoli ei ole vielä kuitannut niitä. Tavumäärät sisältävät tunnelin hallinnan ja muut tunnelia käyttävät palvelut.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -2844,7 +2844,7 @@ Tulos: %3
     <message>
         <location line="-83"/>
         <source>Side</source>
-        <translation>Sivu</translation>
+        <translation>Puoli</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2854,17 +2854,17 @@ Tulos: %3
     <message>
         <location line="+5"/>
         <source>RetroChess</source>
-        <translation>RetroShakki</translation>
+        <translation>RetroChess</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Pending</source>
-        <translation>Odottaa</translation>
+        <translation>Odottavat</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Bytes out</source>
-        <translation>Tavut ulos</translation>
+        <translation>Tavua ulos</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2874,17 +2874,17 @@ Tulos: %3
     <message>
         <location line="+9"/>
         <source>Contacts &amp;&amp; games</source>
-        <translation>Yhteystiedot &amp; &amp; pelit</translation>
+        <translation>Yhteystiedot &amp;&amp; pelit</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Every chess contact and every identity RetroChess has a tunnel, game or invitation with. Presence is checked with a probe over the tunnel; after 7 probes in a row without answer the contact is dormant and checked rarely.</source>
-        <translation>Jokaisella shakkikontaktilla ja jokaisella henkilöllisyydellä RetroChessillä on tunneli, peli tai kutsu. Läsnäolo tarkistetaan tunnelin yläpuolella olevalla anturin avulla; 7 peräkkäisen ilman vastausta antamisen jälkeen kontakti on lepotilassa ja tarkistetaan harvoin.</translation>
+        <translation>Kaikki shakkiyhteystiedot ja identiteetit, joiden kanssa RetroChessillä on tunneli, peli tai kutsu. Läsnäolo tarkistetaan kyselyllä tunnelin kautta; kun 7 peräkkäiseen kyselyyn ei vastata, yhteystieto on lepotilassa ja se tarkistetaan harvoin.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Contact</source>
-        <translation>Ota yhteyttä</translation>
+        <translation>Yhteystieto</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2894,22 +2894,22 @@ Tulos: %3
     <message>
         <location line="+5"/>
         <source>Failures</source>
-        <translation>Epäonnistumisia</translation>
+        <translation>Virheet</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last seen</source>
-        <translation>Viimeksi nähty</translation>
+        <translation>Nähty viimeksi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Next probe</source>
-        <translation>Seuraava koetin</translation>
+        <translation>Seuraava kysely</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Reply due</source>
-        <translation>Vastaus erääntyy</translation>
+        <translation>Vastausta odotetaan</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2929,22 +2929,22 @@ Tulos: %3
     <message>
         <location filename="../gui/RetroChessDebugDialog.cpp" line="+25"/>
         <source>All areas</source>
-        <translation>Kaikki alueet</translation>
+        <translation>Kaikki osa-alueet</translation>
     </message>
     <message>
         <location line="+136"/>
         <source>%1 packets in, %2 out, %3 problems</source>
-        <translation>%1 paketteja sisään, %2 ulos, %3 ongelmia</translation>
+        <translation>%1 pakettia sisään, %2 ulos, %3 ongelmaa</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>we opened it</source>
-        <translation>avasimme sen</translation>
+        <translation>me avasimme sen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>opened by the peer</source>
-        <translation>vertaisen avaama</translation>
+        <translation>vastapuoli avasi sen</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2955,7 +2955,7 @@ Tulos: %3
     <message>
         <location line="+6"/>
         <source>no GXS tunnels used by RetroChess or Backgammon</source>
-        <translation>ei RetroChessin tai Backgammonin käyttämiä GXS-tunneleita</translation>
+        <translation>RetroChess ja Backgammon eivät käytä GXS-tunneleita</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -2970,7 +2970,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>, waiting for the peer to dial</source>
-        <translation>, odottaa, että vertais soittaa</translation>
+        <translation>, odotetaan vastapuolen yhteyttä</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2986,7 +2986,7 @@ Tulos: %3
         <location line="+1"/>
         <location line="+1"/>
         <source>in %1</source>
-        <translation>%1</translation>
+        <translation>%1 kuluttua</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -2996,25 +2996,25 @@ Tulos: %3
     <message>
         <location line="+3"/>
         <source>not a contact</source>
-        <translation>ei kontaktia</translation>
+        <translation>ei yhteystieto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>gone</source>
-        <translation>mennyt</translation>
+        <translation>poissa</translation>
     </message>
     <message numerus="yes">
         <location line="+4"/>
         <source>, %n not acknowledged</source>
         <translation>
-            <numerusform>, %n ei kuitattu</numerusform>
-            <numerusform>, %n ei kuitattu</numerusform>
+            <numerusform>, %n kuittaamaton</numerusform>
+            <numerusform>, %n kuittaamatonta</numerusform>
         </translation>
     </message>
     <message>
         <location line="+12"/>
         <source>no chess contacts, games or invitations, no Backgammon matches</source>
-        <translation>ei shakkikontakteja, pelejä tai kutsuja, ei backgammon-otteluita</translation>
+        <translation>ei shakkiyhteystietoja, pelejä eikä kutsuja, ei backgammonotteluita</translation>
     </message>
 </context>
 <context>
@@ -3024,7 +3024,7 @@ Tulos: %3
         <location line="+21"/>
         <location line="+3"/>
         <source>Rating</source>
-        <translation>Luokitus</translation>
+        <translation>Vahvuusluku</translation>
     </message>
     <message>
         <location line="-23"/>
@@ -3033,7 +3033,7 @@ Tulos: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Provisional</source>
-        <translation>Väliaikainen</translation>
+        <translation>Alustava</translation>
     </message>
     <message>
         <location line="-139"/>
@@ -3042,7 +3042,7 @@ Tulos: %3
         <location line="+14"/>
         <location line="+8"/>
         <source>Rated</source>
-        <translation>Arvioitu</translation>
+        <translation>Vahvistettu</translation>
     </message>
     <message>
         <location line="-138"/>
@@ -3059,7 +3059,7 @@ Tulos: %3
     <message>
         <location line="-20"/>
         <source>ID:</source>
-        <translation>ID:</translation>
+        <translation>Tunnus:</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -3087,13 +3087,13 @@ Tulos: %3
         <location line="+1"/>
         <location line="+3"/>
         <source>W</source>
-        <translation>W</translation>
+        <translation>V</translation>
     </message>
     <message>
         <location line="-3"/>
         <location line="+3"/>
         <source>L</source>
-        <translation>L</translation>
+        <translation>H</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -3105,37 +3105,37 @@ Tulos: %3
         <location line="-3"/>
         <location line="+3"/>
         <source>Last played</source>
-        <translation>Viimeksi pelattu</translation>
+        <translation>Pelattu viimeksi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>D</source>
-        <translation>D</translation>
+        <translation>T</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Identity name: %1&lt;br/&gt;Identity Id: %2</source>
-        <translation>Henkilöllisyysnimi: %1&lt;br/&gt;Identiteettitunnus: %2</translation>
+        <translation>Identiteetin nimi: %1&lt;br/&gt;Identiteetin tunnus: %2</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>FIBS rating: %1 (%2, %3 matches)</source>
-        <translation>FIBS-luokitus: %1 (%2, %3 vastaa)</translation>
+        <translation>FIBS-vahvuusluku: %1 (%2, %3 ottelua)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Experience: %1 points of rated matches (below 400 the rating moves faster)</source>
-        <translation>Kokemus: %1 pistettä arvioiduista otteluista (alle 400 arvosana liikkuu nopeammin)</translation>
+        <translation>Kokemus: %1 pistettä vahvuusotteluista (alle 400:ssa vahvuusluku muuttuu nopeammin)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Rating: %1 (%2, %3 games)</source>
-        <translation>Arvio: %1 (%2, %3 pelejä)</translation>
+        <translation>Vahvuusluku: %1 (%2, %3 peliä)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Rating Deviation: %1 (lower means more reliable)</source>
-        <translation>Luokituksen poikkeama: %1 (pienempi tarkoittaa luotettavampaa)</translation>
+        <translation>Vahvuusluvun hajonta: %1 (pienempi on luotettavampi)</translation>
     </message>
 </context>
 <context>
@@ -3156,13 +3156,13 @@ Tulos: %3
     <message>
         <location filename="../gui/RetroChessSettings.cpp" line="-287"/>
         <source>RetroChess Settings</source>
-        <translation>RetroChess-asetukset</translation>
+        <translation>RetroChessin asetukset</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+14"/>
         <source>General</source>
-        <translation>Kenraali</translation>
+        <translation>Yleiset</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -3174,13 +3174,13 @@ Tulos: %3
         <location line="-91"/>
         <location line="+141"/>
         <source>Boards</source>
-        <translation>Taulut</translation>
+        <translation>Laudat</translation>
     </message>
     <message>
         <location line="-140"/>
         <location line="+312"/>
         <source>Pieces</source>
-        <translation>Kappaleita</translation>
+        <translation>Nappulat</translation>
     </message>
     <message>
         <location line="-311"/>
@@ -3196,7 +3196,7 @@ Tulos: %3
     <message>
         <location line="+7"/>
         <source>System Default</source>
-        <translation>Järjestelmän oletusarvo</translation>
+        <translation>Järjestelmän oletus</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3211,87 +3211,87 @@ Tulos: %3
     <message>
         <location line="+11"/>
         <source>Always Promote to Queen</source>
-        <translation>Ylennä aina Queeniksi</translation>
+        <translation>Korota aina kuningattareksi</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Confirm Resign or Draw</source>
-        <translation>Vahvista eroaminen tai tasapeli</translation>
+        <translation>Vahvista luovutus tai tasapeli</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Debug</source>
-        <translation>Debug</translation>
+        <translation>Vianetsintä</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Log tunnel activity</source>
-        <translation>Kirjaa tunnelin toimintaa</translation>
+        <translation>Kirjaa tunnelien toiminta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes every tunnel request, status change, close and packet sent/received by RetroChess to retrochess_tunnels.log in your RetroShare profile folder, plus a tunnel overview every minute.</source>
-        <translation>Kirjoittaa jokaisen RetroChessin lähettämän/vastaanotetun tunnelipyynnön, tilanmuutoksen, sulkemisen ja paketin retrochess_tunnels.logiin RetroShare-profiilikansioosi sekä tunnelin yleiskatsauksen minuutin välein.</translation>
+        <translation>Kirjoittaa kaikki RetroChessin tunnelipyynnöt, tilamuutokset, sulkemiset sekä lähetetyt ja vastaanotetut paketit tiedostoon retrochess_tunnels.log RetroShare-profiilikansiossasi sekä yhteenvedon tunneleista minuutin välein.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Log chess activity</source>
-        <translation>Log shakkitoiminta</translation>
+        <translation>Kirjaa shakin toiminta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Writes leaderboard results and sync, invitations and toasters, games and moves, spectators, and leaderboard file load/save to retrochess_activity.log in your RetroShare profile folder.</source>
-        <translation>Kirjoittaa tulostaulukon tulokset ja synkronointi, kutsut ja leivänpaahtimet, pelit ja liikkeet, katsojat ja tulostaulukon tiedostot ladataan/tallennetaan osoitteeseen retrochess_activity.log RetroShare-profiilikansioosi.</translation>
+        <translation>Kirjoittaa tulostaulukon tulokset ja synkronoinnin, kutsut ja ilmoitukset, pelit ja siirrot, katsojat sekä tulostaulukkotiedoston latauksen ja tallennuksen tiedostoon retrochess_activity.log RetroShare-profiilikansiossasi.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Debug window…</source>
-        <translation>Viankorjausikkuna…</translation>
+        <translation>Vianetsintäikkuna…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Live traffic (works without the log files), tunnels, and chess contacts with their presence state, games and invitations.</source>
-        <translation>Live-liikenne (toimii ilman lokitiedostoja), tunnelit ja shakkikontaktit läsnäolotilalla, pelit ja kutsut.</translation>
+        <translation>Liikenne reaaliajassa (toimii ilman lokitiedostoja), tunnelit sekä shakkiyhteystiedot läsnäoloineen, peleineen ja kutsuineen.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Enable the identities that can receive game requests. Choose the identity used for new connections.</source>
-        <translation>Ota käyttöön identiteetit, jotka voivat vastaanottaa pelipyyntöjä. Valitse uusissa yhteyksissä käytettävä identiteetti.</translation>
+        <translation>Ota käyttöön identiteetit, jotka voivat saada pelipyyntöjä. Valitse uusissa yhteyksissä käytettävä identiteetti.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Preferred playing identity:</source>
-        <translation>Ensisijainen peliidentiteetti:</translation>
+        <translation>Ensisijainen peli-identiteetti:</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Choose a board theme.</source>
-        <translation>Valitse taulun teema.</translation>
+        <translation>Valitse laudan teema.</translation>
     </message>
     <message>
         <location line="+103"/>
         <source>Choose which RetroChess events are allowed to play a sound. Preview buttons play a sample.</source>
-        <translation>Valitse, mitkä RetroChess-tapahtumat saavat toistaa äänen. Esikatselupainikkeet toistavat näytteen.</translation>
+        <translation>Valitse, mitkä RetroChessin tapahtumat saavat toistaa äänen. Esikatselupainikkeet toistavat näytteen.</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Piece move</source>
-        <translation>Kappaleen liike</translation>
+        <translation>Nappulan siirto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a normal chess move</source>
-        <translation>Normaalin shakkiliikkeen jälkeen</translation>
+        <translation>Tavallisen shakkisiirron jälkeen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Piece capture</source>
-        <translation>Kappaleen vangitseminen</translation>
+        <translation>Nappulan lyönti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>After a piece is captured</source>
-        <translation>Kun pala on vangittu</translation>
+        <translation>Kun nappula on lyöty</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3311,12 +3311,12 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>When an invitation toaster is received</source>
-        <translation>Kun kutsu leivänpaahdin vastaanotetaan</translation>
+        <translation>Kun kutsuilmoitus saapuu</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose a piece theme. Classic is the default.</source>
-        <translation>Valitse palateema. Classic on oletusarvo.</translation>
+        <translation>Valitse nappulateema. Klassinen on oletus.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -3357,12 +3357,12 @@ Tulos: %3
     <message>
         <location line="+7"/>
         <source>Player1</source>
-        <translation>Pelaaja 1</translation>
+        <translation>Player1</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>StatusBar</source>
-        <translation>Tilapalkki</translation>
+        <translation>StatusBar</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -3377,7 +3377,7 @@ Tulos: %3
     <message>
         <location line="+7"/>
         <source>Player2</source>
-        <translation>Pelaaja 2</translation>
+        <translation>Player2</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3387,12 +3387,12 @@ Tulos: %3
     <message>
         <location line="+69"/>
         <source>Moves:</source>
-        <translation>Liikkeitä:</translation>
+        <translation>Siirrot:</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+327"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
-        <translation>Katsotaan: %1 (valkoinen) vs %2 (musta) [Katsojatila]</translation>
+        <translation>Katsotaan: %1 (valkoinen) vastaan %2 (musta) [katsojatila]</translation>
     </message>
     <message>
         <location line="+183"/>
@@ -3407,7 +3407,7 @@ Tulos: %3
     <message>
         <location line="+56"/>
         <source>Initial position</source>
-        <translation>Alkuasento</translation>
+        <translation>Alkuasema</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3422,23 +3422,23 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Latest position</source>
-        <translation>Viimeisin sijainti</translation>
+        <translation>Uusin asema</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Pieces captured by opponent</source>
-        <translation>Vastustajan vangitsemat palat</translation>
+        <translation>Vastustajan lyömät nappulat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pieces captured by you</source>
-        <translation>Vangitsemasi palaset</translation>
+        <translation>Lyömäsi nappulat</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+1"/>
         <source>RetroChess settings</source>
-        <translation>RetroChess-asetukset</translation>
+        <translation>RetroChessin asetukset</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -3453,19 +3453,19 @@ Tulos: %3
         <location line="+52"/>
         <location line="+56"/>
         <source>Draw</source>
-        <translation>Piirrä</translation>
+        <translation>Tasapeli</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1994"/>
         <location line="+66"/>
         <source>Resign</source>
-        <translation>Eroa</translation>
+        <translation>Luovuta</translation>
     </message>
     <message>
         <location line="-63"/>
         <location line="+1"/>
         <source>Debug</source>
-        <translation>Debug</translation>
+        <translation>Vianetsintä</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -3477,22 +3477,22 @@ Tulos: %3
     <message>
         <location line="-3442"/>
         <source>Offer a draw or claim a rule-based draw</source>
-        <translation>Tarjoa tasapeliä tai lunasta sääntöihin perustuva arvonta</translation>
+        <translation>Tarjoa tasapeliä tai vaadi sääntöjen mukaista tasapeliä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resign the game</source>
-        <translation>Irtisanoudu peli</translation>
+        <translation>Luovuta peli</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Flip Board</source>
-        <translation>Flip Board</translation>
+        <translation>Käännä lauta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Flip board view</source>
-        <translation>Flip board -näkymä</translation>
+        <translation>Käännä laudan näkymä</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3504,7 +3504,7 @@ Tulos: %3
         <location line="-290"/>
         <location line="+274"/>
         <source>Your opponent is not responding. You can claim the win or keep waiting.</source>
-        <translation>Vastustajasi ei vastaa. Voit vaatia voittoa tai jatkaa odottamista.</translation>
+        <translation>Vastustaja ei vastaa. Voit vaatia voittoa tai jatkaa odottamista.</translation>
     </message>
     <message>
         <location line="-259"/>
@@ -3515,22 +3515,22 @@ Tulos: %3
         <location line="+3"/>
         <location line="+3404"/>
         <source>You can only abort until both players have moved. Use Resign instead.</source>
-        <translation>Voit keskeyttää vain siihen asti, kun molemmat pelaajat ovat siirtäneet. Luovuta sen sijaan.</translation>
+        <translation>Voit keskeyttää vain siihen asti, kun molemmat pelaajat ovat siirtäneet. Käytä sen sijaan Luovuta-painiketta.</translation>
     </message>
     <message>
         <location line="-3396"/>
         <source>Are you sure you want to resign?</source>
-        <translation>Oletko varma, että haluat erota?</translation>
+        <translation>Haluatko varmasti luovuttaa?</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Are you sure you want to offer a draw?</source>
-        <translation>Oletko varma, että haluat tarjota arvonnan?</translation>
+        <translation>Haluatko varmasti tarjota tasapeliä?</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Draw offer sent</source>
-        <translation>Arvontatarjous lähetetty</translation>
+        <translation>Tasapelitarjous lähetetty</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-221"/>
@@ -3545,12 +3545,12 @@ Tulos: %3
     <message>
         <location line="+922"/>
         <source>Pawn promotion</source>
-        <translation>Sotilaspromootio</translation>
+        <translation>Sotilaan korotus</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Promote pawn to:</source>
-        <translation>Mainosta sotilasta:</translation>
+        <translation>Korota sotilas:</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3560,36 +3560,36 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Rook</source>
-        <translation>Rook</translation>
+        <translation>Torni</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bishop</source>
-        <translation>piispa</translation>
+        <translation>Lähetti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Knight</source>
-        <translation>Ritari</translation>
+        <translation>Ratsu</translation>
     </message>
     <message>
         <location line="+364"/>
         <location line="+16"/>
         <location line="+36"/>
         <source>Game over</source>
-        <translation>Peli ohi</translation>
+        <translation>Peli päättyi</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+52"/>
         <location line="+622"/>
         <source>The game ended in a draw.</source>
-        <translation>Peli päättyi tasapeliin.</translation>
+        <translation>Peli päättyi tasan.</translation>
     </message>
     <message>
         <location line="-674"/>
         <source>The game is over.</source>
-        <translation>Peli on ohi.</translation>
+        <translation>Peli on päättynyt.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3599,7 +3599,7 @@ Tulos: %3
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-6"/>
         <source>Resignation</source>
-        <translation>Eroaminen</translation>
+        <translation>Luovutus</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="-1677"/>
@@ -3619,7 +3619,7 @@ Tulos: %3
     <message>
         <location line="+1608"/>
         <source>You won!</source>
-        <translation>Sinä voitit!</translation>
+        <translation>Voitit!</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -3629,12 +3629,12 @@ Tulos: %3
     <message>
         <location line="+4"/>
         <source>Congratulations — the game is over.</source>
-        <translation>Onnittelut - peli on ohi.</translation>
+        <translation>Onnittelut — peli on päättynyt.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The game is over. Ready for another one?</source>
-        <translation>Peli on ohi. Oletko valmis toiseen?</translation>
+        <translation>Peli on päättynyt. Valmiina seuraavaan?</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -3644,7 +3644,7 @@ Tulos: %3
     <message>
         <location line="+1"/>
         <source>Rematch</source>
-        <translation>Uusintaottelu</translation>
+        <translation>Uusintapeli</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -3655,7 +3655,7 @@ Tulos: %3
     <message>
         <location line="+3"/>
         <source>Draw: %1</source>
-        <translation>Arvonta: %1</translation>
+        <translation>Tasapeli: %1</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3667,84 +3667,84 @@ Tulos: %3
     <message>
         <location line="-1030"/>
         <source>Interrupted game restored</source>
-        <translation>Keskeytetty peli palautettu</translation>
+        <translation>Keskeytynyt peli palautettu</translation>
     </message>
     <message>
         <location line="+211"/>
         <source>Pieces captured by opponent (%1 %2)</source>
-        <translation>Vastustajan vangitsemat palat (%1 %2)</translation>
+        <translation>Vastustajan lyömät nappulat (%1 %2)</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+13"/>
         <source>point</source>
-        <translation>kohta</translation>
+        <translation>piste</translation>
     </message>
     <message>
         <location line="-13"/>
         <location line="+13"/>
         <source>points</source>
-        <translation>pisteitä</translation>
+        <translation>pistettä</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>Pieces captured by you (%1 %2)</source>
-        <translation>Vangitsemasi kappaleet (%1 %2)</translation>
+        <translation>Lyömäsi nappulat (%1 %2)</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
-        <translation>Tasapeli pattitilanteessa tapahtuu, kun pelaajalla, jonka vuoro on, ei ole laillisia liikkeitä, mutta hänen kuninkaansa ei ole sökissä.</translation>
+        <translation>Peli päättyy tasan pattiin, kun siirtovuorossa olevalla pelaajalla ei ole laillisia siirtoja, mutta hänen kuninkaansa ei ole shakissa.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stalemate (½)</source>
-        <translation>umpikuja (½)</translation>
+        <translation>Patti (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
-        <translation>Tasoitus toistolla tapahtuu, kun sama asema esiintyy pelissä kolme kertaa saman pelaajan siirrettävänä ja samoilla mahdollisilla siirroilla.</translation>
+        <translation>Peli päättyy tasan toistoon, kun sama asema esiintyy pelissä kolme kertaa saman pelaajan ollessa siirtovuorossa ja samojen siirtojen ollessa mahdollisia.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by repetition (½)</source>
-        <translation>Piirrä toistolla (½)</translation>
+        <translation>Tasapeli toistolla (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
-        <translation>Tasoitus 50 liikkeen säännön mukaan tapahtuu, kun ei ole otettu kiinni eikä sotilasta ole siirretty viimeisen 50 liikkeen aikana.</translation>
+        <translation>Peli päättyy tasan 50 siirron säännöllä, kun viimeisten 50 siirron aikana ei ole lyöty nappuloita eikä siirretty sotilaita.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by 50-move rule (½)</source>
-        <translation>Piirrä 50 liikkeen säännöllä (½)</translation>
+        <translation>Tasapeli 50 siirron säännöllä (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A draw occurs when neither player has sufficient material to checkmate the opponent King.</source>
-        <translation>Tasapeli tapahtuu, kun kummallakaan pelaajalla ei ole tarpeeksi materiaalia mattimaan vastustajan Kuninkaan.</translation>
+        <translation>Peli päättyy tasan, kun kummallakaan pelaajalla ei ole riittävästi materiaalia vastustajan kuninkaan matittamiseen.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by insufficient material (½)</source>
-        <translation>Piirrä riittämättömällä materiaalilla (½)</translation>
+        <translation>Tasapeli riittämättömän materiaalin vuoksi (½)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw agreed by mutual agreement between both players.</source>
-        <translation>Arvonta sovitaan molempien pelaajien yhteisellä sopimuksella.</translation>
+        <translation>Tasapeli molempien pelaajien sopimuksesta.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Draw by agreement (½)</source>
-        <translation>Arvonta sopimuksen mukaan (½)</translation>
+        <translation>Tasapeli sopimuksella (½)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Draw (½)</source>
-        <translation>Piirrä (½)</translation>
+        <translation>Tasapeli (½)</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -3756,23 +3756,23 @@ Tulos: %3
     <message>
         <location line="-761"/>
         <source>Checkmate</source>
-        <translation>Matti</translation>
+        <translation>Shakkimatti</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Resigned</source>
-        <translation>eronnut</translation>
+        <translation>Luovutti</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+632"/>
         <source>Time out</source>
-        <translation>Aika loppu</translation>
+        <translation>Aika loppui</translation>
     </message>
     <message>
         <location line="-625"/>
         <source>Abandoned</source>
-        <translation>Hylätty</translation>
+        <translation>Poistui</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -3782,42 +3782,42 @@ Tulos: %3
     <message>
         <location line="+135"/>
         <source>FEN must contain exactly six fields.</source>
-        <translation>FEN:n tulee sisältää täsmälleen kuusi kenttää.</translation>
+        <translation>FENissä on oltava tasan kuusi kenttää.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Invalid board or side-to-move field.</source>
-        <translation>Virheellinen lauta tai sivulta siirto -kenttä.</translation>
+        <translation>Virheellinen lauta tai siirtovuoron kenttä.</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Every FEN rank must contain eight squares.</source>
-        <translation>Jokaisessa FEN-luokassa on oltava kahdeksan ruutua.</translation>
+        <translation>Jokaisella FEN-rivillä on oltava kahdeksan ruutua.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>FEN must contain exactly one king of each color.</source>
-        <translation>FEN:n tulee sisältää täsmälleen yksi kuningas jokaisesta väristä.</translation>
+        <translation>FENissä on oltava tasan yksi kumpaakin väriä oleva kuningas.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Invalid FEN move counters.</source>
-        <translation>Virheelliset FEN-siirtolaskurit.</translation>
+        <translation>Virheelliset FENin siirtolaskurit.</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Invalid FEN en-passant square.</source>
-        <translation>Virheellinen FEN en-passant -neliö.</translation>
+        <translation>Virheellinen FENin ohestalyöntiruutu.</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Boards out of sync: %1</source>
-        <translation>Taulut epäsynkronissa: %1</translation>
+        <translation>Laudat eivät ole synkronissa: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Boards are out of sync — game paused</source>
-        <translation>Laudat eivät ole synkronoituja – peli keskeytetty</translation>
+        <translation>Laudat eivät ole synkronissa — peli on tauolla</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3831,21 +3831,21 @@ Tulos: %3
 %1
 
 Open Debug to save the report.</source>
-        <translation>Laudat eivät ole synkronoituja ja peli on keskeytetty.
+        <translation>Laudat eivät ole synkronissa, ja peli on pysäytetty.
 
 %1
 
-Avaa Debug tallentaaksesi raportin.</translation>
+Tallenna raportti avaamalla Vianetsintä.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
-        <translation>Yhteys vastustajaan katkesi. Siirtosi lähetetään uudelleen, kun se palaa.</translation>
+        <translation>Yhteys vastustajaan katkesi. Siirtosi lähetetään uudelleen, kun yhteys palaa.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
-        <translation>Vastustajaasi ei tavoitettu. Viimeistä siirtoa ei ole toimitettu.</translation>
+        <translation>Vastustajaa ei tavoitettu. Viimeistä siirtoa ei ole toimitettu.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3855,22 +3855,22 @@ Avaa Debug tallentaaksesi raportin.</translation>
     <message>
         <location line="+35"/>
         <source>Malformed move packet</source>
-        <translation>Väärin muotoiltu siirtopaketti</translation>
+        <translation>Virheellinen siirtopaketti</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Expected move sequence %1 but received %2</source>
-        <translation>Odotettu siirtosekvenssi %1 mutta vastaanotettu %2</translation>
+        <translation>Odotettiin siirtoa numero %1, mutta saatiin %2</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Move packet contains an invalid square</source>
-        <translation>Siirtopaketti sisältää virheellisen neliön</translation>
+        <translation>Siirtopaketissa on virheellinen ruutu</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Received move %1%2 for the wrong piece or turn</source>
-        <translation>Vastaanotettu liike %1%2 väärälle nappula tai käännökselle</translation>
+        <translation>Saatiin siirto %1%2 väärälle nappulalle tai väärällä vuorolla</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -3880,7 +3880,7 @@ Avaa Debug tallentaaksesi raportin.</translation>
     <message>
         <location line="+27"/>
         <source>Received move %1%2 is illegal in the local position</source>
-        <translation>Vastaanotettu siirto %1%2 on laiton paikallisessa paikassa</translation>
+        <translation>Vastaanotettu siirto %1%2 on laiton paikallisessa asemassa</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -3890,49 +3890,49 @@ Avaa Debug tallentaaksesi raportin.</translation>
     <message>
         <location line="+8"/>
         <source>Position hash differs after move %1: local %2, remote %3</source>
-        <translation>Positiotiiviste eroaa siirron jälkeen %1: paikallinen %2, kauko %3</translation>
+        <translation>Aseman tiiviste eroaa siirron %1 jälkeen: paikallinen %2, etä %3</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+12"/>
         <source>Draw by threefold repetition</source>
-        <translation>Piirrä kolminkertaisella toistolla</translation>
+        <translation>Tasapeli kolminkertaisella toistolla</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 50-move rule</source>
-        <translation>Piirrä 50 liikkeen säännöllä</translation>
+        <translation>Tasapeli 50 siirron säännöllä</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+62"/>
         <source>Draw offered by a player</source>
-        <translation>Pelaajan tarjoama arvonta</translation>
+        <translation>Pelaaja tarjosi tasapeliä</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Draw offer</source>
-        <translation>Piirrä tarjous</translation>
+        <translation>Tasapelitarjous</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your opponent offers a draw. Accept?</source>
-        <translation>Vastustajasi tarjoaa tasapelin. Hyväksyä?</translation>
+        <translation>Vastustaja tarjoaa tasapeliä. Hyväksytkö?</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Draw offer declined</source>
-        <translation>Arvontatarjous hylätty</translation>
+        <translation>Tasapelitarjous hylättiin</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Rematch request declined</source>
-        <translation>Uusintapyyntö hylätty</translation>
+        <translation>Uusintapelipyyntö hylättiin</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-9"/>
         <location filename="../gui/chess.cpp" line="+10"/>
         <location line="+12"/>
         <source>Game aborted</source>
-        <translation>Peli keskeytetty</translation>
+        <translation>Peli keskeytettiin</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+0"/>
@@ -3942,22 +3942,22 @@ Avaa Debug tallentaaksesi raportin.</translation>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-1"/>
         <source>Opponent aborted</source>
-        <translation>Vastustaja keskeytettiin</translation>
+        <translation>Vastustaja keskeytti</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+29"/>
         <source>Player resigned</source>
-        <translation>Pelaaja erosi</translation>
+        <translation>Pelaaja luovutti</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="+13"/>
         <source>Draw agreed</source>
-        <translation>Draw suostui</translation>
+        <translation>Tasapelistä sovittu</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>on time</source>
-        <translation>ajoissa</translation>
+        <translation>ajalla</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3977,59 +3977,59 @@ Avaa Debug tallentaaksesi raportin.</translation>
     <message>
         <location line="+1"/>
         <source>Your opponent claimed the win, but this could not be confirmed. The game is not rated.</source>
-        <translation>Vastustajasi vaati voittoa, mutta sitä ei voitu vahvistaa. Peliä ei lasketa luokitukseen.</translation>
+        <translation>Vastustaja vaati voittoa, mutta sitä ei voitu vahvistaa. Peliä ei lasketa vahvuuslukuun.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Draw by dead position</source>
-        <translation>Piirrä kuolleen asennon mukaan</translation>
+        <translation>Tasapeli kuolleella asemalla</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Draw by fivefold repetition</source>
-        <translation>Piirrä viisinkertaisella toistolla</translation>
+        <translation>Tasapeli viisinkertaisella toistolla</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Draw by the 75-move rule</source>
-        <translation>Piirrä 75 liikkeen säännöllä</translation>
+        <translation>Tasapeli 75 siirron säännöllä</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+132"/>
         <location line="+3"/>
         <source>Check</source>
-        <translation>Tarkista</translation>
+        <translation>Shakki</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-4"/>
         <source>Draw by stalemate</source>
-        <translation>Piirrä umpikujaan</translation>
+        <translation>Tasapeli patilla</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+15"/>
         <location line="+1"/>
         <source>Win</source>
-        <translation>Voita</translation>
+        <translation>Voitto</translation>
     </message>
     <message>
         <location filename="../gui/ChessGameHistory.cpp" line="-12"/>
         <source>by checkmate</source>
-        <translation>mattilla</translation>
+        <translation>shakkimatilla</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Opponent left the game</source>
-        <translation>Vastustaja jätti pelin</translation>
+        <translation>Vastustaja poistui pelistä</translation>
     </message>
     <message>
         <location filename="../gui/chess.cpp" line="+25"/>
         <source>Distant Friend</source>
-        <translation>Kaukainen ystävä</translation>
+        <translation>Etäinen ystävä</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> has left</source>
-        <translation> on lähtenyt</translation>
+        <translation> poistui</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -4044,7 +4044,7 @@ Avaa Debug tallentaaksesi raportin.</translation>
     <message>
         <location line="+0"/>
         <source>Waiting for opponent</source>
-        <translation>Vastustajaa odotellessa</translation>
+        <translation>Odotetaan vastustajaa</translation>
     </message>
 </context>
 </TS>
