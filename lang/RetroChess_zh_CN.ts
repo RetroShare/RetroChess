@@ -2268,13 +2268,13 @@ Result: %3
     </message>
     <message>
         <location line="+4" />
-        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C&lt;br/&gt;</source>
+        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
         <translation>&lt;br/&gt; *贡献者：德克萨斯州 Chozabu-C&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1" />
-        <source>&lt;br/&gt;The RetroChess plugin adds RetroChess to the private chat window of RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;RetroChess 插件将 RetroChess 添加到 RetroShare 的私人聊天窗口中。&lt;UL&gt;</translation>
+        <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
+        <translation>&lt;br/&gt;RetroChess 插件将在线国际象棋和双陆棋添加到 RetroShare。&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99" />

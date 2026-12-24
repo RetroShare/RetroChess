@@ -2268,13 +2268,13 @@ Result: %3
     </message>
     <message>
         <location line="+4" />
-        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C&lt;br/&gt;</source>
+        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
         <translation>&lt;br/&gt; *寄稿者: テキサス州長座部 C&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1" />
-        <source>&lt;br/&gt;The RetroChess plugin adds RetroChess to the private chat window of RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;RetroChess プラグインは、RetroChess を RetroShare のプライベート チャット ウィンドウに追加します。&lt;UL&gt;</translation>
+        <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
+        <translation>&lt;br/&gt;RetroChess プラグインは、オンラインチェスとバックギャモンを RetroShare に追加します。&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99" />

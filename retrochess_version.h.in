@@ -30,7 +30,7 @@
 
 #define RETROCHESS_VERSION_MAJOR 1
 #define RETROCHESS_VERSION_MINOR 0
-#define RETROCHESS_VERSION_BUILD 0
+#define RETROCHESS_VERSION_BUILD 1
 
 /* First 7 hex digits of the git commit, 0x0000000 without git.
  * Reported to RetroShare as svn_rev by getPluginVersion. */

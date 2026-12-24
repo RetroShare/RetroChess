@@ -160,8 +160,8 @@ QDialog *RetroChessPlugin::qt_about_page() const
 		        .arg(RETROCHESS_VERSION_MAJOR).arg(RETROCHESS_VERSION_MINOR)
 		        .arg(RETROCHESS_VERSION_BUILD)
 		        .arg(RETROCHESS_GIT_REV_NUM, 7, 16, QChar('0')) ;
-		text += QObject::tr("<br/>  *Contributors:  Chozabu,Texas-C<br/>") ;
-		text += QObject::tr("<br/>The RetroChess plugin adds RetroChess to the private chat window of RetroShare.<UL>") ;
+		text += QObject::tr("<br/>  *Contributors:  Chozabu,Texas-C,jolavillette<br/>") ;
+		text += QObject::tr("<br/>The RetroChess plugin adds online chess and backgammon games to RetroShare.<UL>") ;
 
 		about_dialog->setText(text) ;
 		about_dialog->setStandardButtons(QMessageBox::Ok) ;

@@ -8,7 +8,7 @@
         <location filename="../backgammon/gui/BackgammonGameWindow.cpp" line="+260"/>
         <location line="+36"/>
         <source>Backgammon</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
         <location line="+82"/>
@@ -2278,12 +2278,12 @@ Result: %3
     </message>
     <message>
         <location line="+4"/>
-        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C&lt;br/&gt;</source>
+        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>&lt;br/&gt;The RetroChess plugin adds RetroChess to the private chat window of RetroShare.&lt;UL&gt;</source>
+        <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

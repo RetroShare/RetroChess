@@ -2285,13 +2285,13 @@ Result: %3
     </message>
     <message>
         <location line="+4"/>
-        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C&lt;br/&gt;</source>
+        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
         <translation>&lt;br/&gt;  *Участники:  Chozabu,Texas-C&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>&lt;br/&gt;The RetroChess plugin adds RetroChess to the private chat window of RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;Плагин RetroChess добавляет RetroChess в окно личного чата RetroShare.&lt;UL&gt;</translation>
+        <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
+        <translation>&lt;br/&gt;Плагин RetroChess добавляет в RetroShare онлайн-шахматы и нарды.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>

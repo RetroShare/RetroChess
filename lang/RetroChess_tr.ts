@@ -2277,13 +2277,13 @@ Sonuç: %3
     </message>
     <message>
         <location line="+4"/>
-        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C&lt;br/&gt;</source>
+        <source>&lt;br/&gt;  *Contributors:  Chozabu,Texas-C,jolavillette&lt;br/&gt;</source>
         <translation>&lt;br/&gt;  *Katkıda bulunanlar:  Chozabu,Texas-C&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>&lt;br/&gt;The RetroChess plugin adds RetroChess to the private chat window of RetroShare.&lt;UL&gt;</source>
-        <translation>&lt;br/&gt;RetroChess eklentisi, RetroShare&apos;in özel sohbet penceresine RetroChess&apos;i ekler.&lt;UL&gt;</translation>
+        <source>&lt;br/&gt;The RetroChess plugin adds online chess and backgammon games to RetroShare.&lt;UL&gt;</source>
+        <translation>&lt;br/&gt;RetroChess eklentisi, RetroShare&apos;e çevrimiçi satranç ve tavla oyunları ekler.&lt;UL&gt;</translation>
     </message>
     <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
