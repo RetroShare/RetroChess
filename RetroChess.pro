@@ -181,7 +181,9 @@ RESOURCES += lang/RetroChess_lang.qrc
 TRANSLATIONS += \
 			lang/RetroChess_af.ts \
 			lang/RetroChess_ar.ts \
+			lang/RetroChess_be.ts \
 			lang/RetroChess_bg.ts \
+			lang/RetroChess_bs.ts \
 			lang/RetroChess_ca_ES.ts \
 			lang/RetroChess_cs.ts \
 			lang/RetroChess_da.ts \
@@ -195,11 +197,14 @@ TRANSLATIONS += \
 			lang/RetroChess_ga.ts \
 			lang/RetroChess_hr.ts \
 			lang/RetroChess_hu.ts \
+			lang/RetroChess_is.ts \
 			lang/RetroChess_it.ts \
 			lang/RetroChess_ja_JP.ts \
 			lang/RetroChess_ko.ts \
+			lang/RetroChess_lb.ts \
 			lang/RetroChess_lt.ts \
 			lang/RetroChess_lv.ts \
+			lang/RetroChess_mk.ts \
 			lang/RetroChess_mt.ts \
 			lang/RetroChess_nb.ts \
 			lang/RetroChess_nl.ts \
@@ -209,9 +214,11 @@ TRANSLATIONS += \
 			lang/RetroChess_ru.ts \
 			lang/RetroChess_sk.ts \
 			lang/RetroChess_sl.ts \
+			lang/RetroChess_sq.ts \
 			lang/RetroChess_sr.ts \
 			lang/RetroChess_sv.ts \
 			lang/RetroChess_tr.ts \
+			lang/RetroChess_uk.ts \
 			lang/RetroChess_zh_CN.ts \
 			lang/RetroChess_zh_TW.ts
 
