@@ -22,6 +22,7 @@
 
 #include "gui/settings/rsharesettings.h"
 
+#include <QCoreApplication>
 #include <QFile>
 #include <QFileInfo>
 #include <QJsonArray>
@@ -35,6 +36,31 @@
 
 namespace
 {
+struct EndReasonEntry { ChessEndReason::Code code; const char *id; const char *text; };
+
+// The texts are in the RetroChessWindow context, where they were first used.
+const EndReasonEntry END_REASONS[] = {
+	{ChessEndReason::Checkmate, "checkmate", QT_TRANSLATE_NOOP("RetroChessWindow", "by checkmate")},
+	{ChessEndReason::Resignation, "resignation", QT_TRANSLATE_NOOP("RetroChessWindow", "Resignation")},
+	{ChessEndReason::Timeout, "timeout", QT_TRANSLATE_NOOP("RetroChessWindow", "on time")},
+	{ChessEndReason::OpponentLeft, "opponent_left", QT_TRANSLATE_NOOP("RetroChessWindow", "Opponent left the game")},
+	{ChessEndReason::LocalLeft, "local_left", QT_TRANSLATE_NOOP("RetroChessWindow", "You left the game")},
+	{ChessEndReason::OpponentAborted, "opponent_aborted", QT_TRANSLATE_NOOP("RetroChessWindow", "Opponent aborted")},
+	{ChessEndReason::Aborted, "aborted", QT_TRANSLATE_NOOP("RetroChessWindow", "Game aborted")},
+	{ChessEndReason::ClosedEarly, "closed_early", QT_TRANSLATE_NOOP("RetroChessWindow", "Game window closed before completion")},
+	{ChessEndReason::OpponentDisconnected, "opponent_disconnected", QT_TRANSLATE_NOOP("RetroChessWindow", "Opponent lost the connection")},
+	{ChessEndReason::LocalDisconnected, "local_disconnected", QT_TRANSLATE_NOOP("RetroChessWindow", "You lost the connection")},
+	{ChessEndReason::UnconfirmedClaim, "unconfirmed_claim", QT_TRANSLATE_NOOP("RetroChessWindow", "Your opponent claimed the win, but this could not be confirmed. The game is not rated.")},
+	{ChessEndReason::OutOfSync, "out_of_sync", nullptr}, // the saved text has the details
+	{ChessEndReason::Stalemate, "stalemate", QT_TRANSLATE_NOOP("RetroChessWindow", "Draw by stalemate")},
+	{ChessEndReason::ThreefoldRepetition, "threefold_repetition", QT_TRANSLATE_NOOP("RetroChessWindow", "Draw by threefold repetition")},
+	{ChessEndReason::FivefoldRepetition, "fivefold_repetition", QT_TRANSLATE_NOOP("RetroChessWindow", "Draw by fivefold repetition")},
+	{ChessEndReason::FiftyMoveRule, "fifty_move_rule", QT_TRANSLATE_NOOP("RetroChessWindow", "Draw by the 50-move rule")},
+	{ChessEndReason::SeventyFiveMoveRule, "seventy_five_move_rule", QT_TRANSLATE_NOOP("RetroChessWindow", "Draw by the 75-move rule")},
+	{ChessEndReason::DeadPosition, "dead_position", QT_TRANSLATE_NOOP("RetroChessWindow", "Draw by dead position")},
+	{ChessEndReason::Agreement, "agreement", QT_TRANSLATE_NOOP("RetroChessWindow", "Draw agreed")}
+};
+
 const char *HISTORY_KEY = "GameHistory";
 const int MAX_SAVED_GAMES = 500;
 
@@ -75,6 +101,8 @@ QJsonObject toJson(const ChessGameRecord &game)
 	object["blackPeerId"] = game.blackPeerId;
 	object["result"] = game.result;
 	object["reason"] = game.reason;
+	if (game.reasonCode != ChessEndReason::Unknown)
+		object["reasonCode"] = ChessEndReason::id(game.reasonCode);
 	object["moves"] = stringsToJson(game.moves);
 	object["positions"] = stringsToJson(game.positions);
 	return object;
@@ -102,6 +130,9 @@ ChessGameRecord fromJson(const QJsonObject &object)
 	game.blackPeerId = object["blackPeerId"].toString();
 	game.result = object["result"].toString();
 	game.reason = object["reason"].toString();
+	game.reasonCode = ChessEndReason::fromId(object["reasonCode"].toString());
+	if (game.reasonCode == ChessEndReason::Unknown)
+		game.reasonCode = ChessEndReason::fromText(game.reason);
 	game.moves = stringsFromJson(object["moves"].toArray());
 	game.positions = stringsFromJson(object["positions"].toArray());
 	return game;
@@ -204,6 +235,48 @@ bool saveGames(const QVector<ChessGameRecord> &games)
 quint64 ChessGameHistory::revision()
 {
 	return cache().revision;
+}
+
+QString ChessEndReason::id(Code code)
+{
+	for (const EndReasonEntry &entry : END_REASONS)
+		if (entry.code == code) return QString::fromLatin1(entry.id);
+	return QString();
+}
+
+ChessEndReason::Code ChessEndReason::fromId(const QString &id)
+{
+	for (const EndReasonEntry &entry : END_REASONS)
+		if (id == QLatin1String(entry.id)) return entry.code;
+	return Unknown;
+}
+
+QString ChessEndReason::text(Code code)
+{
+	for (const EndReasonEntry &entry : END_REASONS)
+		if (entry.code == code && entry.text)
+			return QCoreApplication::translate("RetroChessWindow", entry.text);
+	return QString();
+}
+
+ChessEndReason::Code ChessEndReason::fromText(const QString &reason)
+{
+	if (reason.isEmpty()) return Unknown;
+	for (const EndReasonEntry &entry : END_REASONS)
+		if (entry.text && (reason == QLatin1String(entry.text)
+		        || reason == QCoreApplication::translate("RetroChessWindow", entry.text)))
+			return entry.code;
+	// An agreed draw used to be saved as just "Draw".
+	if (reason == QLatin1String("Draw")
+	        || reason == QCoreApplication::translate("RetroChessWindow", "Draw"))
+		return Agreement;
+	return Unknown;
+}
+
+QString ChessGameRecord::reasonText() const
+{
+	const QString translated = ChessEndReason::text(reasonCode);
+	return translated.isEmpty() ? reason : translated;
 }
 
 QVector<ChessGameRecord> ChessGameHistory::games()

@@ -1897,7 +1897,7 @@ void NEMainpage::refreshGameHistory()
 		item->setText(4, QString());
 		item->setText(5, QString::number(game.moves.size()));
 		item->setTextAlignment(5, Qt::AlignCenter);
-		item->setToolTip(3, game.reason);
+		item->setToolTip(3, game.reasonText());
 		for (int column = 0; column < ui->gameHistory->columnCount(); ++column)
 			item->setSizeHint(column, QSize(32, 40));
 		ui->gameHistory->addTopLevelItem(item);

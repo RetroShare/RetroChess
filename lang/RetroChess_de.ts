@@ -987,27 +987,27 @@ Ergebnis: %3
         <translation>Schachmatt</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+4"/>
         <source>Resigned</source>
         <translation>Aufgegeben</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Time out</source>
         <translation>Zeit abgelaufen</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+7"/>
         <source>Abandoned</source>
         <translation>Abgebrochen</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Defeat</source>
         <translation>Niederlage</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+70"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
         <translation>Ein Remis durch Patt entsteht, wenn der Spieler am Zug keinen gültigen Zug hat, sein König aber nicht im Schach steht.</translation>
     </message>
@@ -1017,7 +1017,7 @@ Ergebnis: %3
         <translation>Patt (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
         <translation>Ein Remis durch Stellungswiederholung entsteht, wenn dieselbe Stellung dreimal in der Partie vorkommt, mit demselben Spieler am Zug und denselben möglichen Zügen.</translation>
     </message>
@@ -1027,7 +1027,7 @@ Ergebnis: %3
         <translation>Remis durch Stellungswiederholung (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
         <translation>Ein Remis durch die 50-Züge-Regel entsteht, wenn in den letzten 50 Zügen weder geschlagen noch ein Bauer gezogen wurde.</translation>
     </message>
@@ -1431,7 +1431,7 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+44"/>
-        <location filename="../gui/NEMainpage.cpp" line="+1300"/>
+        <location filename="../gui/NEMainpage.cpp" line="+1301"/>
         <source>Chess Room</source>
         <translation>Schachraum</translation>
     </message>
@@ -1458,7 +1458,7 @@ Ergebnis: %3
     <message>
         <location line="+46"/>
         <location line="+337"/>
-        <location filename="../gui/NEMainpage.cpp" line="-1020"/>
+        <location filename="../gui/NEMainpage.cpp" line="-1021"/>
         <source>Players</source>
         <translation>Spieler</translation>
     </message>
@@ -1502,7 +1502,7 @@ Ergebnis: %3
     <message>
         <location line="-128"/>
         <location line="+158"/>
-        <location filename="../gui/NEMainpage.cpp" line="+2180"/>
+        <location filename="../gui/NEMainpage.cpp" line="+2181"/>
         <source>Last seen</source>
         <translation>Zuletzt gesehen</translation>
     </message>
@@ -1530,7 +1530,7 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+3"/>
-        <location filename="../gui/NEMainpage.cpp" line="-2161"/>
+        <location filename="../gui/NEMainpage.cpp" line="-2162"/>
         <source>Busy</source>
         <translation>Beschäftigt</translation>
     </message>
@@ -1616,13 +1616,13 @@ Ergebnis: %3
         <location line="+23"/>
         <location line="+56"/>
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
-        <location line="+1391"/>
+        <location line="+1392"/>
         <source>Review</source>
         <translation>Analyse</translation>
     </message>
     <message>
         <location line="-49"/>
-        <location filename="../gui/NEMainpage.cpp" line="-1389"/>
+        <location filename="../gui/NEMainpage.cpp" line="-1390"/>
         <source>Export PGN</source>
         <translation>PGN exportieren</translation>
     </message>
@@ -1680,7 +1680,7 @@ Ergebnis: %3
     <message>
         <location line="+5"/>
         <location filename="../gui/NEMainpage.cpp" line="+537"/>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Backgammon</source>
         <translation>Backgammon</translation>
     </message>
@@ -1710,13 +1710,13 @@ Ergebnis: %3
         <translation>Brett, Töne, Einladungen und Debug-Einstellungen von Backgammon</translation>
     </message>
     <message>
-        <location filename="../gui/NEMainpage.cpp" line="-818"/>
-        <location line="+880"/>
+        <location filename="../gui/NEMainpage.cpp" line="-819"/>
+        <location line="+881"/>
         <source>Show</source>
         <translation>Anzeigen</translation>
     </message>
     <message>
-        <location line="-879"/>
+        <location line="-880"/>
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
@@ -1731,36 +1731,36 @@ Ergebnis: %3
         <location line="+1"/>
         <location line="+721"/>
         <location line="+28"/>
-        <location line="+74"/>
+        <location line="+75"/>
         <source>Watch this live chess game as a spectator</source>
         <translation>Diese laufende Schachpartie als Zuschauer verfolgen</translation>
     </message>
     <message>
-        <location line="-820"/>
+        <location line="-821"/>
         <location line="+5"/>
         <source>Show Game</source>
         <translation>Spiel anzeigen</translation>
     </message>
     <message>
         <location line="-4"/>
-        <location line="+837"/>
+        <location line="+838"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
         <translation>Dieses Backgammon-Match nach vorne holen</translation>
     </message>
     <message>
-        <location line="-771"/>
+        <location line="-772"/>
         <location line="+371"/>
         <location line="+25"/>
         <location line="+10"/>
         <location line="+107"/>
-        <location line="+1716"/>
+        <location line="+1717"/>
         <location line="+50"/>
         <source>Chess invitation</source>
         <translation>Schacheinladung</translation>
     </message>
     <message>
-        <location line="-2279"/>
+        <location line="-2280"/>
         <source>Invitation declined.</source>
         <translation>Einladung abgelehnt.</translation>
     </message>
@@ -1836,12 +1836,12 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+18"/>
-        <location line="+1858"/>
+        <location line="+1859"/>
         <source>The invitation could not be updated.</source>
         <translation>Die Einladung konnte nicht aktualisiert werden.</translation>
     </message>
     <message>
-        <location line="-1850"/>
+        <location line="-1851"/>
         <source>Play</source>
         <translation>Abspielen</translation>
     </message>
@@ -1857,23 +1857,23 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1809"/>
+        <location line="+1810"/>
         <source>Invite to chess</source>
         <translation>Zu Schach einladen</translation>
     </message>
     <message>
-        <location line="-1795"/>
+        <location line="-1796"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
         <translation>Bitte wähle im Schachprofil deine Schach-Identität, bevor du Spieler einlädst.</translation>
     </message>
     <message>
         <location line="+9"/>
-        <location line="+1873"/>
+        <location line="+1874"/>
         <source>The chess invitation could not be sent.</source>
         <translation>Die Schacheinladung konnte nicht gesendet werden.</translation>
     </message>
     <message>
-        <location line="-1840"/>
+        <location line="-1841"/>
         <source>Rating: %1 (%2, %3 games)</source>
         <translation>Wertung: %1 (%2, %3 Partien)</translation>
     </message>
@@ -1976,12 +1976,12 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1618"/>
+        <location line="+1619"/>
         <source>Cancel game</source>
         <translation>Partie abbrechen</translation>
     </message>
     <message>
-        <location line="-1600"/>
+        <location line="-1601"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
         <translation>Gespeicherte Schachkontakte enthält alle gespeicherten Spieler, auch Kontakte, die offline sind. Verfügbare oder eingeladene Spieler zeigt Spieler, die bereit für eine Partie sind, sowie ein- und ausgehende Einladungen. Rechtsklick oder Doppelklick auf einen Spieler für Aktionen.</translation>
     </message>
@@ -1992,13 +1992,13 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+19"/>
-        <location line="+72"/>
+        <location line="+73"/>
         <source>%1 — %2 (Contact Match)</source>
         <translation>%1 — %2 (Kontakt-Match)</translation>
     </message>
     <message>
-        <location line="-68"/>
-        <location line="+79"/>
+        <location line="-69"/>
+        <location line="+80"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
         <translation>Laufendes Match zwischen %1 (%2) und %3 (%4)</translation>
     </message>
@@ -2355,13 +2355,13 @@ Ergebnis: %3
         <translation>Zu Vier gewinnt einladen</translation>
     </message>
     <message>
-        <location filename="../backgammon/RetroChessBackgammon.cpp" line="+70"/>
-        <location line="+89"/>
+        <location filename="../backgammon/RetroChessBackgammon.cpp" line="+71"/>
+        <location line="+88"/>
         <source>Backgammon</source>
         <translation>Backgammon</translation>
     </message>
     <message>
-        <location line="-88"/>
+        <location line="-87"/>
         <source>Could not send the invitation.</source>
         <translation>Die Einladung konnte nicht gesendet werden.</translation>
     </message>
@@ -2376,7 +2376,7 @@ Ergebnis: %3
         <translation>Zu Backgammon einladen (Backgammon-Plugin verwenden)</translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+48"/>
         <source>Long Nardy</source>
         <translation>Long Nardy</translation>
     </message>
@@ -2391,7 +2391,7 @@ Ergebnis: %3
         <translation>%1, %2 Punkte</translation>
     </message>
     <message>
-        <location line="+113"/>
+        <location line="+138"/>
         <source>You</source>
         <translation>Du</translation>
     </message>
@@ -2599,7 +2599,7 @@ Ergebnis: %3
 <context>
     <name>RetroChessBackgammon</name>
     <message>
-        <location filename="../backgammon/RetroChessBackgammon.cpp" line="-160"/>
+        <location filename="../backgammon/RetroChessBackgammon.cpp" line="-184"/>
         <source>Backgammon, 1 point</source>
         <translation>Backgammon, 1 Punkt</translation>
     </message>
@@ -3390,7 +3390,7 @@ Ergebnis: %3
         <translation>Züge:</translation>
     </message>
     <message>
-        <location filename="../gui/chess.cpp" line="+318"/>
+        <location filename="../gui/chess.cpp" line="+327"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
         <translation>Zuschauer: %1 (Weiß) gegen %2 (Schwarz) [Zuschauermodus]</translation>
     </message>
@@ -3446,35 +3446,36 @@ Ergebnis: %3
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+55"/>
-        <location line="+1672"/>
-        <location line="+23"/>
-        <location line="+30"/>
-        <location line="+55"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="+271"/>
+        <location filename="../gui/chess.cpp" line="+2"/>
+        <location line="+75"/>
+        <location line="+1812"/>
+        <location line="+52"/>
+        <location line="+56"/>
         <source>Draw</source>
         <translation>Unentschieden</translation>
     </message>
     <message>
-        <location line="-1834"/>
-        <location line="+46"/>
+        <location filename="../gui/chess.cpp" line="-1994"/>
+        <location line="+66"/>
         <source>Resign</source>
         <translation>Aufgeben</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-63"/>
         <location line="+1"/>
         <source>Debug</source>
         <translation>Debug</translation>
     </message>
     <message>
         <location line="+14"/>
-        <location line="+21"/>
+        <location line="+37"/>
+        <location line="+3406"/>
         <source>Abort game</source>
         <translation>Partie abbrechen</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-3442"/>
         <source>Offer a draw or claim a rule-based draw</source>
         <translation>Remis anbieten oder ein Remis nach den Regeln beanspruchen</translation>
     </message>
@@ -3495,11 +3496,29 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+11"/>
+        <location line="+291"/>
+        <source>Claim win</source>
+        <translation>Sieg beanspruchen</translation>
+    </message>
+    <message>
+        <location line="-290"/>
+        <location line="+274"/>
+        <source>Your opponent is not responding. You can claim the win or keep waiting.</source>
+        <translation>Dein Gegner antwortet nicht. Du kannst den Sieg beanspruchen oder weiter warten.</translation>
+    </message>
+    <message>
+        <location line="-259"/>
         <source>Abort this game?</source>
         <translation>Diese Partie abbrechen?</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+3"/>
+        <location line="+3404"/>
+        <source>You can only abort until both players have moved. Use Resign instead.</source>
+        <translation>Abbrechen geht nur, bis beide Spieler gezogen haben. Nutze stattdessen „Aufgeben“.</translation>
+    </message>
+    <message>
+        <location line="-3396"/>
         <source>Are you sure you want to resign?</source>
         <translation>Möchtest du wirklich aufgeben?</translation>
     </message>
@@ -3514,12 +3533,12 @@ Ergebnis: %3
         <translation>Remisangebot gesendet</translation>
     </message>
     <message>
-        <location line="+124"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-221"/>
         <source>Game window closed before completion</source>
         <translation>Spielfenster vor Ende der Partie geschlossen</translation>
     </message>
     <message>
-        <location line="+222"/>
+        <location filename="../gui/chess.cpp" line="+480"/>
         <source>White: %1 — Black: %2</source>
         <translation>Weiß: %1 — Schwarz: %2</translation>
     </message>
@@ -3554,21 +3573,21 @@ Ergebnis: %3
         <translation>Springer</translation>
     </message>
     <message>
-        <location line="+358"/>
+        <location line="+364"/>
         <location line="+16"/>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Game over</source>
         <translation>Spiel vorbei</translation>
     </message>
     <message>
-        <location line="-34"/>
-        <location line="+53"/>
-        <location line="+620"/>
+        <location line="-33"/>
+        <location line="+52"/>
+        <location line="+622"/>
         <source>The game ended in a draw.</source>
         <translation>Die Partie endete remis.</translation>
     </message>
     <message>
-        <location line="-673"/>
+        <location line="-674"/>
         <source>The game is over.</source>
         <translation>Die Partie ist vorbei.</translation>
     </message>
@@ -3578,12 +3597,27 @@ Ergebnis: %3
         <translation>Schließen</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-6"/>
         <source>Resignation</source>
         <translation>Aufgabe</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location filename="../gui/chess.cpp" line="-1677"/>
+        <source>Leave game</source>
+        <translation>Partie verlassen</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>If you leave now, you lose this game. Leave anyway?</source>
+        <translation>Wenn du jetzt gehst, verlierst du diese Partie. Trotzdem verlassen?</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>End this game and claim the win?</source>
+        <translation>Diese Partie beenden und den Sieg beanspruchen?</translation>
+    </message>
+    <message>
+        <location line="+1608"/>
         <source>You won!</source>
         <translation>Du hast gewonnen!</translation>
     </message>
@@ -3613,7 +3647,7 @@ Ergebnis: %3
         <translation>Revanche</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+37"/>
         <location line="+3"/>
         <source>%1 won the game %2</source>
         <translation>%1 hat die Partie %2 gewonnen</translation>
@@ -3625,12 +3659,13 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+2"/>
-        <location line="+605"/>
+        <location line="+617"/>
+        <location line="+561"/>
         <source>Game ended</source>
         <translation>Partie beendet</translation>
     </message>
     <message>
-        <location line="-457"/>
+        <location line="-1030"/>
         <source>Interrupted game restored</source>
         <translation>Unterbrochene Partie wiederhergestellt</translation>
     </message>
@@ -3657,7 +3692,7 @@ Ergebnis: %3
         <translation>Von dir geschlagene Figuren (%1 %2)</translation>
     </message>
     <message>
-        <location line="+179"/>
+        <location line="+178"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
         <translation>Ein Remis durch Patt entsteht, wenn der Spieler am Zug keinen gültigen Zug hat, sein König aber nicht im Schach steht.</translation>
     </message>
@@ -3667,7 +3702,7 @@ Ergebnis: %3
         <translation>Patt (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
         <translation>Ein Remis durch Stellungswiederholung entsteht, wenn dieselbe Stellung dreimal in der Partie vorkommt, mit demselben Spieler am Zug und denselben möglichen Zügen.</translation>
     </message>
@@ -3677,7 +3712,7 @@ Ergebnis: %3
         <translation>Remis durch Stellungswiederholung (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
         <translation>Ein Remis durch die 50-Züge-Regel entsteht, wenn in den letzten 50 Zügen weder geschlagen noch ein Bauer gezogen wurde.</translation>
     </message>
@@ -3713,34 +3748,34 @@ Ergebnis: %3
     </message>
     <message>
         <location line="+20"/>
-        <location line="+717"/>
+        <location line="+763"/>
         <location line="+1"/>
         <source>Defeat</source>
         <translation>Niederlage</translation>
     </message>
     <message>
-        <location line="-716"/>
+        <location line="-761"/>
         <source>Checkmate</source>
         <translation>Schachmatt</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Resigned</source>
         <translation>Aufgegeben</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+589"/>
+        <location line="+3"/>
+        <location line="+632"/>
         <source>Time out</source>
         <translation>Zeit abgelaufen</translation>
     </message>
     <message>
-        <location line="-587"/>
+        <location line="-625"/>
         <source>Abandoned</source>
         <translation>Abgebrochen</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+6"/>
         <source>Winner</source>
         <translation>Sieger</translation>
     </message>
@@ -3775,7 +3810,7 @@ Ergebnis: %3
         <translation>Ungültiges FEN-En-passant-Feld.</translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+60"/>
         <source>Boards out of sync: %1</source>
         <translation>Bretter nicht synchron: %1</translation>
     </message>
@@ -3803,12 +3838,12 @@ Open Debug to save the report.</source>
 Öffne Debug, um den Bericht zu speichern.</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+34"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
         <translation>Die Verbindung zu deinem Gegner wurde unterbrochen. Dein Zug wird erneut gesendet, sobald sie wieder steht.</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+20"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
         <translation>Dein Gegner ist nicht erreichbar. Der letzte Zug wurde nicht zugestellt.</translation>
     </message>
@@ -3858,17 +3893,17 @@ Open Debug to save the report.</source>
         <translation>Stellungs-Hash weicht nach Zug %1 ab: lokal %2, entfernt %3</translation>
     </message>
     <message>
-        <location line="+48"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="+12"/>
         <source>Draw by threefold repetition</source>
         <translation>Remis durch dreifache Stellungswiederholung</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+2"/>
         <source>Draw by the 50-move rule</source>
         <translation>Remis durch die 50-Züge-Regel</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location filename="../gui/chess.cpp" line="+62"/>
         <source>Draw offered by a player</source>
         <translation>Remis von einem Spieler angeboten</translation>
     </message>
@@ -3893,81 +3928,101 @@ Open Debug to save the report.</source>
         <translation>Revanche-Anfrage abgelehnt</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location line="+3"/>
-        <location line="+2"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-9"/>
+        <location filename="../gui/chess.cpp" line="+10"/>
+        <location line="+12"/>
         <source>Game aborted</source>
         <translation>Partie abgebrochen</translation>
     </message>
     <message>
-        <location line="-2"/>
+        <location filename="../gui/chess.cpp" line="+0"/>
         <source>Opponent aborted the game</source>
         <translation>Gegner hat die Partie abgebrochen</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-1"/>
         <source>Opponent aborted</source>
         <translation>Gegner hat abgebrochen</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location filename="../gui/chess.cpp" line="+29"/>
         <source>Player resigned</source>
         <translation>Spieler hat aufgegeben</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="+13"/>
         <source>Draw agreed</source>
         <translation>Remis vereinbart</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="-16"/>
         <source>on time</source>
         <translation>auf Zeit</translation>
     </message>
     <message>
-        <location line="+82"/>
+        <location line="+2"/>
+        <source>You left the game</source>
+        <translation>Du hast die Partie verlassen</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Opponent lost the connection</source>
+        <translation>Gegner hat die Verbindung verloren</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>You lost the connection</source>
+        <translation>Du hast die Verbindung verloren</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Your opponent claimed the win, but this could not be confirmed. The game is not rated.</source>
+        <translation>Dein Gegner hat den Sieg beansprucht, aber das konnte nicht bestätigt werden. Die Partie wird nicht gewertet.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Draw by dead position</source>
         <translation>Remis durch tote Stellung</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-3"/>
         <source>Draw by fivefold repetition</source>
         <translation>Remis durch fünffache Stellungswiederholung</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+2"/>
         <source>Draw by the 75-move rule</source>
         <translation>Remis durch die 75-Züge-Regel</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location filename="../gui/chess.cpp" line="+132"/>
         <location line="+3"/>
         <source>Check</source>
         <translation>Schach</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-4"/>
         <source>Draw by stalemate</source>
         <translation>Remis durch Patt</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location filename="../gui/chess.cpp" line="+15"/>
         <location line="+1"/>
         <source>Win</source>
         <translation>Sieg</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-12"/>
         <source>by checkmate</source>
         <translation>durch Schachmatt</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+3"/>
         <source>Opponent left the game</source>
         <translation>Gegner hat die Partie verlassen</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location filename="../gui/chess.cpp" line="+25"/>
         <source>Distant Friend</source>
         <translation>Entfernter Freund</translation>
     </message>
@@ -3977,7 +4032,7 @@ Open Debug to save the report.</source>
         <translation> ist gegangen</translation>
     </message>
     <message>
-        <location line="+62"/>
+        <location line="+69"/>
         <source>Opponent&apos;s turn</source>
         <translation>Gegner ist am Zug</translation>
     </message>

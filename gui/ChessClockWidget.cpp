@@ -118,6 +118,9 @@ void ChessClockWidget::syncTo(qint64 remainingMs)
 {
     m_remainingMs = remainingMs;
     if (m_active) m_elapsed.start();
+    // The opponent's move arrived after his clock had reached zero here:
+    // the clock is alive again and has to report the next expiry too.
+    if (m_remainingMs > 0) m_expiredEmitted = false;
     if (!m_expiredEmitted && m_remainingMs <= 0) {
         m_remainingMs = 0;
         m_active = false;

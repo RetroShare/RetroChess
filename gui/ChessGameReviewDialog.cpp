@@ -430,20 +430,30 @@ void ChessGameReviewDialog::showPly(int ply, bool playSound)
 			bool isCheckmate = false;
 			if (!m_game.moves.isEmpty() && m_game.moves.last().contains('#')) {
 				isCheckmate = true;
-			} else if (m_game.reason.toLower().contains("checkmate") || m_game.reason.toLower().contains("mate")) {
+			} else if (m_game.reasonCode == ChessEndReason::Checkmate) {
 				isCheckmate = true;
 			}
 
 			if (isCheckmate) {
 				loserText = tr("Checkmate");
-			} else if (m_game.reason.toLower().contains("resign")) {
-				loserText = tr("Resigned");
-			} else if (m_game.reason.toLower().contains("time")) {
-				loserText = tr("Time out");
-			} else if (m_game.reason.toLower().contains("left")) {
-				loserText = tr("Abandoned");
 			} else {
-				loserText = tr("Defeat");
+				switch (m_game.reasonCode) {
+				case ChessEndReason::Resignation:
+					loserText = tr("Resigned");
+					break;
+				case ChessEndReason::Timeout:
+					loserText = tr("Time out");
+					break;
+				case ChessEndReason::OpponentLeft:
+				case ChessEndReason::LocalLeft:
+				case ChessEndReason::OpponentAborted:
+				case ChessEndReason::OpponentDisconnected:
+				case ChessEndReason::LocalDisconnected:
+					loserText = tr("Abandoned");
+					break;
+				default:
+					loserText = tr("Defeat");
+				}
 			}
 		}
 	}
@@ -511,19 +521,21 @@ void ChessGameReviewDialog::showPly(int ply, bool playSound)
 		if (blackKing >= 0 && m_drawBadges[1]) positionCornerBadge(m_drawBadges[1], blackKing);
 
 		QString explanation;
-		if (m_game.reason.toLower().contains("stalemate")) {
+		if (m_game.reasonCode == ChessEndReason::Stalemate) {
 			explanation = tr("A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.");
 			for (int i = 0; i < 2; ++i) if (m_drawBadges[i]) m_drawBadges[i]->setToolTip(tr("Stalemate (½)"));
-		} else if (m_game.reason.toLower().contains("repetition")) {
+		} else if (m_game.reasonCode == ChessEndReason::ThreefoldRepetition
+		        || m_game.reasonCode == ChessEndReason::FivefoldRepetition) {
 			explanation = tr("A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.");
 			for (int i = 0; i < 2; ++i) if (m_drawBadges[i]) m_drawBadges[i]->setToolTip(tr("Draw by repetition (½)"));
-		} else if (m_game.reason.toLower().contains("50-move") || m_game.reason.toLower().contains("75-move")) {
+		} else if (m_game.reasonCode == ChessEndReason::FiftyMoveRule
+		        || m_game.reasonCode == ChessEndReason::SeventyFiveMoveRule) {
 			explanation = tr("A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.");
 			for (int i = 0; i < 2; ++i) if (m_drawBadges[i]) m_drawBadges[i]->setToolTip(tr("Draw by 50-move rule (½)"));
-		} else if (m_game.reason.toLower().contains("dead") || m_game.reason.toLower().contains("insufficient")) {
+		} else if (m_game.reasonCode == ChessEndReason::DeadPosition) {
 			explanation = tr("A draw occurs when neither player has sufficient material to checkmate the opponent King.");
 			for (int i = 0; i < 2; ++i) if (m_drawBadges[i]) m_drawBadges[i]->setToolTip(tr("Draw by insufficient material (½)"));
-		} else if (m_game.reason.toLower().contains("agreement") || m_game.reason.toLower().contains("mutual")) {
+		} else if (m_game.reasonCode == ChessEndReason::Agreement) {
 			explanation = tr("Draw agreed by mutual agreement between both players.");
 			for (int i = 0; i < 2; ++i) if (m_drawBadges[i]) m_drawBadges[i]->setToolTip(tr("Draw by agreement (½)"));
 		} else {
@@ -569,7 +581,7 @@ void ChessGameReviewDialog::showPly(int ply, bool playSound)
 
 		if (m_resultBar) {
 			m_resultTextLabel->setText(m_game.result);
-			const QString explanation = m_game.reason.isEmpty() ? tr("Game ended") : m_game.reason;
+			const QString explanation = m_game.reasonText().isEmpty() ? tr("Game ended") : m_game.reasonText();
 			m_resultTextLabel->setToolTip(explanation);
 			m_resultInfoIcon->setToolTip(explanation);
 			m_resultBar->show();

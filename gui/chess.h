@@ -257,9 +257,22 @@ public:
 	void submitRatedResult(bool localWon, bool draw = false);
     void playerTurnNotice();
 	void closeForRematch();
-	void showGameResultDialog(bool localWon, bool draw = false, const QString &reason = QString());
-	void showSpectatorResult(const QString &result, const QString &reason);
-	void completeGameHistory(const QString &result, const QString &reason);
+	void showGameResultDialog(bool localWon, bool draw, ChessEndReason::Code code,
+	                          const QString &message = QString());
+	void showSpectatorResult(const QString &result, const QString &reason,
+	                         ChessEndReason::Code code = ChessEndReason::Unknown);
+	void completeGameHistory(const QString &result, ChessEndReason::Code code,
+	                         const QString &message = QString());
+	// Until both players have moved a game can be aborted or left without a
+	// result; from then on leaving it is a loss.
+	bool bothPlayersMoved() const;
+	// Opponent gone: watches the connection and offers to claim the win.
+	void checkOpponentConnection();
+	bool canClaimWin() const;
+	void claimWin();
+	qint64 claimAfterMs() const;
+	bool recentLongOutage() const;
+	bool ownClockNearlyExpired() const;
 	void activateBoardSquare(int square);
 	void setupClocks();
 	void onClockExpired(int color);
@@ -275,6 +288,15 @@ public:
 	QDateTime m_gameStartedAt;
 	QString m_gameResult;
 	QString m_gameEndReason;
+	ChessEndReason::Code m_gameEndCode = ChessEndReason::Unknown;
+	QPushButton *m_abortButton = nullptr;
+	QPushButton *m_claimWinButton = nullptr;
+	qint64 m_lastConnectionCheck = 0; // times in ms since the epoch
+	qint64 m_outageStarted = 0;       // 0: connected
+	qint64 m_lastOutageEnded = 0;
+	qint64 m_lastOutageMs = 0;
+	qint64 m_opponentGoneMs = 0;      // time spent waiting without a connection
+	qint64 m_opponentFlagMs = 0;      // time spent waiting with his clock at zero
 	bool m_gameArchived;
 	bool m_drawOfferPending = false; // local side sent draw_offer and awaits an answer
 

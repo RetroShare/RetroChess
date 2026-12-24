@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include <QApplication>
+#include <QCloseEvent>
 #include <QDialog>
 #include <QHBoxLayout>
 #include <QGridLayout>
@@ -54,6 +55,7 @@
 #include "RetroChessSoundPlayer.h"
 
 #include <QPointer>
+#include <list>
 #include <QIcon>
 
 #include "gui/common/AvatarDefs.h"
@@ -67,6 +69,13 @@
 
 namespace
 {
+// Claiming the win against an opponent who is gone.
+constexpr int CONNECTION_CHECK_MS = 2000;
+constexpr qint64 SLEEP_GAP_MS = 30 * 1000;
+constexpr qint64 CLAIM_AFTER_TIMED_MS = 5 * 60 * 1000;      // no connection, timed game
+constexpr qint64 CLAIM_AFTER_UNLIMITED_MS = 30 * 60 * 1000; // no connection, unlimited game
+constexpr qint64 FLAG_GRACE_MS = 30 * 1000;                 // clock at zero, but no "timeout"
+
 void updatePlayerNameLabel(QLabel *label)
 {
 	const QString fullName = label->property("chessFullName").toString();
@@ -636,6 +645,7 @@ void RetroChessWindow::initAccessories()
 	gameControls->setContentsMargins(2, 2, 2, 2);
 	gameControls->setSpacing(2);
 	QPushButton *abortButton = new QPushButton(tr("Abort"), m_ui->moveHistoryFrame);
+	m_abortButton = abortButton;
 	QPushButton *drawButton = new QPushButton(QString::fromUtf8("½ ") + tr("Draw"), m_ui->moveHistoryFrame);
 	QPushButton *resignButton = new QPushButton(tr("Resign"), m_ui->moveHistoryFrame);
 	QPushButton *debugButton = new QPushButton(
@@ -674,10 +684,30 @@ void RetroChessWindow::initAccessories()
 	}
 	m_ui->moveHistoryLayout->addLayout(gameControls);
 
+	if (mIsGxs && !m_isSpectator) {
+		// Shown when the opponent is gone (see checkOpponentConnection()).
+		m_claimWinButton = new QPushButton(tr("Claim win"), m_ui->moveHistoryFrame);
+		m_claimWinButton->setToolTip(tr("Your opponent is not responding. You can claim the win or keep waiting."));
+		m_claimWinButton->hide();
+		m_ui->moveHistoryLayout->addWidget(m_claimWinButton);
+		connect(m_claimWinButton, &QPushButton::clicked, this, &RetroChessWindow::claimWin);
+
+		m_lastConnectionCheck = QDateTime::currentMSecsSinceEpoch();
+		QTimer *connectionTimer = new QTimer(this);
+		connect(connectionTimer, &QTimer::timeout, this, &RetroChessWindow::checkOpponentConnection);
+		connectionTimer->start(CONNECTION_CHECK_MS);
+	}
+
 	connect(abortButton, &QPushButton::clicked, this, [this]() {
-		if (m_flag_finished || QMessageBox::question(
-		        this, tr("Abort game"), tr("Abort this game?")) != QMessageBox::Yes)
+		if (m_flag_finished || bothPlayersMoved()) return;
+		QPointer<RetroChessWindow> self(this);
+		const bool abort = QMessageBox::question(
+		        this, tr("Abort game"), tr("Abort this game?")) == QMessageBox::Yes;
+		if (!self || !abort || m_flag_finished) return;
+		if (bothPlayersMoved()) { // the opponent moved while we were asked
+			showGameStatus(tr("You can only abort until both players have moved. Use Resign instead."));
 			return;
+		}
 		sendGameAction("abort");
 		applyGameAction("abort", false);
 	});
@@ -828,11 +858,35 @@ void RetroChessWindow::closeEvent(QCloseEvent *event)
 		QWidget::closeEvent(event);
 		return;
 	}
-	if (!m_gameArchived)
-		completeGameHistory("*", tr("Game window closed before completion"));
+	auto gameRunning = [this]() {
+		return !m_suppressLeave && m_flag_finished == 0 && !m_gameArchived;
+	};
+	if (gameRunning() && bothPlayersMoved()) {
+		// The question spins a nested event loop: the game may end, or this
+		// window may be destroyed, before it is answered.
+		QPointer<RetroChessWindow> self(this);
+		const bool leave = QMessageBox::question(
+		        this, tr("Leave game"),
+		        tr("If you leave now, you lose this game. Leave anyway?"),
+		        QMessageBox::Yes | QMessageBox::No, QMessageBox::No) == QMessageBox::Yes;
+		if (!self) return;
+		if (!leave) {
+			event->ignore();
+			return;
+		}
+	}
+	if (gameRunning() && bothPlayersMoved()) {
+		// Leaving a running game is a loss. The receipt goes out before the
+		// game is archived: the opponent's receipt alone does not count.
+		m_flag_finished = 1;
+		submitRatedResult(false);
+		completeGameHistory(m_localplayer_turn == 1 ? "0-1" : "1-0", ChessEndReason::LocalLeft);
+	} else if (!m_gameArchived) {
+		m_flag_finished = 1;
+		completeGameHistory("*", ChessEndReason::ClosedEarly);
+	}
     // send leave message
     if (!m_suppressLeave && mIsGxs) {
-        submitRatedResult(false);
         rsRetroChess->player_leave_gxs(this->mGxsId);
     } else if (!m_suppressLeave) {
         rsRetroChess->player_leave(mPeerId);
@@ -841,6 +895,116 @@ void RetroChessWindow::closeEvent(QCloseEvent *event)
     emit gameClosed(QString::fromStdString(mPeerId));
 
     QWidget::closeEvent(event);
+}
+
+bool RetroChessWindow::bothPlayersMoved() const
+{
+	// Counted by the position itself, so it also holds for a restored game.
+	return m_fullmoveNumber > 1;
+}
+
+qint64 RetroChessWindow::claimAfterMs() const
+{
+	return m_timeControl.unlimited ? CLAIM_AFTER_UNLIMITED_MS : CLAIM_AFTER_TIMED_MS;
+}
+
+void RetroChessWindow::checkOpponentConnection()
+{
+	if (!rsRetroChess) return;
+	const qint64 now = QDateTime::currentMSecsSinceEpoch();
+	const qint64 sinceLastCheck = qMax<qint64>(0, now - m_lastConnectionCheck);
+	const qint64 previousCheck = m_lastConnectionCheck;
+	m_lastConnectionCheck = now;
+
+	// The resend timer gives up after a minute; a move or claim still waiting
+	// is delivered here when the opponent comes back later.
+	if (!m_unsentActions.isEmpty() && m_resendTimer && !m_resendTimer->isActive())
+		flushUnsentActions();
+	if (m_flag_finished != 0) return;
+
+	bool connected = false;
+	for (const RsGxsId &id : rsRetroChess->activeGxsTunnels())
+		if (id == mGxsId) { connected = true; break; }
+
+	// How long the connection was gone, to answer a claim of the opponent.
+	// A long gap between two checks means that this computer was asleep.
+	if (!m_outageStarted && sinceLastCheck > SLEEP_GAP_MS) m_outageStarted = previousCheck;
+	if (!connected) {
+		if (!m_outageStarted) m_outageStarted = now;
+	} else if (m_outageStarted) {
+		m_lastOutageMs = now - m_outageStarted;
+		m_lastOutageEnded = now;
+		m_outageStarted = 0;
+	}
+
+	// How long we have been waiting for him. Only time that was really spent
+	// waiting counts: not while asleep, and not while we are offline ourselves.
+	const qint64 step = qMin<qint64>(sinceLastCheck, 2 * CONNECTION_CHECK_MS);
+	if (connected) {
+		m_opponentGoneMs = 0;
+	} else {
+		std::list<RsPeerId> online;
+		if (rsPeers) rsPeers->getOnlineList(online);
+		if (!online.empty()) m_opponentGoneMs += step;
+	}
+
+	// His clock is at zero here, but neither a move nor his "timeout" came.
+	// While our own move is undelivered his clock is not really running.
+	const ChessClockWidget *opponentClock = m_localplayer_turn == 1 ? m_blackClock : m_whiteClock;
+	if (!m_timeControl.unlimited && opponentClock && opponentClock->isExpired()
+	        && turn != m_localplayer_turn && m_unsentActions.isEmpty())
+		m_opponentFlagMs += step;
+	else
+		m_opponentFlagMs = 0;
+
+	const bool claimable = canClaimWin();
+	if (m_claimWinButton && claimable != m_claimWinButton->isVisibleTo(this)) {
+		m_claimWinButton->setVisible(claimable);
+		if (claimable)
+			showGameStatus(tr("Your opponent is not responding. You can claim the win or keep waiting."));
+	}
+}
+
+bool RetroChessWindow::canClaimWin() const
+{
+	return mIsGxs && !m_isSpectator && m_flag_finished == 0 && !m_gameArchived
+	        && bothPlayersMoved()
+	        && (m_opponentGoneMs >= claimAfterMs() || m_opponentFlagMs >= FLAG_GRACE_MS);
+}
+
+void RetroChessWindow::claimWin()
+{
+	if (!canClaimWin()) return;
+	QPointer<RetroChessWindow> self(this);
+	const bool claim = QMessageBox::question(
+	        this, tr("Claim win"), tr("End this game and claim the win?")) == QMessageBox::Yes;
+	// The opponent may have come back while the question was open.
+	if (!self || !claim || !canClaimWin()) return;
+	const ChessEndReason::Code code = m_opponentFlagMs >= FLAG_GRACE_MS
+	        ? ChessEndReason::Timeout : ChessEndReason::OpponentDisconnected;
+	// Queued until he is reachable. The win is only rated once his side has
+	// confirmed it with its own receipt.
+	sendGameAction("claim_win");
+	m_flag_finished = 1;
+	m_suppressLeave = true;
+	showGameResultDialog(true, false, code);
+	emit gameEnded(QString::fromStdString(mPeerId));
+}
+
+bool RetroChessWindow::recentLongOutage() const
+{
+	// Both sides notice the loss at slightly different times.
+	const qint64 needed = claimAfterMs() - 60 * 1000;
+	const qint64 now = QDateTime::currentMSecsSinceEpoch();
+	return (m_outageStarted && now - m_outageStarted >= needed)
+	        || (m_lastOutageMs >= needed && now - m_lastOutageEnded <= 10 * 60 * 1000);
+}
+
+bool RetroChessWindow::ownClockNearlyExpired() const
+{
+	const ChessClockWidget *ownClock = m_localplayer_turn == 1 ? m_whiteClock : m_blackClock;
+	return !m_timeControl.unlimited && ownClock && turn == m_localplayer_turn
+	        && ownClock->remainingMs() <= 10 * 1000;
 }
 
 void RetroChessWindow::disOrange()
@@ -2326,8 +2490,14 @@ void RetroChessWindow::closeForRematch()
     close();
 }
 
-void RetroChessWindow::showGameResultDialog(bool localWon, bool draw, const QString &reason)
+void RetroChessWindow::showGameResultDialog(
+        bool localWon, bool draw, ChessEndReason::Code code, const QString &message)
 {
+    // A resignation and an agreed draw have their own, friendlier texts below.
+    const QString reason = !message.isEmpty() ? message
+            : (code == ChessEndReason::Resignation || code == ChessEndReason::Agreement
+                       ? QString() : ChessEndReason::text(code));
+
     if (m_whiteClock) m_whiteClock->stopClock();
     if (m_blackClock) m_blackClock->stopClock();
 
@@ -2366,11 +2536,11 @@ void RetroChessWindow::showGameResultDialog(bool localWon, bool draw, const QStr
         QLabel *title = new QLabel(draw ? tr("Draw") : tr("Game over"), dialog);
         title->setObjectName("resultTitle");
         title->setAlignment(Qt::AlignCenter);
-        QLabel *message = new QLabel(!reason.isEmpty() ? reason : (draw ? tr("The game ended in a draw.") : tr("The game is over.")), dialog);
-        message->setObjectName("resultText");
-        message->setAlignment(Qt::AlignCenter);
+        QLabel *messageLabel = new QLabel(!reason.isEmpty() ? reason : (draw ? tr("The game ended in a draw.") : tr("The game is over.")), dialog);
+        messageLabel->setObjectName("resultText");
+        messageLabel->setAlignment(Qt::AlignCenter);
         layout->addWidget(title);
-        layout->addWidget(message);
+        layout->addWidget(messageLabel);
 
         QHBoxLayout *buttons = new QHBoxLayout;
         QPushButton *closeButton = new QPushButton(tr("Close"), dialog);
@@ -2385,8 +2555,7 @@ void RetroChessWindow::showGameResultDialog(bool localWon, bool draw, const QStr
 	submitRatedResult(localWon, draw);
 	const int winningColor = localWon ? m_localplayer_turn : 1 - m_localplayer_turn;
 	completeGameHistory(
-	        draw ? "1/2-1/2" : (winningColor == 1 ? "1-0" : "0-1"),
-	        !reason.isEmpty() ? reason : (draw ? tr("Draw") : tr("Resignation")));
+	        draw ? "1/2-1/2" : (winningColor == 1 ? "1-0" : "0-1"), code, message);
 	if (RetroChessSettings::gameResultSoundEnabled()) {
 		QMediaPlayer *resultSound = draw ? soundPlayer(m_drawSound, "qrc:/sound/Draw.mp3", 80)
 		        : (localWon ? soundPlayer(m_victorySound, "qrc:/sound/victory.mp3", 80)
@@ -2419,13 +2588,13 @@ void RetroChessWindow::showGameResultDialog(bool localWon, bool draw, const QStr
     QLabel *title = new QLabel(draw ? tr("Draw") : (localWon ? tr("You won!") : tr("You lost")), dialog);
     title->setObjectName("resultTitle");
     title->setAlignment(Qt::AlignCenter);
-    QLabel *message = new QLabel(!reason.isEmpty() ? reason : (draw ? tr("The game ended in a draw.")
+    QLabel *messageLabel = new QLabel(!reason.isEmpty() ? reason : (draw ? tr("The game ended in a draw.")
                                       : (localWon ? tr("Congratulations — the game is over.")
                                                   : tr("The game is over. Ready for another one?"))), dialog);
-    message->setObjectName("resultText");
-    message->setAlignment(Qt::AlignCenter);
+    messageLabel->setObjectName("resultText");
+    messageLabel->setAlignment(Qt::AlignCenter);
     layout->addWidget(title);
-    layout->addWidget(message);
+    layout->addWidget(messageLabel);
 
     QHBoxLayout *buttons = new QHBoxLayout;
     QPushButton *lobbyButton = new QPushButton(tr("Chess lobby"), dialog);
@@ -2448,7 +2617,8 @@ void RetroChessWindow::showGameResultDialog(bool localWon, bool draw, const QStr
     dialog->show();
 }
 
-void RetroChessWindow::showSpectatorResult(const QString &result, const QString &reason)
+void RetroChessWindow::showSpectatorResult(
+        const QString &result, const QString &reason, ChessEndReason::Code code)
 {
     m_flag_finished = 1;
     m_suppressLeave = true;
@@ -2460,7 +2630,7 @@ void RetroChessWindow::showSpectatorResult(const QString &result, const QString 
 
     // Store the result as a completed game so the board badges and result bar
     // are rendered in spectator mode too.
-    completeGameHistory(result, reason);
+    completeGameHistory(result, code, reason);
 
     QString message;
     bool isDraw = (result == "1/2-1/2");
@@ -2477,7 +2647,7 @@ void RetroChessWindow::showSpectatorResult(const QString &result, const QString 
 
     m_ui->m_status_bar->setText(message);
     m_ui->m_status_bar->show();
-    showGameResultDialog(false, isDraw, message);
+    showGameResultDialog(false, isDraw, code, message);
 }
 
 void RetroChessWindow::resizeEvent(QResizeEvent *event)
@@ -2982,8 +3152,7 @@ void RetroChessWindow::updateEndGameBadges(int ply)
 		return;
 	}
 
-	const bool isDraw = m_gameResult.contains("1/2") || m_gameResult.toLower().contains("draw")
-	        || m_gameEndReason.toLower().contains("stalemate") || m_gameEndReason.toLower().contains("draw");
+	const bool isDraw = m_gameResult.contains("1/2") || m_gameResult.toLower().contains("draw");
 
 	auto positionCornerBadge = [this](QLabel *badge, int row, int col) {
 		if (!badge || row < 0 || col < 0 || row > 7 || col > 7) return;
@@ -3023,19 +3192,21 @@ void RetroChessWindow::updateEndGameBadges(int ply)
 			positionCornerBadge(m_drawBadges[1], blackKing / 8, blackKing % 8);
 
 		QString explanation;
-		if (m_gameEndReason.toLower().contains("stalemate")) {
+		if (m_gameEndCode == ChessEndReason::Stalemate) {
 			explanation = tr("A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.");
 			for (int b = 0; b < 2; ++b) if (m_drawBadges[b]) m_drawBadges[b]->setToolTip(tr("Stalemate (½)"));
-		} else if (m_gameEndReason.toLower().contains("repetition")) {
+		} else if (m_gameEndCode == ChessEndReason::ThreefoldRepetition
+		        || m_gameEndCode == ChessEndReason::FivefoldRepetition) {
 			explanation = tr("A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.");
 			for (int b = 0; b < 2; ++b) if (m_drawBadges[b]) m_drawBadges[b]->setToolTip(tr("Draw by repetition (½)"));
-		} else if (m_gameEndReason.toLower().contains("50-move") || m_gameEndReason.toLower().contains("75-move")) {
+		} else if (m_gameEndCode == ChessEndReason::FiftyMoveRule
+		        || m_gameEndCode == ChessEndReason::SeventyFiveMoveRule) {
 			explanation = tr("A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.");
 			for (int b = 0; b < 2; ++b) if (m_drawBadges[b]) m_drawBadges[b]->setToolTip(tr("Draw by 50-move rule (½)"));
-		} else if (m_gameEndReason.toLower().contains("dead") || m_gameEndReason.toLower().contains("insufficient")) {
+		} else if (m_gameEndCode == ChessEndReason::DeadPosition) {
 			explanation = tr("A draw occurs when neither player has sufficient material to checkmate the opponent King.");
 			for (int b = 0; b < 2; ++b) if (m_drawBadges[b]) m_drawBadges[b]->setToolTip(tr("Draw by insufficient material (½)"));
-		} else if (m_gameEndReason.toLower().contains("agreement") || m_gameEndReason.toLower().contains("mutual")) {
+		} else if (m_gameEndCode == ChessEndReason::Agreement) {
 			explanation = tr("Draw agreed by mutual agreement between both players.");
 			for (int b = 0; b < 2; ++b) if (m_drawBadges[b]) m_drawBadges[b]->setToolTip(tr("Draw by agreement (½)"));
 		} else {
@@ -3061,14 +3232,25 @@ void RetroChessWindow::updateEndGameBadges(int ply)
 			const int loserSquare = (winnerColor == 1) ? blackKing : whiteKing;
 
 			QString loserText = tr("Defeat");
-			if (m_gameEndReason.toLower().contains("checkmate") || m_gameEndReason.toLower().contains("mate")) {
+			switch (m_gameEndCode) {
+			case ChessEndReason::Checkmate:
 				loserText = tr("Checkmate");
-			} else if (m_gameEndReason.toLower().contains("resign")) {
+				break;
+			case ChessEndReason::Resignation:
 				loserText = tr("Resigned");
-			} else if (m_gameEndReason.toLower().contains("time")) {
+				break;
+			case ChessEndReason::Timeout:
 				loserText = tr("Time out");
-			} else if (m_gameEndReason.toLower().contains("left")) {
+				break;
+			case ChessEndReason::OpponentLeft:
+			case ChessEndReason::LocalLeft:
+			case ChessEndReason::OpponentAborted:
+			case ChessEndReason::OpponentDisconnected:
+			case ChessEndReason::LocalDisconnected:
 				loserText = tr("Abandoned");
+				break;
+			default:
+				break;
 			}
 
 			m_winnerBadge->setText(tr("Winner"));
@@ -3308,6 +3490,7 @@ bool RetroChessWindow::loadFen(const QString &fen, QString *error)
 	m_gameArchived = false;
 	m_gameResult.clear();
 	m_gameEndReason.clear();
+	m_gameEndCode = ChessEndReason::Unknown;
 	updateEndGameBadges(0);
 	playerTurnNotice();
 	return true;
@@ -3337,7 +3520,7 @@ void RetroChessWindow::stopForDesynchronization(const QString &reason)
 	if (m_desynchronized) return;
 	m_desynchronized = true;
 	m_flag_finished = 7;
-	completeGameHistory("*", tr("Boards out of sync: %1").arg(reason));
+	completeGameHistory("*", ChessEndReason::OutOfSync, tr("Boards out of sync: %1").arg(reason));
 	appendDebugEvent("DESYNC: " + reason + " Local FEN=" + currentFen());
 	showGameStatus(tr("Boards are out of sync — game paused"));
 	QMessageBox::critical(this, tr("Chess synchronization error"),
@@ -3374,7 +3557,8 @@ void RetroChessWindow::queueUnsentAction(const QString &action)
 {
 	m_unsentActions.append(action);
 	appendDebugEvent(QString("TX queued, no tunnel to opponent: %1").arg(action));
-	showGameStatus(tr("Connection to your opponent was lost. Your move will be resent when it is back."));
+	if (action != "claim_win")
+		showGameStatus(tr("Connection to your opponent was lost. Your move will be resent when it is back."));
 	if (!m_resendTimer) {
 		m_resendTimer = new QTimer(this);
 		m_resendTimer->setInterval(1500);
@@ -3390,9 +3574,11 @@ void RetroChessWindow::flushUnsentActions()
 {
 	while (!m_unsentActions.isEmpty()) {
 		if (!rsRetroChess->sendGameActionGxs(mGxsId, m_unsentActions.first().toStdString())) {
-			if (++m_resendAttempts >= 40) { // about a minute: stop polling, keep the queue
+			// About a minute: stop polling, keep the queue. From then on
+			// checkOpponentConnection() retries.
+			if (++m_resendAttempts == 40) {
 				m_resendTimer->stop();
-				showGameStatus(tr("Could not reach your opponent. The last move has not been delivered."));
+				if (!m_flag_finished) showGameStatus(tr("Could not reach your opponent. The last move has not been delivered."));
 			}
 			return;
 		}
@@ -3400,7 +3586,7 @@ void RetroChessWindow::flushUnsentActions()
 		m_unsentActions.removeFirst();
 	}
 	m_resendTimer->stop();
-	showGameStatus(tr("Connection to your opponent is back."));
+	if (!m_flag_finished) showGameStatus(tr("Connection to your opponent is back."));
 }
 
 void RetroChessWindow::showGameStatus(const QString &status)
@@ -3563,7 +3749,7 @@ void RetroChessWindow::applyGameAction(const QString &action, bool remote)
 		if (!canClaimThreefoldRepetition()) return;
 		m_flag_finished = 1;
 		m_suppressLeave = true;
-		showGameResultDialog(false, true, tr("Draw by threefold repetition"));
+		showGameResultDialog(false, true, ChessEndReason::ThreefoldRepetition);
 		emit gameEnded(QString::fromStdString(mPeerId));
 		return;
 	}
@@ -3571,7 +3757,7 @@ void RetroChessWindow::applyGameAction(const QString &action, bool remote)
 		if (!canClaimFiftyMoveRule()) return;
 		m_flag_finished = 1;
 		m_suppressLeave = true;
-		showGameResultDialog(false, true, tr("Draw by the 50-move rule"));
+		showGameResultDialog(false, true, ChessEndReason::FiftyMoveRule);
 		emit gameEnded(QString::fromStdString(mPeerId));
 		return;
 	}
@@ -3620,9 +3806,39 @@ void RetroChessWindow::applyGameAction(const QString &action, bool remote)
 			showSpectatorResult("*", tr("Game aborted"));
 			return;
 		}
+		if (remote && bothPlayersMoved()
+		        && !(m_localplayer_turn == 0 && turn == 1 && m_fullmoveNumber == 2)) {
+			// Too late for an abort (older versions still allow it): the
+			// opponent gave up. The exception above is our first move with
+			// Black crossing White's abort.
+			showGameResultDialog(true, false, ChessEndReason::OpponentAborted);
+			emit gameEnded(QString::fromStdString(mPeerId));
+			return;
+		}
 		m_ui->m_status_bar->setText(remote ? tr("Opponent aborted the game") : tr("Game aborted"));
 		m_ui->m_status_bar->show();
-		completeGameHistory("*", remote ? tr("Opponent aborted") : tr("Game aborted"));
+		completeGameHistory("*", remote ? ChessEndReason::OpponentAborted : ChessEndReason::Aborted);
+		emit gameEnded(QString::fromStdString(mPeerId));
+	} else if (action == "claim_win" && remote) {
+		if (m_isSpectator) {
+			showSpectatorResult("*", tr("Game ended"));
+			return;
+		}
+		// The opponent has ended the game either way. It is only our loss if
+		// we saw the connection loss, or our clock running out, ourselves.
+		const bool ranOutOfTime = ownClockNearlyExpired();
+		const bool confirmed = bothPlayersMoved() && (ranOutOfTime || recentLongOutage());
+		appendDebugEvent(QString("Opponent claims the win: %1")
+		        .arg(confirmed ? "confirmed" : "not confirmed"));
+		m_flag_finished = 1;
+		m_suppressLeave = true;
+		if (confirmed) {
+			showGameResultDialog(false, false, ranOutOfTime
+			        ? ChessEndReason::Timeout : ChessEndReason::LocalDisconnected);
+		} else {
+			completeGameHistory("*", ChessEndReason::UnconfirmedClaim);
+			showGameStatus(ChessEndReason::text(ChessEndReason::UnconfirmedClaim));
+		}
 		emit gameEnded(QString::fromStdString(mPeerId));
 	} else if (action == "resign") {
 		m_flag_finished = 1;
@@ -3631,7 +3847,7 @@ void RetroChessWindow::applyGameAction(const QString &action, bool remote)
 			showSpectatorResult("*", tr("Player resigned"));
 			return;
 		}
-		showGameResultDialog(remote);
+		showGameResultDialog(remote, false, ChessEndReason::Resignation);
 		emit gameEnded(QString::fromStdString(mPeerId));
 	} else if (action == "draw_accept") {
 		// A remote draw_accept is only valid as the answer to an offer that this
@@ -3644,10 +3860,11 @@ void RetroChessWindow::applyGameAction(const QString &action, bool remote)
 		m_flag_finished = 1;
 		m_suppressLeave = true;
 		if (m_isSpectator) {
-			showSpectatorResult("1/2-1/2", tr("Draw agreed"));
+			showSpectatorResult("1/2-1/2", ChessEndReason::text(ChessEndReason::Agreement),
+			                    ChessEndReason::Agreement);
 			return;
 		}
-		showGameResultDialog(false, true);
+		showGameResultDialog(false, true, ChessEndReason::Agreement);
 		emit gameEnded(QString::fromStdString(mPeerId));
 	} else if (action == "timeout") {
 		m_flag_finished = 1;
@@ -3658,7 +3875,7 @@ void RetroChessWindow::applyGameAction(const QString &action, bool remote)
 			showSpectatorResult("*", tr("Time out"));
 			return;
 		}
-		showGameResultDialog(remote, false, tr("on time"));
+		showGameResultDialog(remote, false, ChessEndReason::Timeout);
 		emit gameEnded(QString::fromStdString(mPeerId));
 	}
 }
@@ -3740,7 +3957,7 @@ int RetroChessWindow::resultJudge()
 {
 	if (isDeadPosition()) {
 		clearKingCheckHighlight();
-		showGameResultDialog(false, true, tr("Draw by dead position"));
+		showGameResultDialog(false, true, ChessEndReason::DeadPosition);
 		return 4;
 	}
 
@@ -3749,12 +3966,12 @@ int RetroChessWindow::resultJudge()
 		// that the last move did not produce checkmate or stalemate.
 		if (m_positionOccurrences.value(currentPositionKey()) >= 5) {
 			clearKingCheckHighlight();
-			showGameResultDialog(false, true, tr("Draw by fivefold repetition"));
+			showGameResultDialog(false, true, ChessEndReason::FivefoldRepetition);
 			return 5;
 		}
 		if (m_halfmoveClock >= 150) {
 			clearKingCheckHighlight();
-			showGameResultDialog(false, true, tr("Draw by the 75-move rule"));
+			showGameResultDialog(false, true, ChessEndReason::SeventyFiveMoveRule);
 			return 6;
 		}
 		if (isKingInCheck(turn)) {
@@ -3769,7 +3986,7 @@ int RetroChessWindow::resultJudge()
 
 	if (!isKingInCheck(turn)) {
 		clearKingCheckHighlight();
-		showGameResultDialog(false, true, tr("Draw by stalemate"));
+		showGameResultDialog(false, true, ChessEndReason::Stalemate);
 		return 3;
 	}
 
@@ -3783,18 +4000,19 @@ int RetroChessWindow::resultJudge()
 	whiteResult->setStyleSheet(winningColor == 1 ? "QLabel {color: green;}" : "QLabel {color: red;}");
 	blackResult->setVisible(true);
 	whiteResult->setVisible(true);
-	showGameResultDialog(m_localplayer_turn == winningColor, false, tr("by checkmate"));
+	showGameResultDialog(m_localplayer_turn == winningColor, false, ChessEndReason::Checkmate);
 	return winningColor == 0 ? 1 : 2;
 }
 
 void RetroChessWindow::showPlayerLeaveMsg()
 {
-	submitRatedResult(true);
+	const bool counts = bothPlayersMoved();
+	if (counts) submitRatedResult(true);
 	// Stop all local interaction as soon as the opponent leaves.
 	m_flag_finished = 1;
 	completeGameHistory(
-	        m_localplayer_turn == 1 ? "1-0" : "0-1",
-	        tr("Opponent left the game"));
+	        !counts ? "*" : (m_localplayer_turn == 1 ? "1-0" : "0-1"),
+	        ChessEndReason::OpponentLeft);
     QString name;
     if (mIsGxs) {
         // Resolve GXS nickname
@@ -3814,12 +4032,18 @@ void RetroChessWindow::showPlayerLeaveMsg()
     m_ui->m_status_bar->setVisible(true);
 }
 
-void RetroChessWindow::completeGameHistory(const QString &result, const QString &reason)
+void RetroChessWindow::completeGameHistory(
+        const QString &result, ChessEndReason::Code code, const QString &message)
 {
 	if (m_gameArchived) return;
+	const QString reason = message.isEmpty() ? ChessEndReason::text(code) : message;
+	if (m_whiteClock) m_whiteClock->stopClock();
+	if (m_blackClock) m_blackClock->stopClock();
+	if (m_claimWinButton) m_claimWinButton->hide();
 	m_gameArchived = true;
 	m_gameResult = result;
 	m_gameEndReason = reason;
+	m_gameEndCode = code;
 	if (mIsGxs)
 		CHESS_WINLOG("END game=" << mGameId.toStdString() << " result=" << result.toStdString()
 		             << " reason=" << reason.toStdString() << " moves=" << m_move_history.size());
@@ -3845,6 +4069,7 @@ ChessGameRecord RetroChessWindow::historyRecord() const
 	}
 	game.result = m_gameResult;
 	game.reason = m_gameEndReason;
+	game.reasonCode = m_gameEndCode;
 	game.moves = m_move_history;
 	game.positions = QStringList(m_boardHistory.begin(), m_boardHistory.end());
 	return game;
@@ -3879,6 +4104,13 @@ void RetroChessWindow::playerTurnNotice()
 	        : "QLabel { font-size: 13px; color: #777; }");
 	opponentStatus->setVisible(!localTurn);
 	localStatus->show();
+
+	if (m_abortButton) {
+		const bool canAbort = !bothPlayersMoved();
+		m_abortButton->setEnabled(canAbort);
+		m_abortButton->setToolTip(canAbort ? tr("Abort game")
+		        : tr("You can only abort until both players have moved. Use Resign instead."));
+	}
 
 	if (m_whiteClock && m_blackClock && !m_timeControl.unlimited) {
 		if (m_flag_finished != 0) {

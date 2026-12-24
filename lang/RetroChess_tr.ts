@@ -983,27 +983,27 @@ Sonuç: %3
         <translation>Şah mat</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+4"/>
         <source>Resigned</source>
         <translation>Terk</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Time out</source>
         <translation>Süre doldu</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+7"/>
         <source>Abandoned</source>
         <translation>Yarıda kaldı</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Defeat</source>
         <translation>Yenilgi</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+70"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
         <translation>Pat, sıradaki oyuncunun geçerli hamlesi olmadığında ama şahı tehdit altında olmadığında oluşan beraberliktir.</translation>
     </message>
@@ -1013,7 +1013,7 @@ Sonuç: %3
         <translation>Pat (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
         <translation>Tekrar beraberliği, aynı konum oyunda aynı oyuncu sırada ve aynı olası hamlelerle üç kez oluştuğunda gerçekleşir.</translation>
     </message>
@@ -1023,7 +1023,7 @@ Sonuç: %3
         <translation>Tekrar nedeniyle beraberlik (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
         <translation>50 hamle kuralı beraberliği, son 50 hamlede hiç taş alınmadığında ve hiç piyon oynanmadığında gerçekleşir.</translation>
     </message>
@@ -1427,7 +1427,7 @@ Sonuç: %3
     </message>
     <message>
         <location line="+44"/>
-        <location filename="../gui/NEMainpage.cpp" line="+1300"/>
+        <location filename="../gui/NEMainpage.cpp" line="+1301"/>
         <source>Chess Room</source>
         <translation>Satranç odası</translation>
     </message>
@@ -1454,7 +1454,7 @@ Sonuç: %3
     <message>
         <location line="+46"/>
         <location line="+337"/>
-        <location filename="../gui/NEMainpage.cpp" line="-1020"/>
+        <location filename="../gui/NEMainpage.cpp" line="-1021"/>
         <source>Players</source>
         <translation>Oyuncular</translation>
     </message>
@@ -1498,7 +1498,7 @@ Sonuç: %3
     <message>
         <location line="-128"/>
         <location line="+158"/>
-        <location filename="../gui/NEMainpage.cpp" line="+2180"/>
+        <location filename="../gui/NEMainpage.cpp" line="+2181"/>
         <source>Last seen</source>
         <translation>Son görülme</translation>
     </message>
@@ -1526,7 +1526,7 @@ Sonuç: %3
     </message>
     <message>
         <location line="+3"/>
-        <location filename="../gui/NEMainpage.cpp" line="-2161"/>
+        <location filename="../gui/NEMainpage.cpp" line="-2162"/>
         <source>Busy</source>
         <translation>Meşgul</translation>
     </message>
@@ -1612,13 +1612,13 @@ Sonuç: %3
         <location line="+23"/>
         <location line="+56"/>
         <location filename="../gui/NEMainpage.cpp" line="+241"/>
-        <location line="+1391"/>
+        <location line="+1392"/>
         <source>Review</source>
         <translation>İncele</translation>
     </message>
     <message>
         <location line="-49"/>
-        <location filename="../gui/NEMainpage.cpp" line="-1389"/>
+        <location filename="../gui/NEMainpage.cpp" line="-1390"/>
         <source>Export PGN</source>
         <translation>PGN olarak dışa aktar</translation>
     </message>
@@ -1676,7 +1676,7 @@ Sonuç: %3
     <message>
         <location line="+5"/>
         <location filename="../gui/NEMainpage.cpp" line="+537"/>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Backgammon</source>
         <translation>Tavla</translation>
     </message>
@@ -1706,13 +1706,13 @@ Sonuç: %3
         <translation>Tavlanın tahtası, sesleri, davetleri ve hata ayıklama ayarları</translation>
     </message>
     <message>
-        <location filename="../gui/NEMainpage.cpp" line="-818"/>
-        <location line="+880"/>
+        <location filename="../gui/NEMainpage.cpp" line="-819"/>
+        <location line="+881"/>
         <source>Show</source>
         <translation>Göster</translation>
     </message>
     <message>
-        <location line="-879"/>
+        <location line="-880"/>
         <location line="+2"/>
         <location line="+43"/>
         <source>Bring this active game window to the front</source>
@@ -1727,36 +1727,36 @@ Sonuç: %3
         <location line="+1"/>
         <location line="+721"/>
         <location line="+28"/>
-        <location line="+74"/>
+        <location line="+75"/>
         <source>Watch this live chess game as a spectator</source>
         <translation>Bu canlı satranç oyununu izleyici olarak izle</translation>
     </message>
     <message>
-        <location line="-820"/>
+        <location line="-821"/>
         <location line="+5"/>
         <source>Show Game</source>
         <translation>Oyunu göster</translation>
     </message>
     <message>
         <location line="-4"/>
-        <location line="+837"/>
+        <location line="+838"/>
         <location line="+3"/>
         <source>Bring this Backgammon match to the front</source>
         <translation>Bu tavla maçını öne getir</translation>
     </message>
     <message>
-        <location line="-771"/>
+        <location line="-772"/>
         <location line="+371"/>
         <location line="+25"/>
         <location line="+10"/>
         <location line="+107"/>
-        <location line="+1716"/>
+        <location line="+1717"/>
         <location line="+50"/>
         <source>Chess invitation</source>
         <translation>Satranç daveti</translation>
     </message>
     <message>
-        <location line="-2279"/>
+        <location line="-2280"/>
         <source>Invitation declined.</source>
         <translation>Davet reddedildi.</translation>
     </message>
@@ -1832,12 +1832,12 @@ Sonuç: %3
     </message>
     <message>
         <location line="+18"/>
-        <location line="+1858"/>
+        <location line="+1859"/>
         <source>The invitation could not be updated.</source>
         <translation>Davet güncellenemedi.</translation>
     </message>
     <message>
-        <location line="-1850"/>
+        <location line="-1851"/>
         <source>Play</source>
         <translation>Oynat</translation>
     </message>
@@ -1853,23 +1853,23 @@ Sonuç: %3
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1809"/>
+        <location line="+1810"/>
         <source>Invite to chess</source>
         <translation>Satranca davet et</translation>
     </message>
     <message>
-        <location line="-1795"/>
+        <location line="-1796"/>
         <source>Please select your chess identity in Chess profile before inviting players.</source>
         <translation>Oyuncuları davet etmeden önce satranç profilinde satranç kimliğini seç.</translation>
     </message>
     <message>
         <location line="+9"/>
-        <location line="+1873"/>
+        <location line="+1874"/>
         <source>The chess invitation could not be sent.</source>
         <translation>Satranç daveti gönderilemedi.</translation>
     </message>
     <message>
-        <location line="-1840"/>
+        <location line="-1841"/>
         <source>Rating: %1 (%2, %3 games)</source>
         <translation>Puan: %1 (%2, %3 oyun)</translation>
     </message>
@@ -1972,12 +1972,12 @@ Sonuç: %3
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1618"/>
+        <location line="+1619"/>
         <source>Cancel game</source>
         <translation>Oyunu iptal et</translation>
     </message>
     <message>
-        <location line="-1600"/>
+        <location line="-1601"/>
         <source>Saved chess contacts keeps all saved players, including offline contacts. Available or invited players shows players ready for a game and incoming or outgoing invitations. Right-click or double-click a player for actions.</source>
         <translation>Kayıtlı satranç kişileri, çevrim dışı olanlar dahil tüm kayıtlı oyuncuları içerir. Uygun veya davetli oyuncular, oyuna hazır oyuncuları ve gelen ya da giden davetleri gösterir. Eylemler için bir oyuncuya sağ tıkla veya çift tıkla.</translation>
     </message>
@@ -1988,13 +1988,13 @@ Sonuç: %3
     </message>
     <message>
         <location line="+19"/>
-        <location line="+72"/>
+        <location line="+73"/>
         <source>%1 — %2 (Contact Match)</source>
         <translation>%1 — %2 (kişi maçı)</translation>
     </message>
     <message>
-        <location line="-68"/>
-        <location line="+79"/>
+        <location line="-69"/>
+        <location line="+80"/>
         <source>Active match between %1 (%2) and %3 (%4)</source>
         <translation>%1 (%2) ile %3 (%4) arasında süren maç</translation>
     </message>
@@ -2351,13 +2351,13 @@ Sonuç: %3
         <translation>Dört Bağla&apos;ya davet et</translation>
     </message>
     <message>
-        <location filename="../backgammon/RetroChessBackgammon.cpp" line="+70"/>
-        <location line="+89"/>
+        <location filename="../backgammon/RetroChessBackgammon.cpp" line="+71"/>
+        <location line="+88"/>
         <source>Backgammon</source>
         <translation>Tavla</translation>
     </message>
     <message>
-        <location line="-88"/>
+        <location line="-87"/>
         <source>Could not send the invitation.</source>
         <translation>Davet gönderilemedi.</translation>
     </message>
@@ -2372,7 +2372,7 @@ Sonuç: %3
         <translation>Tavlaya davet et (Backgammon eklentisini kullan)</translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+48"/>
         <source>Long Nardy</source>
         <translation>Uzun Tavla</translation>
     </message>
@@ -2387,7 +2387,7 @@ Sonuç: %3
         <translation>%1, %2 puan</translation>
     </message>
     <message>
-        <location line="+113"/>
+        <location line="+138"/>
         <source>You</source>
         <translation>Sen</translation>
     </message>
@@ -2595,7 +2595,7 @@ Sonuç: %3
 <context>
     <name>RetroChessBackgammon</name>
     <message>
-        <location filename="../backgammon/RetroChessBackgammon.cpp" line="-160"/>
+        <location filename="../backgammon/RetroChessBackgammon.cpp" line="-184"/>
         <source>Backgammon, 1 point</source>
         <translation>Tavla, 1 puan</translation>
     </message>
@@ -3385,7 +3385,7 @@ Sonuç: %3
         <translation>Hamleler:</translation>
     </message>
     <message>
-        <location filename="../gui/chess.cpp" line="+318"/>
+        <location filename="../gui/chess.cpp" line="+327"/>
         <source>Watching: %1 (White) vs %2 (Black) [Spectator Mode]</source>
         <translation>İzleniyor: %1 (Beyaz) - %2 (Siyah) [İzleyici modu]</translation>
     </message>
@@ -3441,35 +3441,36 @@ Sonuç: %3
         <translation>İptal et</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+55"/>
-        <location line="+1672"/>
-        <location line="+23"/>
-        <location line="+30"/>
-        <location line="+55"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="+271"/>
+        <location filename="../gui/chess.cpp" line="+2"/>
+        <location line="+75"/>
+        <location line="+1812"/>
+        <location line="+52"/>
+        <location line="+56"/>
         <source>Draw</source>
         <translation>Berabere</translation>
     </message>
     <message>
-        <location line="-1834"/>
-        <location line="+46"/>
+        <location filename="../gui/chess.cpp" line="-1994"/>
+        <location line="+66"/>
         <source>Resign</source>
         <translation>Pes et</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-63"/>
         <location line="+1"/>
         <source>Debug</source>
         <translation>Hata ayıklama</translation>
     </message>
     <message>
         <location line="+14"/>
-        <location line="+21"/>
+        <location line="+37"/>
+        <location line="+3406"/>
         <source>Abort game</source>
         <translation>Oyunu iptal et</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-3442"/>
         <source>Offer a draw or claim a rule-based draw</source>
         <translation>Beraberlik teklif et veya kurala dayalı beraberlik iste</translation>
     </message>
@@ -3490,11 +3491,29 @@ Sonuç: %3
     </message>
     <message>
         <location line="+11"/>
+        <location line="+291"/>
+        <source>Claim win</source>
+        <translation>Galibiyet talep et</translation>
+    </message>
+    <message>
+        <location line="-290"/>
+        <location line="+274"/>
+        <source>Your opponent is not responding. You can claim the win or keep waiting.</source>
+        <translation>Rakibiniz yanıt vermiyor. Galibiyet talep edebilir veya beklemeye devam edebilirsiniz.</translation>
+    </message>
+    <message>
+        <location line="-259"/>
         <source>Abort this game?</source>
         <translation>Bu oyun iptal edilsin mi?</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+3"/>
+        <location line="+3404"/>
+        <source>You can only abort until both players have moved. Use Resign instead.</source>
+        <translation>Yalnızca iki oyuncu da hamle yapana kadar iptal edebilirsiniz. Bunun yerine terk edin.</translation>
+    </message>
+    <message>
+        <location line="-3396"/>
         <source>Are you sure you want to resign?</source>
         <translation>Pes etmek istediğinden emin misin?</translation>
     </message>
@@ -3509,12 +3528,12 @@ Sonuç: %3
         <translation>Beraberlik teklifi gönderildi</translation>
     </message>
     <message>
-        <location line="+124"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-221"/>
         <source>Game window closed before completion</source>
         <translation>Oyun penceresi oyun bitmeden kapatıldı</translation>
     </message>
     <message>
-        <location line="+222"/>
+        <location filename="../gui/chess.cpp" line="+480"/>
         <source>White: %1 — Black: %2</source>
         <translation>Beyaz: %1 — Siyah: %2</translation>
     </message>
@@ -3549,21 +3568,21 @@ Sonuç: %3
         <translation>At</translation>
     </message>
     <message>
-        <location line="+358"/>
+        <location line="+364"/>
         <location line="+16"/>
-        <location line="+37"/>
+        <location line="+36"/>
         <source>Game over</source>
         <translation>Oyun bitti</translation>
     </message>
     <message>
-        <location line="-34"/>
-        <location line="+53"/>
-        <location line="+620"/>
+        <location line="-33"/>
+        <location line="+52"/>
+        <location line="+622"/>
         <source>The game ended in a draw.</source>
         <translation>Oyun berabere bitti.</translation>
     </message>
     <message>
-        <location line="-673"/>
+        <location line="-674"/>
         <source>The game is over.</source>
         <translation>Oyun bitti.</translation>
     </message>
@@ -3573,12 +3592,27 @@ Sonuç: %3
         <translation>Kapat</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-6"/>
         <source>Resignation</source>
         <translation>Pes etme</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location filename="../gui/chess.cpp" line="-1677"/>
+        <source>Leave game</source>
+        <translation>Oyundan ayrıl</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>If you leave now, you lose this game. Leave anyway?</source>
+        <translation>Şimdi ayrılırsanız bu oyunu kaybedersiniz. Yine de ayrılmak istiyor musunuz?</translation>
+    </message>
+    <message>
+        <location line="+110"/>
+        <source>End this game and claim the win?</source>
+        <translation>Bu oyun bitirilip galibiyet talep edilsin mi?</translation>
+    </message>
+    <message>
+        <location line="+1608"/>
         <source>You won!</source>
         <translation>Kazandın!</translation>
     </message>
@@ -3608,7 +3642,7 @@ Sonuç: %3
         <translation>Rövanş</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+37"/>
         <location line="+3"/>
         <source>%1 won the game %2</source>
         <translation>%1 oyunu %2 kazandı</translation>
@@ -3620,12 +3654,13 @@ Sonuç: %3
     </message>
     <message>
         <location line="+2"/>
-        <location line="+605"/>
+        <location line="+617"/>
+        <location line="+561"/>
         <source>Game ended</source>
         <translation>Oyun bitti</translation>
     </message>
     <message>
-        <location line="-457"/>
+        <location line="-1030"/>
         <source>Interrupted game restored</source>
         <translation>Yarıda kalan oyun geri yüklendi</translation>
     </message>
@@ -3652,7 +3687,7 @@ Sonuç: %3
         <translation>Senin aldığın taşlar (%1 %2)</translation>
     </message>
     <message>
-        <location line="+179"/>
+        <location line="+178"/>
         <source>A draw by stalemate occurs when the player whose turn it is has no legal moves, but their king is not in check.</source>
         <translation>Pat, sıradaki oyuncunun geçerli hamlesi olmadığında ama şahı tehdit altında olmadığında oluşan beraberliktir.</translation>
     </message>
@@ -3662,7 +3697,7 @@ Sonuç: %3
         <translation>Pat (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by repetition occurs when the same position appears three times in the game with the same player to move and the same possible moves.</source>
         <translation>Tekrar beraberliği, aynı konum oyunda aynı oyuncu sırada ve aynı olası hamlelerle üç kez oluştuğunda gerçekleşir.</translation>
     </message>
@@ -3672,7 +3707,7 @@ Sonuç: %3
         <translation>Tekrar nedeniyle beraberlik (½)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>A draw by the 50-move rule occurs when no capture has been made and no pawn has been moved in the last 50 moves.</source>
         <translation>50 hamle kuralı beraberliği, son 50 hamlede hiç taş alınmadığında ve hiç piyon oynanmadığında gerçekleşir.</translation>
     </message>
@@ -3708,34 +3743,34 @@ Sonuç: %3
     </message>
     <message>
         <location line="+20"/>
-        <location line="+717"/>
+        <location line="+763"/>
         <location line="+1"/>
         <source>Defeat</source>
         <translation>Yenilgi</translation>
     </message>
     <message>
-        <location line="-716"/>
+        <location line="-761"/>
         <source>Checkmate</source>
         <translation>Şah mat</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Resigned</source>
         <translation>Terk</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location line="+589"/>
+        <location line="+3"/>
+        <location line="+632"/>
         <source>Time out</source>
         <translation>Süre doldu</translation>
     </message>
     <message>
-        <location line="-587"/>
+        <location line="-625"/>
         <source>Abandoned</source>
         <translation>Yarıda kaldı</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+6"/>
         <source>Winner</source>
         <translation>Kazanan</translation>
     </message>
@@ -3770,7 +3805,7 @@ Sonuç: %3
         <translation>Geçersiz FEN geçerken alma karesi.</translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+60"/>
         <source>Boards out of sync: %1</source>
         <translation>Tahtalar eşit değil: %1</translation>
     </message>
@@ -3798,12 +3833,12 @@ Open Debug to save the report.</source>
 Raporu kaydetmek için Hata ayıklama&apos;yı aç.</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+34"/>
         <source>Connection to your opponent was lost. Your move will be resent when it is back.</source>
         <translation>Rakibinle bağlantı koptu. Hamlen bağlantı geri geldiğinde yeniden gönderilecek.</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+20"/>
         <source>Could not reach your opponent. The last move has not been delivered.</source>
         <translation>Rakibine ulaşılamadı. Son hamle teslim edilmedi.</translation>
     </message>
@@ -3853,17 +3888,17 @@ Raporu kaydetmek için Hata ayıklama&apos;yı aç.</translation>
         <translation>%1 hamlesinden sonra konum özeti farklı: yerel %2, uzak %3</translation>
     </message>
     <message>
-        <location line="+48"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="+12"/>
         <source>Draw by threefold repetition</source>
         <translation>Üç kez tekrar nedeniyle beraberlik</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+2"/>
         <source>Draw by the 50-move rule</source>
         <translation>50 hamle kuralıyla beraberlik</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location filename="../gui/chess.cpp" line="+62"/>
         <source>Draw offered by a player</source>
         <translation>Bir oyuncunun teklif ettiği beraberlik</translation>
     </message>
@@ -3888,81 +3923,101 @@ Raporu kaydetmek için Hata ayıklama&apos;yı aç.</translation>
         <translation>Rövanş isteği reddedildi</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location line="+3"/>
-        <location line="+2"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-9"/>
+        <location filename="../gui/chess.cpp" line="+10"/>
+        <location line="+12"/>
         <source>Game aborted</source>
         <translation>Oyun iptal edildi</translation>
     </message>
     <message>
-        <location line="-2"/>
+        <location filename="../gui/chess.cpp" line="+0"/>
         <source>Opponent aborted the game</source>
         <translation>Rakip oyunu iptal etti</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-1"/>
         <source>Opponent aborted</source>
         <translation>Rakip iptal etti</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location filename="../gui/chess.cpp" line="+29"/>
         <source>Player resigned</source>
         <translation>Oyuncu pes etti</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="+13"/>
         <source>Draw agreed</source>
         <translation>Anlaşmalı beraberlik</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="-16"/>
         <source>on time</source>
         <translation>süreyle</translation>
     </message>
     <message>
-        <location line="+82"/>
+        <location line="+2"/>
+        <source>You left the game</source>
+        <translation>Oyundan ayrıldınız</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Opponent lost the connection</source>
+        <translation>Rakibin bağlantısı koptu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>You lost the connection</source>
+        <translation>Bağlantınız koptu</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Your opponent claimed the win, but this could not be confirmed. The game is not rated.</source>
+        <translation>Rakibiniz galibiyet talep etti ancak bu doğrulanamadı. Oyun puanlamaya dahil edilmez.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Draw by dead position</source>
         <translation>Ölü konum nedeniyle beraberlik</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-3"/>
         <source>Draw by fivefold repetition</source>
         <translation>Beş kez tekrar nedeniyle beraberlik</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+2"/>
         <source>Draw by the 75-move rule</source>
         <translation>75 hamle kuralıyla beraberlik</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location filename="../gui/chess.cpp" line="+132"/>
         <location line="+3"/>
         <source>Check</source>
         <translation>Şah</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-4"/>
         <source>Draw by stalemate</source>
         <translation>Pat nedeniyle beraberlik</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location filename="../gui/chess.cpp" line="+15"/>
         <location line="+1"/>
         <source>Win</source>
         <translation>Galibiyet</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location filename="../gui/ChessGameHistory.cpp" line="-12"/>
         <source>by checkmate</source>
         <translation>şah matla</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+3"/>
         <source>Opponent left the game</source>
         <translation>Rakip oyundan ayrıldı</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location filename="../gui/chess.cpp" line="+25"/>
         <source>Distant Friend</source>
         <translation>Uzak arkadaş</translation>
     </message>
@@ -3972,7 +4027,7 @@ Raporu kaydetmek için Hata ayıklama&apos;yı aç.</translation>
         <translation> ayrıldı</translation>
     </message>
     <message>
-        <location line="+62"/>
+        <location line="+69"/>
         <source>Opponent&apos;s turn</source>
         <translation>Rakibin sırası</translation>
     </message>

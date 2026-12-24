@@ -26,6 +26,40 @@
 #include <QStringList>
 #include <QVector>
 
+// Why a game ended. The code is stored in the history file; the text shown
+// for it is translated when it is displayed, so nothing may depend on the text.
+namespace ChessEndReason
+{
+enum Code {
+	Unknown,
+	Checkmate,
+	Resignation,
+	Timeout,
+	OpponentLeft,
+	LocalLeft,
+	OpponentAborted,
+	Aborted,
+	ClosedEarly,
+	OpponentDisconnected,
+	LocalDisconnected,
+	UnconfirmedClaim,
+	OutOfSync,
+	Stalemate,
+	ThreefoldRepetition,
+	FivefoldRepetition,
+	FiftyMoveRule,
+	SeventyFiveMoveRule,
+	DeadPosition,
+	Agreement
+};
+
+QString id(Code code);           // for the history file, never translated
+Code fromId(const QString &id);
+QString text(Code code);         // translated; empty for Unknown and OutOfSync
+// For games saved before the code existed: English, or the current language.
+Code fromText(const QString &reason);
+}
+
 struct ChessGameRecord
 {
 	QString id;
@@ -38,7 +72,10 @@ struct ChessGameRecord
 	QString whitePeerId;
 	QString blackPeerId;
 	QString result;
-	QString reason;
+	QString reason; // text as shown when the game ended; see reasonText()
+	ChessEndReason::Code reasonCode = ChessEndReason::Unknown;
+	// The reason in the current language, or the saved text without a code.
+	QString reasonText() const;
 	QStringList moves;
 	QStringList positions;
 };

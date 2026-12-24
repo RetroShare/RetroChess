@@ -7,6 +7,7 @@
 - **Open challenges**: Advertise that you are looking for a game with your preferred time control.
 - **Flexible time controls**: Play unlimited games or timed games with a per-move increment.
 - **Chess rules and game controls**: Legal move validation, castling, en passant, pawn promotion, checkmate, stalemate, draw offers and claims, and resignation.
+- **Fair endings**: Games can be aborted until both players have moved; leaving later counts as a loss, and you can claim the win when your opponent disappears.
 - **Interactive board**: Click or drag pieces to move, with legal move hints, last-move highlighting, check indicators, and a move list with piece icons.
 - **Customizable appearance and sounds**: Choose board themes and piece sets, flip the board, and configure sounds.
 - **Live spectating**: Watch ongoing games and see the spectators connected through you.

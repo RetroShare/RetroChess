@@ -14,6 +14,23 @@ Unsolicited or duplicate rejection packets are ignored. A separate incoming
 invitation from the same identity is preserved. The tunnel remains available.
 Older versions that do not handle `chess_reject` will not display the decline.
 
+## Leaving, aborting and claiming a game
+
+A game counts from the moment both players have moved. Until then `abort` and
+leaving end it without a result (`*`, not rated).
+
+- `{"type":"player_leave"}` after that point is a loss for the player who
+  leaves. Both sides submit their leaderboard receipt.
+- `{"type":"game_action","action":"abort"}` after that point (older versions
+  still send it) is treated by the receiver as the opponent giving up.
+- `{"type":"game_action","action":"claim_win"}`: the sender claims the win
+  because the opponent had no connection for 5 minutes (30 minutes in a game
+  without time control), or because the opponent's clock has been at zero for
+  30 seconds without a move or `timeout`. It is queued until the opponent can be
+  reached. The receiver accepts the loss only if it saw the connection loss, or
+  its own clock running out, itself; otherwise its game ends with `*` and it
+  submits no receipt, so the game is not rated. Older versions ignore it.
+
 ## Leaderboard GXS Tunnel Synchronization
 
 Leaderboard data is exchanged directly and gossiped across peers via secured GXS tunnels (Service ID `0xC4E5`):
