@@ -2290,6 +2290,11 @@ Uitslag: %3
         <translation>&lt;br/&gt;Die RetroChess-inprop voeg aanlyn skaak- en backgammonspelle by RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: speel skaak met jou vriende en kontakte.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Kon nie aanvaarding stuur nie</translation>

@@ -2290,6 +2290,11 @@ Result: %3
         <translation>&lt;br/&gt;Το πρόσθετο RetroChess προσθέτει διαδικτυακό σκάκι και τάβλι στο RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: παίξτε σκάκι με τους φίλους και τις επαφές σας.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Δεν ήταν δυνατή η αποστολή της αποδοχής</translation>

@@ -2286,6 +2286,11 @@ Result: %3
         <translation>&lt;br/&gt;RetroChess 플러그인은 RetroShare에 온라인 체스와 백개먼을 추가합니다.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: 친구 및 연락처와 체스를 두세요.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>수락을 보낼 수 없습니다</translation>

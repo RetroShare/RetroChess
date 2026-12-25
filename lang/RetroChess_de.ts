@@ -2290,6 +2290,11 @@ Ergebnis: %3
         <translation>&lt;br/&gt;Das RetroChess-Plugin fügt RetroShare Online-Schach und Backgammon hinzu.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: Spiele Schach mit deinen Freunden und Kontakten.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Annahme konnte nicht gesendet werden</translation>

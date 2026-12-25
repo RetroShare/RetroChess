@@ -2290,6 +2290,11 @@ Resultado: %3
         <translation>&lt;br/&gt;O plugin RetroChess acrescenta jogos online de xadrez e gamão ao RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: jogue xadrez com os seus amigos e contactos.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Não foi possível enviar a aceitação</translation>

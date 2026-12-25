@@ -2306,6 +2306,11 @@ Result: %3
         <translation>&lt;br/&gt;تضيف إضافة RetroChess ألعاب الشطرنج وطاولة الزهر عبر الشبكة إلى RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: العب الشطرنج مع أصدقائك وجهات اتصالك.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>تعذر إرسال القبول</translation>

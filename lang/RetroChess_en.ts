@@ -2287,6 +2287,11 @@ Result: %3
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation type="unfinished"></translation>

@@ -2294,6 +2294,11 @@ Rezultat: %3
         <translation>&lt;br/&gt;Extensia RetroChess adaugă în RetroShare jocuri online de șah și table.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: joacă șah cu prietenii și contactele tale.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Acceptarea nu a putut fi trimisă</translation>

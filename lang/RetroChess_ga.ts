@@ -2294,6 +2294,11 @@ Toradh: %3
         <translation>&lt;br/&gt;Cuireann an breiseán RetroChess ficheall agus táiplis ar líne le RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: imir ficheall le do chairde agus do theagmhálaithe.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Níorbh fhéidir an glacadh a sheoladh</translation>

@@ -2290,6 +2290,11 @@ Resultat: %3
         <translation>&lt;br/&gt;El connector RetroChess afegeix partides d&apos;escacs i backgammon en línia a RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: juga a escacs amb els teus amics i contactes.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>No s&apos;ha pogut enviar l&apos;acceptació</translation>

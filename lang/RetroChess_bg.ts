@@ -2290,6 +2290,11 @@ Result: %3
         <translation>&lt;br/&gt;Приставката RetroChess добавя онлайн шах и табла към RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: играйте шах с приятелите и контактите си.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Приемането не можа да бъде изпратено</translation>

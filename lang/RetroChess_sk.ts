@@ -2294,6 +2294,11 @@ Výsledok: %3
         <translation>&lt;br/&gt;Doplnok RetroChess pridáva do RetroShare šach a backgammon online.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: hrajte šach s priateľmi a kontaktmi.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Prijatie sa nepodarilo odoslať</translation>

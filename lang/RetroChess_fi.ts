@@ -2290,6 +2290,11 @@ Tulos: %3
         <translation>&lt;br/&gt;RetroChess-lisäosa tuo RetroShareen verkkoshakin ja backgammonin.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: pelaa shakkia ystäviesi ja yhteystietojesi kanssa.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Hyväksyntää ei voitu lähettää</translation>

@@ -2290,6 +2290,11 @@ Uitslag: %3
         <translation>&lt;br/&gt;De RetroChess-plugin voegt online schaken en backgammon toe aan RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: speel schaak met je vrienden en contacten.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Acceptatie kon niet worden verstuurd</translation>

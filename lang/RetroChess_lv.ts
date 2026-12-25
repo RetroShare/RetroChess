@@ -2294,6 +2294,11 @@ Rezultāts: %3
         <translation>&lt;br/&gt;RetroChess spraudnis pievieno RetroShare tiešsaistes šahu un bekgemonu.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: spēlē šahu ar draugiem un kontaktpersonām.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Neizdevās nosūtīt piekrišanu</translation>

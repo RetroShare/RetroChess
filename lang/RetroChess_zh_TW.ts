@@ -2286,6 +2286,11 @@ Result: %3
         <translation>&lt;br/&gt;RetroChess 外掛程式為 RetroShare 加入線上西洋棋與雙陸棋。&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess：與您的好友和聯絡人下西洋棋。</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>無法傳送接受訊息</translation>

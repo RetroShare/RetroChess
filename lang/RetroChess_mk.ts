@@ -2294,6 +2294,11 @@ Result: %3
         <translation>&lt;br/&gt;Приклучокот RetroChess додава шах и табла на мрежа во RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: играјте шах со вашите пријатели и контакти.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Прифаќањето не може да се прати</translation>

@@ -2294,6 +2294,11 @@ Result: %3
         <translation>&lt;br/&gt;Додатак RetroChess додаје шах и бекгемон на мрежи у RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: играј шах са пријатељима и контактима.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Није могуће послати прихватање</translation>

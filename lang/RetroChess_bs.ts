@@ -2294,6 +2294,11 @@ Rezultat: %3
         <translation>&lt;br/&gt;Dodatak RetroChess dodaje mrežni šah i backgammon u RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: igraj šah s prijateljima i kontaktima.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Nije moguće poslati prihvaćanje</translation>

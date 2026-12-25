@@ -2290,6 +2290,11 @@ Resultat: %3
         <translation>&lt;br/&gt;De RetroChess-Plugin setzt Online-Schach a Backgammon bei RetroShare derbäi.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: Spill Schach mat denge Frënn a Kontakter.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>D’Zousoe konnt net geschéckt ginn</translation>

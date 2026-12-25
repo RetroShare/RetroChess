@@ -2290,6 +2290,11 @@ Resultado: %3
         <translation>&lt;br/&gt;El plugin RetroChess añade ajedrez y backgammon en línea a RetroShare.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: juega al ajedrez con tus amigos y contactos.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>No se pudo enviar la aceptación</translation>

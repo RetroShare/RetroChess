@@ -2294,6 +2294,11 @@ Result: %3
         <translation>&lt;br/&gt;Плагін RetroChess додає до RetroShare шахи та бекгамон для гри в мережі.&lt;UL&gt;</translation>
     </message>
     <message>
+        <location line="+87"/>
+        <source>RetroChess, play Chess with your Friends &amp; Contacts.</source>
+        <translation>RetroChess: грайте в шахи з друзями та контактами.</translation>
+    </message>
+    <message>
         <location filename="../4connect/FourConnect.cpp" line="+99"/>
         <source>Could not send acceptance</source>
         <translation>Не вдалося надіслати згоду</translation>

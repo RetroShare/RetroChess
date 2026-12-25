@@ -248,7 +248,7 @@ MainPage *RetroChessPlugin::qt_page() const
 
 std::string RetroChessPlugin::getShortPluginDescription() const
 {
-	return "RetroChess, play Chess with your Friends & Contacts.";
+	return QObject::tr("RetroChess, play Chess with your Friends & Contacts.").toUtf8().constData();
 }
 
 std::string RetroChessPlugin::getPluginName() const
