@@ -53,6 +53,8 @@ fixture = (root / 'tests/tunnel-lifecycle.cpp').read_text()
 fixture = fixture.replace('// CONTACT_STRUCT', extract(header, 'struct ChessContact') + ';')
 fixture = fixture.replace('// PRODUCTION_METHODS', '\n\n'.join([
     constants(source),
+    extract(source, 'void p3RetroChess::retireProbe('),
+    extract(source, 'void p3RetroChess::recoverLostGxsTunnels()'),
     extract(source, 'bool p3RetroChess::closeGxsTunnel('),
     extract(source, 'bool p3RetroChess::closeGxsTunnelNow('),
     extract(source, 'void p3RetroChess::processDeferredCloses()'),

@@ -230,6 +230,8 @@ public:
 	void queueUnsentAction(const QString &action);
 	void flushUnsentActions();
 	QStringList m_unsentActions;
+	// Our last move, sent once more after an outage (see checkOpponentConnection()).
+	QString m_lastMoveAction;
 	QTimer *m_resendTimer = nullptr;
 	int m_resendAttempts = 0;
 	void sendMoveAction(int fromTile, int toTile, char promotion);

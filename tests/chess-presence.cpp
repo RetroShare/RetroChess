@@ -11,6 +11,7 @@
 #include <iostream>
 #include <list>
 #include <map>
+#include <mutex>
 #include <set>
 #include <vector>
 
@@ -59,7 +60,11 @@ struct Notify {
     void notifyAvailablePeersChanged() { ++changes; }
 };
 struct RsGxsTunnelService {
-    struct GxsTunnelInfo { Id source_gxs_id = 1, destination_gxs_id = 2; };
+    enum class GxsTunnelStatus : uint32_t { UNKNOWN = 0, TUNNEL_DN = 1, CAN_TALK = 2 };
+    struct GxsTunnelInfo {
+        Id source_gxs_id = 1, destination_gxs_id = 2;
+        GxsTunnelStatus tunnel_status = GxsTunnelStatus::CAN_TALK;
+    };
     std::vector<std::pair<Id, QVariantMap>> sends;
     std::vector<Id> closes;
     bool getTunnelInfo(Id, GxsTunnelInfo &info) { info.source_gxs_id = 1; return true; }
@@ -93,6 +98,9 @@ struct p3RetroChess {
     std::set<Id> mInvitesToGxs, mInvitesFromGxs;
     std::map<Id, QString> mGameIdByPeer, mPendingWatchRequests, mOwnFlair, mPeerFlair;
     int mRetroChessMtx = 0;
+    std::recursive_mutex mTunnelCallbackMtx;
+    bool mShutDown = false;
+    std::map<Id, time_t> mDeferredCloses;
     bool mChessBusy = false, mLobbySeekActive = false;
     QString mOtherGame, mOtherOpponentId, mOtherGameId, mOtherGameDescription;
     ChessTimeControl mLobbySeek;
@@ -126,7 +134,8 @@ struct p3RetroChess {
     bool loadList(std::list<RsItem *> &);
     bool addChessContact(const Id &);
     void removeChessContact(const Id &);
-    bool acceptDataFromPeer(const Id &, bool);
+    static void retireProbe(ChessContact &contact, time_t now);
+    bool acceptDataFromPeer(const Id &);
     void receiveData(const Id &, unsigned char *, uint32_t);
     void handleRawData(const Id &, const Id &, const RsGxsTunnelService::GxsTunnelInfo &, const uint8_t *, uint32_t) { ++delivered; }
 };
@@ -279,7 +288,7 @@ int main()
     assert(empty.mChessIdentitiesConfigured && empty.mChessIdentities.empty());
 
     p3RetroChess visitor;
-    assert(visitor.acceptDataFromPeer(2, false));
+    assert(visitor.acceptDataFromPeer(2));
     visitor.receiveData(102, static_cast<unsigned char *>(std::malloc(1)), 1);
     assert(visitor.delivered == 1 && freedPackets == 1);
     assert(visitor.mTunnelToGxsIdMap.count(102));
@@ -287,12 +296,12 @@ int main()
 
     p3RetroChess disabled;
     disabled.enabled = false;
-    assert(disabled.acceptDataFromPeer(2, false)); // always true: GxsTunnel would leak the buffer
+    assert(disabled.acceptDataFromPeer(2)); // always true: filtered in receiveData()
     disabled.receiveData(102, static_cast<unsigned char *>(std::malloc(1)), 1);
     assert(disabled.delivered == 0 && freedPackets == 2);
     assert(!disabled.mTunnelToGxsIdMap.count(102));
     disabled.mGameSessions["2"] = {};
-    assert(disabled.acceptDataFromPeer(2, false));
+    assert(disabled.acceptDataFromPeer(2));
     disabled.receiveData(102, static_cast<unsigned char *>(std::malloc(1)), 1);
     assert(disabled.delivered == 1 && freedPackets == 3); // Existing game may finish.
     std::cout << "Chess presence regression checks passed\n";

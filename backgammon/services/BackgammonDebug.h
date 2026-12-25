@@ -183,6 +183,7 @@ inline const char *statusName(uint32_t status)
     case 1: return "TUNNEL_DN";
     case 2: return "CAN_TALK";
     case 3: return "REMOTELY_CLOSED";
+    case 4: return "SERVICE_REJECTED";
     default: return "?";
     }
 }

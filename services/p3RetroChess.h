@@ -161,6 +161,7 @@ public:
 	void handleGxsTick(); // Called periodically by the core
 	void closePendingGxsTunnels();
 	void closeQueuedGxsTunnels();   // closes tunnels queued by notifyTunnelStatus()
+	void recoverLostGxsTunnels();   // drops tunnels GxsTunnel forgot, reopens those still needed
 	void sweepOrphanGxsTunnels();   // closes tunnels we opened but no longer track
 	void dumpTunnelState();         // periodic state dump when tunnel debug is on
 	void retryPendingDistantChatInvites(); // Retry invites queued before the tunnel was ready
@@ -181,7 +182,7 @@ public:
 	virtual void notifyTunnelStatus(const RsGxsTunnelId& tunnel_id, RsGxsTunnelService::GxsTunnelStatus tunnel_status) override;
 	virtual void receiveData(const RsGxsTunnelId& id, unsigned char *data, uint32_t data_size) override;
 	virtual void connectToGxsTunnelService(RsGxsTunnelService *tunnel_service) override;
-	virtual bool acceptDataFromPeer(const RsGxsId& gxs_id, bool am_I_client_side) override;
+	virtual bool acceptDataFromPeer(const RsGxsId& gxs_id) override;
 
 	// Called when the plugin is stopped, before the GUI objects mNotify points
 	// to are deleted. GxsTunnel has no way to unregister a client, so it keeps

@@ -148,6 +148,7 @@ int	p3RetroChess::tick()
 	if (now == mLastMaintenanceTick) return 0;
 	mLastMaintenanceTick = now;
 
+	recoverLostGxsTunnels();
 	handleGxsTick();
 	closePendingGxsTunnels();
 	closeQueuedGxsTunnels();
@@ -2439,8 +2440,9 @@ void p3RetroChess::notifyTunnelStatus(const RsGxsTunnelId& tunnel_id, RsGxsTunne
 
     CHESS_TLOG("STATUS tunnel=" << tunnel_id << " -> " << statusName(tunnel_status));
 
-    // React to tunnel being closed or going down
+    // React to tunnel being closed, refused or going down
     if (tunnel_status != RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED &&
+        tunnel_status != RsGxsTunnelService::GxsTunnelStatus::SERVICE_REJECTED &&
         tunnel_status != RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN)
         return;
 
@@ -2452,7 +2454,9 @@ void p3RetroChess::notifyTunnelStatus(const RsGxsTunnelId& tunnel_id, RsGxsTunne
     // So every tunnel we stop using is either closed or kept under watch.
     // The close itself happens from tick() (closeQueuedGxsTunnels), not from
     // inside this GxsTunnel callback.
-    const bool remoteClose = tunnel_status == RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED;
+    // A peer that refuses our data is handled like one that closed the tunnel.
+    const bool remoteClose = tunnel_status == RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED
+            || tunnel_status == RsGxsTunnelService::GxsTunnelStatus::SERVICE_REJECTED;
     RsGxsId gxs_id;          // peer whose active tunnel went away
     RsGxsId pendingPeer;     // peer whose pending tunnel was remotely closed
     const char *action = "nothing to do";
@@ -2607,8 +2611,10 @@ void p3RetroChess::connectToGxsTunnelService(RsGxsTunnelService *tunnel_service)
     }
 }
 
-bool p3RetroChess::acceptDataFromPeer(const RsGxsId& /*gxs_id*/, bool /*am_I_client_side*/)
+bool p3RetroChess::acceptDataFromPeer(const RsGxsId& /*gxs_id*/)
 {
+    // requestSecuredTunnel() calls this while holding the GxsTunnel mutex:
+    // never call GxsTunnel, or take one of our own mutexes, from here.
     // Always accept: older GxsTunnel versions hand the buffer over to the
     // client even when this returns false and then never free it. The identity checks (and
     // the sender bookkeeping) are done once per packet in receiveData(), which
@@ -2673,10 +2679,10 @@ bool p3RetroChess::openGxsTunnel(const RsGxsId &to, const RsGxsId &from, RsGxsTu
                                  bool reuseDownTunnel)
 {
     if (!mGxsTunnels) return false;
-    // Look up an existing tunnel for explicit reuse logging and to apply our
-    // policy for a route that stayed down. GxsTunnel already deduplicates
-    // requests for the same identity pair and returns the same tunnel id;
-    // this lookup does not prevent a second turtle tunnel or key exchange.
+    // Look up an existing tunnel to apply our policy for a route that stayed
+    // down, and to skip the request when we already are a client of it:
+    // GxsTunnel then digs by itself, and asking again would only restart the
+    // delay before it forces a new route.
     // Called without mRetroChessMtx held (GxsTunnel takes its own lock).
     std::vector<RsGxsTunnelService::GxsTunnelInfo> infos;
     mGxsTunnels->getTunnelsInfo(infos);
@@ -2694,10 +2700,18 @@ bool p3RetroChess::openGxsTunnel(const RsGxsId &to, const RsGxsId &from, RsGxsTu
             closeGxsTunnelNow(info.tunnel_id, "route did not come back, requesting a fresh tunnel");
             break;
         }
+        // A tunnel opened by the peer or by another service (distant chat)
+        // still has to be requested. Otherwise GxsTunnel does not count chess
+        // as a user: it drops the tunnel once the others are done with it, and
+        // does not tell us. Only getTunnelInfo() fills in the service sets.
+        RsGxsTunnelService::GxsTunnelInfo details;
+        if (!mGxsTunnels->getTunnelInfo(info.tunnel_id, details)
+                || !details.client_side_services.count(RETRO_CHESS_GXS_TUNNEL_SERVICE_ID))
+            break;
         tunnel = info.tunnel_id;
         CHESS_TLOG("REUSE tunnel=" << tunnel << " to=" << to << " from=" << from
                    << " status=" << statusName(info.tunnel_status)
-                   << " (already known to GxsTunnel, no new request) reason: " << reason);
+                   << " (already requested by RetroChess, no new request) reason: " << reason);
         return true;
     }
     uint32_t error_code = 0;
@@ -2833,6 +2847,69 @@ void p3RetroChess::closeQueuedGxsTunnels()
         mTunnelsToClose.clear();
     }
     for (const auto &tunnel : close) closeGxsTunnel(tunnel, "went down / remotely closed (queued)");
+}
+
+void p3RetroChess::recoverLostGxsTunnels()
+{
+    // GxsTunnel forgets a tunnel that only the peer had requested after 20 s
+    // without traffic, together with its unacknowledged packets. That happens
+    // before the tunnel would be reported as TUNNEL_DN, so nobody tells us and
+    // we would believe to be connected forever.
+    if (!mGxsTunnels) return;
+    std::vector<std::pair<RsGxsId, RsGxsTunnelId> > tracked;
+    {
+        RsStackMutex stack(mRetroChessMtx);
+        tracked.assign(mActiveTunnels.begin(), mActiveTunnels.end());
+        tracked.insert(tracked.end(), mPendingTunnels.begin(), mPendingTunnels.end());
+    }
+    std::vector<RsGxsId> closed, reopen;
+    bool changed = false;
+    for (const auto &entry : tracked) {
+        const RsGxsId &peer = entry.first;
+        const RsGxsTunnelId &tunnel = entry.second;
+        RsGxsTunnelService::GxsTunnelInfo info;
+        if (mGxsTunnels->getTunnelInfo(tunnel, info)) continue;
+
+        RsStackMutex stack(mRetroChessMtx);
+        auto active = mActiveTunnels.find(peer);
+        auto pending = mPendingTunnels.find(peer);
+        const bool wasActive = active != mActiveTunnels.end() && active->second == tunnel;
+        const bool wasPending = pending != mPendingTunnels.end() && pending->second == tunnel;
+        if (!wasActive && !wasPending) continue; // changed meanwhile
+        if (wasActive) {
+            mActiveTunnels.erase(active);
+            closed.push_back(peer);
+        }
+        if (wasPending) mPendingTunnels.erase(pending);
+        mPendingTunnelSince.erase(peer);
+        mTunnelToGxsIdMap.erase(tunnel);
+        mOpenedTunnels.erase(tunnel);
+        changed = true;
+
+        // Our side can open it again, whoever opened it before.
+        const bool leaving = mPendingGxsCloses.erase(peer) != 0;
+        const bool needed = !leaving && (mGameSessions.count(peer.toStdString())
+                || mInvitesToGxs.count(peer) || mInvitesFromGxs.count(peer)
+                || mPendingGxsInvites.count(peer) || mPendingWatchRequests.count(peer));
+        if (needed) reopen.push_back(peer);
+
+        auto contact = mChessContacts.find(peer);
+        if (contact != mChessContacts.end()) {
+            const time_t now = time(nullptr);
+            contact->second.status = "offline";
+            contact->second.seeking = false;
+            contact->second.seekTimeControl = ChessTimeControl{};
+            contact->second.deadline = 0;
+            retireProbe(contact->second, now);
+            contact->second.yieldUntil = 0;
+            contact->second.nextProbe = now + chessPresenceRetryDelay(0);
+        }
+        CHESS_TLOG("LOST tunnel=" << tunnel << " peer=" << peer << ": GxsTunnel dropped it"
+                   << (needed ? ", opening it again" : ""));
+    }
+    for (const RsGxsId &peer : closed) mNotify->notifyGxsTunnelClosed(peer);
+    for (const RsGxsId &peer : reopen) requestGxsTunnel(peer);
+    if (changed) mNotify->notifyAvailablePeersChanged();
 }
 
 void p3RetroChess::sweepOrphanGxsTunnels()
