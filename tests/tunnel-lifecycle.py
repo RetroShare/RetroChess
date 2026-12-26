@@ -55,6 +55,8 @@ fixture = fixture.replace('// PRODUCTION_METHODS', '\n\n'.join([
     constants(source),
     extract(source, 'void p3RetroChess::retireProbe('),
     extract(source, 'void p3RetroChess::recoverLostGxsTunnels()'),
+    extract(source, 'void p3RetroChess::sendGxsInvite('),
+    extract(source, 'void p3RetroChess::setChessIdentities('),
     extract(source, 'bool p3RetroChess::closeGxsTunnel('),
     extract(source, 'bool p3RetroChess::closeGxsTunnelNow('),
     extract(source, 'void p3RetroChess::processDeferredCloses()'),

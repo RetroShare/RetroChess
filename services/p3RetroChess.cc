@@ -60,6 +60,8 @@ static const time_t kPresenceDormantRetrySec = 3600;
 // the lower GXS id dials. The other one waits this long for the incoming
 // tunnel before dialing itself (for contacts that do not list us).
 static const time_t kPresenceYieldSec = 75;
+// Shorter wait for the first tunnel to a contact after the start.
+static const time_t kPresenceStartYieldSec = 15;
 // Slow routes: a probe reply may take longer than the 45 s reply timeout.
 // If the contact sent us any packet during the last kPresenceRecentDataSec,
 // the timeout is extended once by kPresenceGraceSec instead of marking the
@@ -751,6 +753,7 @@ void p3RetroChess::setChessIdentities(const std::list<RsGxsId> &ids, const RsGxs
     std::vector<RsGxsTunnelId> close;
     {
         RsStackMutex stack(mRetroChessMtx);
+        const RsGxsId oldPreferred = mPreferredChessIdentity;
         mChessIdentities = valid;
         mChessIdentitiesConfigured = true;
         mPreferredChessIdentity = valid.count(preferred) ? preferred : (valid.empty() ? RsGxsId() : *valid.begin());
@@ -759,6 +762,9 @@ void p3RetroChess::setChessIdentities(const std::list<RsGxsId> &ids, const RsGxs
             entry.second.deadline = 0;
             entry.second.failures = 0;
             entry.second.yieldUntil = 0;
+            auto own = mOwnGxsIdByPeer.find(entry.first);
+            const RsGxsId oldId = own != mOwnGxsIdByPeer.end() ? own->second : oldPreferred;
+            entry.second.dialNow = oldId != mPreferredChessIdentity;
             entry.second.nonce.clear();
             entry.second.graceUsed = false;
             entry.second.routeWaitUsed = false;
@@ -947,17 +953,22 @@ void p3RetroChess::tickChessPresence()
             }
             const bool needsTunnel = !mActiveTunnels.count(id) && !mPendingTunnels.count(id);
             bool yielding = false;
-            if (!needsTunnel) contact.yieldUntil = 0;
+            if (!needsTunnel) {
+                contact.yieldUntil = 0;
+                contact.firstDial = false;
+                contact.dialNow = false;
+            }
             if (enabled && !contact.deadline && now >= contact.nextProbe && needsTunnel) {
                 // Both sides dialing each other produce the same (symmetric)
                 // GXS tunnel id, and the second handshake overwrites the first
                 // inside GxsTunnel, making the tunnel flap. Let the lower id dial.
                 auto own = mOwnGxsIdByPeer.find(id);
                 const RsGxsId ownId = own != mOwnGxsIdByPeer.end() ? own->second : preferred;
-                if (id < ownId) {
+                if (id < ownId && !contact.dialNow) {
                     if (!contact.yieldUntil) {
-                        contact.yieldUntil = now + kPresenceYieldSec;
-                        CHESS_TLOG("PRESENCE yield peer=" << id << ": waiting " << kPresenceYieldSec
+                        const time_t wait = contact.firstDial ? kPresenceStartYieldSec : kPresenceYieldSec;
+                        contact.yieldUntil = now + wait;
+                        CHESS_TLOG("PRESENCE yield peer=" << id << ": waiting " << wait
                                    << "s for the peer to open the tunnel");
                     }
                     yielding = now < contact.yieldUntil;
@@ -966,6 +977,8 @@ void p3RetroChess::tickChessPresence()
             if (enabled && !yielding && !contact.deadline && now >= contact.nextProbe
                     && (mActiveTunnels.count(id) || inFlight < 4)) {
                 contact.yieldUntil = 0;
+                contact.firstDial = false;
+                contact.dialNow = false;
                 // GXS discovery and its key exchange need their own connection budget.
                 contact.deadline = now + 120;
                 retireProbe(contact, now);
@@ -1245,7 +1258,15 @@ void p3RetroChess::sendGxsInvite(const RsGxsId &to_gxs_id)
         RsStackMutex stack(mRetroChessMtx);
         if (mPendingTunnels.count(to_gxs_id) > 0 || mActiveTunnels.count(to_gxs_id) > 0) return;
     }
-    const RsGxsId from_gxs_id = selectChessIdentity(to_gxs_id);
+    RsGxsId from_gxs_id;
+    {
+        // A running game keeps the identity it was started with, even if that
+        // one is no longer enabled for new games.
+        RsStackMutex stack(mRetroChessMtx);
+        auto game = mGameSessions.find(to_gxs_id.toStdString());
+        if (game != mGameSessions.end()) from_gxs_id = RsGxsId(game->second.localIdentityId.toStdString());
+    }
+    if (from_gxs_id.isNull() || !rsIdentity->isOwnId(from_gxs_id)) from_gxs_id = selectChessIdentity(to_gxs_id);
     if (from_gxs_id.isNull()) return;
 
     RsGxsTunnelId tunnel_id;
@@ -1897,6 +1918,8 @@ void p3RetroChess::handleGxsTick()
                     mPendingWatchRequests.erase(it->first);
                     mInvitesToGxs.erase(it->first);
                     mPendingTunnelSince.erase(it->first);
+                    // A running game reconnects with the same identity.
+                    if (!mGameSessions.count(it->first.toStdString())) mOwnGxsIdByPeer.erase(it->first);
                     mPendingTunnels.erase(pit);
                     expired.push_back(it->second);
                     pendingChanged = true;
@@ -2546,9 +2569,12 @@ void p3RetroChess::notifyTunnelStatus(const RsGxsTunnelId& tunnel_id, RsGxsTunne
             mInvitesToGxs.erase(gxs_id);
             mPendingGxsInvites.erase(gxs_id);
             mPendingGxsCloses.erase(gxs_id);
-            // Re-populated on the next invite; without this the map grew
-            // for the whole session.
-            mOwnGxsIdByPeer.erase(gxs_id);
+            // A tunnel that only lost its route comes back with the same
+            // identity: keep it, so that a reconnect does not switch to the
+            // preferred one. It is erased when the wait ends without a game.
+            // Otherwise it is set again on the next invite; without erasing it
+            // the map grew for the whole session.
+            if (mPendingTunnels.count(gxs_id) == 0) mOwnGxsIdByPeer.erase(gxs_id);
         }
     }
     CHESS_TLOG("STATUS tunnel=" << tunnel_id << " peer="
@@ -2892,6 +2918,7 @@ void p3RetroChess::recoverLostGxsTunnels()
                 || mInvitesToGxs.count(peer) || mInvitesFromGxs.count(peer)
                 || mPendingGxsInvites.count(peer) || mPendingWatchRequests.count(peer));
         if (needed) reopen.push_back(peer);
+        else mOwnGxsIdByPeer.erase(peer);
 
         auto contact = mChessContacts.find(peer);
         if (contact != mChessContacts.end()) {

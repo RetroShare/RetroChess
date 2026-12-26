@@ -237,6 +237,11 @@ private:
 		// Tie-break (see tickChessPresence): the side with the higher identity
 		// waits until this time for the other side to open the tunnel first.
 		time_t yieldUntil = 0;
+		// No tunnel was opened yet in this session: wait only briefly.
+		bool firstDial = true;
+		// Our identity for this contact changed. It cannot know that, so do
+		// not wait for it to open the tunnel.
+		bool dialNow = false;
 		QString status = "unknown";
 		QString nonce;
 		RsGxsTunnelId probeTunnel;

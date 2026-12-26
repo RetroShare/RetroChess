@@ -51,7 +51,7 @@ struct RsIdentityDetails { std::string mNickname; };
 struct Identity {
     Id own = 5;
     void getOwnIds(std::list<Id> &ids) { ids = {own}; }
-    bool isOwnId(Id id) { return id == own; }
+    bool isOwnId(Id id) { return id == own || id == Id(6); } // 6: a second own identity
     bool getIdDetails(Id, RsIdentityDetails &) { return false; }
 };
 static Identity identity;
@@ -80,6 +80,7 @@ struct RsGxsTunnelService {
     std::map<Id, uint32_t> unacked;   // tunnel -> packets not acknowledged yet
     GxsTunnelStatus newTunnelStatus = GxsTunnelStatus::CAN_TALK;
     unsigned int requests = 0;
+    Id lastFrom;                      // our identity in the last request
     std::vector<std::pair<Id, QVariantMap>> sends;
     std::vector<Id> closes;
     bool getTunnelInfo(Id tunnel, GxsTunnelInfo &info) {
@@ -92,8 +93,9 @@ struct RsGxsTunnelService {
         info.client_side_services = clients[tunnel];
         return true;
     }
-    bool requestSecuredTunnel(Id to, Id, Id &tunnel, int service, uint32_t &) {
+    bool requestSecuredTunnel(Id to, Id from, Id &tunnel, int service, uint32_t &) {
         ++requests;
+        lastFrom = from;
         tunnel = Id(1000 + to.value);
         if (!tunnels.count(tunnel)) tunnels[tunnel] = newTunnelStatus;
         clients[tunnel].insert(service);
@@ -146,19 +148,27 @@ struct p3RetroChess {
     Notify *mNotify = &notify;
     void IndicateConfigChanged() {}
     void addOwnFlairLocked(QVariantMap &, const Id &) const {}
-    Id preferredChessIdentity() { return Id(5); }
+    std::set<Id> mChessIdentities;
+    bool mChessIdentitiesConfigured = false;
+    Id mPreferredChessIdentity = 5;
+    void setChessIdentities(const std::list<Id> &, const Id &);
+    Id preferredChessIdentity() { return mPreferredChessIdentity; }
     std::list<Id> chessIdentitiesFrom(std::list<Id> own) { return own; }
-    Id preferredChessIdentityFrom(const std::list<Id> &ids) { return ids.empty() ? Id() : ids.front(); }
+    Id preferredChessIdentityFrom(const std::list<Id> &ids) { return ids.empty() ? Id() : mPreferredChessIdentity; }
     bool chessIdentityEnabled(Id id) { return id == Id(5); }
     bool openGxsTunnel(const Id &to, const Id &from, Id &tunnel, const char *reason, bool reuseDownTunnel = true);
     static void retireProbe(ChessContact &contact, time_t now);
     void recoverLostGxsTunnels();
+    Id selectChessIdentity(const Id &) { return mPreferredChessIdentity; }
+    void sendGxsInvite(const Id &);
     // Same bookkeeping as the production sendGxsInvite().
     void requestGxsTunnel(const Id &id) {
         Id tunnel;
         if (mPendingTunnels.count(id) || mActiveTunnels.count(id)) return;
-        if (openGxsTunnel(id, Id(5), tunnel, "test")) {
+        const Id from = selectChessIdentity(id);
+        if (openGxsTunnel(id, from, tunnel, "test")) {
             mPendingTunnels[id] = tunnel;
+            mOwnGxsIdByPeer[id] = from;
             mOpenedTunnels.insert(tunnel);
         }
     }
@@ -279,7 +289,7 @@ int main()
         chess.mChessContacts[7];            // higher than us: we dial
         chess.tick();
         assert(chess.mPendingTunnels.count(7) && !chess.mPendingTunnels.count(3));
-        assert(chess.mChessContacts.at(3).yieldUntil == clockNow + kPresenceYieldSec);
+        assert(chess.mChessContacts.at(3).yieldUntil == clockNow + kPresenceStartYieldSec);
         // Peer 3 dials us: its probe is answered and its tunnel adopted.
         chess.transport.tunnels[1003] = S::GxsTunnelStatus::CAN_TALK;
         QVariantMap request;
@@ -300,9 +310,16 @@ int main()
         lonely.mChessContacts[3];
         lonely.tick();
         assert(lonely.transport.requests == 0);
-        clockNow += kPresenceYieldSec;
+        clockNow += kPresenceStartYieldSec;
         lonely.tick();
         assert(lonely.transport.requests == 1 && lonely.mPendingTunnels.count(3));
+
+        // Only the first wait after the start is short.
+        lonely.mPendingTunnels.clear();
+        lonely.mChessContacts.at(3).deadline = 0;
+        lonely.mChessContacts.at(3).nextProbe = 0;
+        lonely.tickChessPresence();
+        assert(lonely.mChessContacts.at(3).yieldUntil == clockNow + kPresenceYieldSec);
     }
 
     // 8. Friend with RetroChess disabled: the tunnel connects (GxsTunnel is in
@@ -410,6 +427,68 @@ int main()
         chess.notifyTunnelStatus(1007, S::GxsTunnelStatus::SERVICE_REJECTED);
         assert(chess.mActiveTunnels.empty() && chess.mTunnelsToClose.count(1007));
         assert(chess.mChessContacts.at(7).failures == 1);
+    }
+
+    // 13. The identity used with a peer survives a lost route. It is forgotten
+    //     when the peer closes the tunnel, or when the route stays lost without
+    //     a game.
+    {
+        p3RetroChess lost;
+        lost.mActiveTunnels[7] = 1007;
+        lost.mOwnGxsIdByPeer[7] = 6;
+        lost.transport.tunnels[1007] = S::GxsTunnelStatus::TUNNEL_DN;
+        lost.notifyTunnelStatus(1007, S::GxsTunnelStatus::TUNNEL_DN);
+        assert(lost.mOwnGxsIdByPeer.count(7) && lost.mOwnGxsIdByPeer.at(7) == Id(6));
+        lost.tick();
+        clockNow += 121;
+        lost.tick();
+        assert(!lost.mPendingTunnels.count(7) && !lost.mOwnGxsIdByPeer.count(7));
+
+        p3RetroChess closed;
+        closed.mActiveTunnels[7] = 1007;
+        closed.mOwnGxsIdByPeer[7] = 6;
+        closed.notifyTunnelStatus(1007, S::GxsTunnelStatus::REMOTELY_CLOSED);
+        assert(!closed.mOwnGxsIdByPeer.count(7));
+
+        // A game reopens its tunnel with the identity it was started with.
+        p3RetroChess game;
+        game.mGameSessions["7"] = {};
+        game.mGameSessions["7"].localIdentityId = "6";
+        game.mActiveTunnels[7] = 1007;
+        game.mOwnGxsIdByPeer[7] = 6;
+        game.transport.tunnels[1007] = S::GxsTunnelStatus::TUNNEL_DN;
+        game.notifyTunnelStatus(1007, S::GxsTunnelStatus::TUNNEL_DN);
+        game.tick();
+        clockNow += 121;
+        game.tick();
+        assert(!game.mPendingTunnels.count(7) && game.mOwnGxsIdByPeer.count(7));
+        game.sendGxsInvite(7);
+        assert(game.mPendingTunnels.count(7) && game.transport.lastFrom == Id(6));
+        assert(game.mOwnGxsIdByPeer.at(7) == Id(6));
+    }
+
+    // 14. After an identity change a contact with a lower id is dialed at once,
+    //     with the new identity: it cannot know that we changed.
+    {
+        p3RetroChess chess;
+        chess.mChessContacts[3];
+        chess.mChessContacts[3].firstDial = false;
+        chess.mActiveTunnels[3] = 1003;
+        chess.mOwnGxsIdByPeer[3] = 5;
+        chess.transport.tunnels[1003] = S::GxsTunnelStatus::CAN_TALK;
+        chess.setChessIdentities({Id(6)}, Id(6));
+        assert(chess.transport.closes.size() == 1 && !chess.mActiveTunnels.count(3));
+        chess.tick();
+        assert(chess.mPendingTunnels.count(3) && chess.transport.lastFrom == Id(6));
+        assert(!chess.mChessContacts.at(3).dialNow);
+
+        // Same identity for this contact as before: the normal wait applies.
+        p3RetroChess same;
+        same.mChessContacts[3].firstDial = false;
+        same.setChessIdentities({Id(5), Id(6)}, Id(5));
+        same.tick();
+        assert(!same.mPendingTunnels.count(3));
+        assert(same.mChessContacts.at(3).yieldUntil == clockNow + kPresenceYieldSec);
     }
 
     std::cout << "Tunnel lifecycle regression checks passed\n";
