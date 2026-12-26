@@ -55,6 +55,7 @@
 // there; the window shows that state live in its Tunnels and Contacts tabs.
 // The last kMaxEvents lines are kept.
 
+#include <type_traits>
 #include <atomic>
 #include <cstdint>
 #include <cstdio>
@@ -319,8 +320,17 @@ inline const char *statusName(uint32_t status)
 	case 1: return "TUNNEL_DN";
 	case 2: return "CAN_TALK";
 	case 3: return "REMOTELY_CLOSED";
+	case 4: return "SERVICE_REJECTED";
 	default: return "?";
 	}
+}
+
+// Overload for libretroshare's scoped enum (RsGxsTunnelService::GxsTunnelStatus,
+// libretroshare PR #435), which no longer converts to uint32_t implicitly.
+template<typename E, typename = typename std::enable_if<std::is_enum<E>::value>::type>
+inline const char *statusName(E status)
+{
+	return statusName(static_cast<uint32_t>(status));
 }
 
 // Short description of a tunnel payload: JSON "type" field, or "raw".

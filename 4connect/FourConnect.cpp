@@ -55,6 +55,8 @@ namespace {
 constexpr uint32_t serviceId = 0x34434e54; // "4CNT"
 // How long a match survives a dropped tunnel before it is abandoned.
 constexpr int linkGraceMs = 90000;
+// How often a match checks that its tunnel still exists.
+constexpr int tunnelCheckMs = 3000;
 // Invitations waiting for an answer at the same time, as in Backgammon.
 // More are ignored and expire on the inviter's side.
 constexpr int maxPendingInvitations = 10;
@@ -258,7 +260,7 @@ struct Match : QDialog
     // lupdate uses as well. Otherwise the texts would be looked up as QDialog.
     Q_DECLARE_TR_FUNCTIONS(FourConnect)
 public:
-    Match(const RsGxsId &peer, const RsGxsId &local, int color) : me(color)
+    Match(const RsGxsId &peer, const RsGxsId &local, int color) : peerId(peer), localId(local), me(color)
     {
         setAttribute(Qt::WA_DeleteOnClose);
         setWindowTitle(tr("Connect Four"));
@@ -468,10 +470,13 @@ public:
     }
     PlayerStrip *self, *opponent;
     FourBoard board;
+    const RsGxsId peerId, localId;
     int me;
     Phase phase = Connecting;
     bool linkDown = false; // tunnel reported down, waiting for it to come back
     int linkEpoch = 0;     // invalidates older connection-lost timers
+    // Our last move, sent again when the tunnel is back: it may have been lost.
+    int lastPly = -1, lastColumn = 0;
     std::function<void()> onResign, onRematch;
     QByteArray token;
     QLabel status;
@@ -507,9 +512,9 @@ public:
     {
         if (s && s != net && s->registerClientService(serviceId,this)) net = s;
     }
-    // Packets are filtered in receiveData(): the core does not free a buffer
-    // refused here, so refusing would leak it.
-    bool acceptDataFromPeer(const RsGxsId&,const RsGxsTunnelId&,bool) override { return true; }
+    // Packets are filtered in receiveData(). requestSecuredTunnel() calls this
+    // with the GxsTunnel mutex held: do not call GxsTunnel from here.
+    bool acceptDataFromPeer(const RsGxsId&) override { return true; }
     // Same rules as chess: never our own identity, never a banned identity,
     // and only on one of our identities enabled for chess.
     static bool allowedPeer(const RsGxsTunnelService::GxsTunnelInfo &info)
@@ -597,11 +602,52 @@ public:
                 QObject::connect(row[c],&QPushButton::clicked,m,[=] {
                     if (m->phase != Playing || m->linkDown || m->board.turn() != color
                             || m->board.landing(c) < 0) return;
-                    if (send(id,token,'M',m->board.moves,c)) m->move(c);
-                    else m->finish(QObject::tr("Could not send move"));
+                    const int ply = m->board.moves;
+                    if (!send(id,token,'M',ply,c)) { linkLost(id,m); return; } // tunnel gone: try again when it is back
+                    m->lastPly = ply;
+                    m->lastColumn = c;
+                    m->move(c);
                 });
+        // The core forgets a tunnel only the opponent had requested after 20 s
+        // without traffic, and does not report that. Notice it here.
+        auto *check = new QTimer(m);
+        QObject::connect(check,&QTimer::timeout,m,[=] {
+            RsGxsTunnelService::GxsTunnelInfo info;
+            auto it = games.find(id);
+            if (stopped || it == games.end() || it->second != m || m->phase == Ended || m->linkDown) return;
+            if (!net->getTunnelInfo(id,info)) linkLost(id,m);
+        });
+        check->start(tunnelCheckMs);
         m->show();
         return m;
+    }
+    void linkLost(const RsGxsTunnelId &id,Match *m)
+    {
+        if (stopped || m->phase == Ended || m->linkDown) return;
+        m->linkDown = true;
+        const int epoch = ++m->linkEpoch;
+        m->refresh();
+        QTimer::singleShot(linkGraceMs,m,[m,epoch] {
+            if (m->linkDown && m->linkEpoch == epoch)
+                m->finish(QObject::tr("Connection to opponent lost"));
+        });
+        // The core looks for a new route by itself, but only for the side that
+        // requested the tunnel. Request it too if it was not ours. When it
+        // already is, asking again would only delay the new route.
+        RsGxsTunnelService::GxsTunnelInfo info;
+        if (net->getTunnelInfo(id,info) && info.client_side_services.count(serviceId)) return;
+        RsGxsTunnelId again;
+        uint32_t error = 0;
+        net->requestSecuredTunnel(m->peerId,m->localId,again,serviceId,error);
+    }
+    void linkBack(const RsGxsTunnelId &id,Match *m)
+    {
+        if (!m->linkDown) return;
+        m->linkDown = false;
+        m->refresh();
+        // The opponent ignores a move that is already on the board.
+        if (m->phase == Playing && m->lastPly >= 0 && m->lastPly == m->board.moves-1)
+            send(id,m->token,'M',m->lastPly,m->lastColumn);
     }
     void ready(const RsGxsTunnelId &id,Match *m)
     {
@@ -650,7 +696,7 @@ public:
         m->playSound(QStringLiteral("qrc:/sound/ping.mp3"),
                      RetroChessSettings::invitationSoundEnabled());
     }
-    void notifyTunnelStatus(const RsGxsTunnelId &id,uint32_t state) override
+    void notifyTunnelStatus(const RsGxsTunnelId &id,RsGxsTunnelService::GxsTunnelStatus state) override
     {
         if (stopped) return;
         QTimer::singleShot(0,qApp,[=] {
@@ -658,21 +704,15 @@ public:
             auto it = games.find(id);
             if (it == games.end()) return;
             Match *m = it->second;
-            if (state == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) {
-                if (m->linkDown) { m->linkDown = false; m->refresh(); }
+            if (state == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK) {
+                linkBack(id,m);
                 ready(id,m);
-            } else if (state == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN) {
-                // The core re-digs the tunnel by itself; give it time, then
-                // give up instead of waiting for a move forever.
-                if (m->phase == Ended || m->linkDown) return;
-                m->linkDown = true;
-                const int epoch = ++m->linkEpoch;
-                m->refresh();
-                QTimer::singleShot(linkGraceMs,m,[m,epoch] {
-                    if (m->linkDown && m->linkEpoch == epoch)
-                        m->finish(QObject::tr("Connection to opponent lost"));
-                });
-            } else if (state == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
+            } else if (state == RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN) {
+                // Give it time to come back, then give up instead of waiting
+                // for a move forever.
+                linkLost(id,m);
+            } else if (state == RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED
+                       || state == RsGxsTunnelService::GxsTunnelStatus::SERVICE_REJECTED) {
                 if (m->phase != Ended) m->finish(QObject::tr("Opponent disconnected"));
             }
         });
@@ -708,7 +748,7 @@ public:
                 return;
             }
             // Any packet of this match proves the tunnel works again.
-            if (m->linkDown) { m->linkDown = false; m->refresh(); }
+            linkBack(id,m);
             if (op == 'R' || op == 'X') {
                 if (m->phase == Playing)
                     m->finish(op == 'R' ? QObject::tr("Your opponent resigned.")

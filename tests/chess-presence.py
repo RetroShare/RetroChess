@@ -46,6 +46,7 @@ def constants(text):
 
 fixture = fixture.replace('// PRODUCTION_METHODS', '\n\n'.join([
     constants(source),
+    extract(source, 'void p3RetroChess::retireProbe('),
     extract(source, 'void p3RetroChess::tickChessPresence()'),
     extract(source, 'bool p3RetroChess::handleChessPresence('),
     extract(source, 'bool p3RetroChess::saveList('),

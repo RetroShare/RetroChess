@@ -59,6 +59,8 @@ constexpr int MaxPendingInvitations = 10;
 // How long a match survives a dropped tunnel before it is abandoned.
 constexpr int LinkGraceMs = 180000;
 constexpr int ReconnectRetryMs = 10000;
+// How often a match checks that its tunnel still exists.
+constexpr int TunnelCheckMs = 3000;
 // How long a finished match keeps its tunnel open for a rematch.
 constexpr int IdleTunnelMs = 30000;
 
@@ -209,7 +211,7 @@ QList<BackgammonGameWindow *> BackgammonService::games() const
 /* Tunnel callbacks                                                          */
 /* ------------------------------------------------------------------------ */
 
-void BackgammonService::notifyTunnelStatus(const RsGxsTunnelId &id, uint32_t status)
+void BackgammonService::notifyTunnelStatus(const RsGxsTunnelId &id, RsGxsTunnelService::GxsTunnelStatus status)
 {
     if (m_stopped)
         return;
@@ -236,7 +238,7 @@ void BackgammonService::receiveData(const RsGxsTunnelId &id, unsigned char *data
                               Qt::QueuedConnection);
 }
 
-void BackgammonService::handleStatus(const RsGxsTunnelId &id, uint32_t status)
+void BackgammonService::handleStatus(const RsGxsTunnelId &id, RsGxsTunnelService::GxsTunnelStatus status)
 {
     if (m_stopped)
         return;
@@ -246,7 +248,7 @@ void BackgammonService::handleStatus(const RsGxsTunnelId &id, uint32_t status)
     BackgammonGameWindow *window = it->second.window;
 
     switch (status) {
-    case RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK:
+    case RsGxsTunnelService::GxsTunnelStatus::CAN_TALK:
         if (it->second.inviter && window->phase() == BackgammonGameWindow::Connecting)
             sendInvite(id);
         if (window->linkDown()) {
@@ -255,12 +257,23 @@ void BackgammonService::handleStatus(const RsGxsTunnelId &id, uint32_t status)
         }
         break;
 
-    case RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN:
-    case RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED:
-        // The tunnel is shared with every other service using GXS tunnels
-        // and one of them may have closed it. That says nothing about the
-        // opponent having left: an 'R' or 'X' packet does. Dig it again.
+    case RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN:
+    case RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED:
+        // Route lost, or the opponent's side let go of the tunnel. That does
+        // not say that the opponent left the match: an 'R' or 'X' packet
+        // does. Get it back.
         reconnect(id);
+        break;
+
+    case RsGxsTunnelService::GxsTunnelStatus::SERVICE_REJECTED:
+        if (window->phase() == BackgammonGameWindow::Connecting
+                || window->phase() == BackgammonGameWindow::Waiting)
+            window->finish(BackgammonGameWindow::tr("Invitation declined"));
+        else if (window->phase() != BackgammonGameWindow::Ended)
+            window->finish(BackgammonGameWindow::tr("Connection to your opponent was lost"));
+        break;
+
+    default:
         break;
     }
 }
@@ -275,7 +288,7 @@ void BackgammonService::reconnect(const RsGxsTunnelId &id)
         return;
     window->setLinkDown(true);
     BG_TLOG("tunnel=" << id << " lost during match " << shortToken(it->second.token)
-            << ": asking for it every " << ReconnectRetryMs / 1000 << " s");
+            << ": checking it every " << ReconnectRetryMs / 1000 << " s");
 
     const QByteArray token = it->second.token;
     const RsGxsId peer = window->peerId(), local = window->localId();
@@ -288,14 +301,23 @@ void BackgammonService::reconnect(const RsGxsTunnelId &id)
             timer->deleteLater();
             return;
         }
-        // Asking again also registers this service on the tunnel when
-        // another service (re)created it.
-        RsGxsTunnelId again;
-        uint32_t code = 0;
-        const bool requested = m_net && m_net->requestSecuredTunnel(peer, local, again, ServiceId, code);
-        BG_TLOG("reconnect tunnel=" << id << (requested ? ": requested" : ": request FAILED, error ") 
-                << (requested ? std::string() : std::to_string(code)));
-        if (requested)
+        if (!m_net)
+            return;
+        RsGxsTunnelService::GxsTunnelInfo info;
+        const bool known = m_net->getTunnelInfo(id, info);
+        // Request the tunnel only while this service is not a client of it
+        // (the opponent or another service opened it, or it is gone).
+        // GxsTunnel digs for its clients by itself, and each new request would
+        // restart the delay before it forces a new route.
+        if (!known || !info.client_side_services.count(ServiceId)) {
+            RsGxsTunnelId again;
+            uint32_t code = 0;
+            const bool requested = m_net->requestSecuredTunnel(peer, local, again, ServiceId, code);
+            BG_TLOG("reconnect tunnel=" << id << (requested ? ": requested" : ": request FAILED, error ")
+                    << (requested ? std::string() : std::to_string(code)));
+            return; // handleStatus() goes on once it can talk
+        }
+        if (info.tunnel_status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK)
             sendState(id, 'P');
     };
     connect(timer, &QTimer::timeout, window, attempt);
@@ -580,7 +602,7 @@ void BackgammonService::watchInvitation(const RsGxsTunnelId &id)
         // The tunnel may be shared and already up: ask its state.
         RsGxsTunnelService::GxsTunnelInfo info;
         const bool canTalk = m_net && m_net->getTunnelInfo(id, info)
-                             && info.tunnel_status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK;
+                             && info.tunnel_status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK;
         if (canTalk && *reachedAt < 0) {
             *reachedAt = elapsed;
             if (!session->second.delivered)
@@ -783,6 +805,17 @@ BackgammonGameWindow *BackgammonService::makeWindow(const RsGxsTunnelId &id, con
         auto it = m_sessions.find(id);
         return it != m_sessions.end() && it->second.window == window;
     };
+
+    // GxsTunnel forgets a tunnel only the opponent had requested after 20 s
+    // without traffic, and does not report that. Notice it here.
+    auto *tunnelCheck = new QTimer(window);
+    connect(tunnelCheck, &QTimer::timeout, this, [this, id, window, stillCurrent] {
+        RsGxsTunnelService::GxsTunnelInfo info;
+        if (stillCurrent() && !m_stopped && m_net && window->phase() != BackgammonGameWindow::Ended
+                && !window->linkDown() && !m_net->getTunnelInfo(id, info))
+            reconnect(id);
+    });
+    tunnelCheck->start(TunnelCheckMs);
 
     connect(window, &BackgammonGameWindow::acceptRequested, this, [this, id, stillCurrent] {
         if (stillCurrent())

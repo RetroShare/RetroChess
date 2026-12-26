@@ -935,6 +935,14 @@ void RetroChessWindow::checkOpponentConnection()
 		m_lastOutageMs = now - m_outageStarted;
 		m_lastOutageEnded = now;
 		m_outageStarted = 0;
+		// GxsTunnel can drop a move it had accepted but not delivered when it
+		// forgets the tunnel. Send it again while the opponent has not
+		// answered it; he ignores a move he already has.
+		if (turn != m_localplayer_turn && m_unsentActions.isEmpty() && !m_lastMoveAction.isEmpty()
+		        && m_lastMoveAction.section(':', 1, 1).toInt() == int(m_boardHistory.size()) - 1) {
+			appendDebugEvent(QString("TX repeated after an outage: %1").arg(m_lastMoveAction));
+			sendGameAction(m_lastMoveAction);
+		}
 	}
 
 	// How long we have been waiting for him. Only time that was really spent
@@ -3375,13 +3383,14 @@ void RetroChessWindow::sendMoveAction(int fromTile, int toTile, char promotion)
 	appendDebugEvent(QString("TX move %1 sequence=%2 hash=%3 FEN=%4")
 	        .arg(move).arg(sequence).arg(hash, currentFen()));
 	if (m_whiteClock && m_blackClock && !m_timeControl.unlimited) {
-		sendGameAction(QString("move:%1:%2:%3:%4:%5:%6:%7")
+		m_lastMoveAction = QString("move:%1:%2:%3:%4:%5:%6:%7")
 		        .arg(sequence).arg(fromTile).arg(toTile).arg(QChar(promotion)).arg(hash)
-		        .arg(m_whiteClock->remainingMs()).arg(m_blackClock->remainingMs()));
+		        .arg(m_whiteClock->remainingMs()).arg(m_blackClock->remainingMs());
 	} else {
-		sendGameAction(QString("move:%1:%2:%3:%4:%5")
-		        .arg(sequence).arg(fromTile).arg(toTile).arg(QChar(promotion)).arg(hash));
+		m_lastMoveAction = QString("move:%1:%2:%3:%4:%5")
+		        .arg(sequence).arg(fromTile).arg(toTile).arg(QChar(promotion)).arg(hash);
 	}
+	sendGameAction(m_lastMoveAction);
 }
 
 bool RetroChessWindow::loadFen(const QString &fen, QString *error)

@@ -161,6 +161,7 @@ public:
 	void handleGxsTick(); // Called periodically by the core
 	void closePendingGxsTunnels();
 	void closeQueuedGxsTunnels();   // closes tunnels queued by notifyTunnelStatus()
+	void recoverLostGxsTunnels();   // drops tunnels GxsTunnel forgot, reopens those still needed
 	void sweepOrphanGxsTunnels();   // closes tunnels we opened but no longer track
 	void dumpTunnelState();         // periodic state dump when tunnel debug is on
 	void retryPendingDistantChatInvites(); // Retry invites queued before the tunnel was ready
@@ -178,10 +179,10 @@ public:
 	                   const RsGxsTunnelService::GxsTunnelInfo &info,
 	                   const uint8_t *data, uint32_t data_size);
 
-	virtual void notifyTunnelStatus(const RsGxsTunnelId& tunnel_id, uint32_t tunnel_status) override;
+	virtual void notifyTunnelStatus(const RsGxsTunnelId& tunnel_id, RsGxsTunnelService::GxsTunnelStatus tunnel_status) override;
 	virtual void receiveData(const RsGxsTunnelId& id, unsigned char *data, uint32_t data_size) override;
 	virtual void connectToGxsTunnelService(RsGxsTunnelService *tunnel_service) override;
-	virtual bool acceptDataFromPeer(const RsGxsId& gxs_id, const RsGxsTunnelId& tunnel_id, bool am_I_client_side) override;
+	virtual bool acceptDataFromPeer(const RsGxsId& gxs_id) override;
 
 	// Called when the plugin is stopped, before the GUI objects mNotify points
 	// to are deleted. GxsTunnel has no way to unregister a client, so it keeps
@@ -236,6 +237,11 @@ private:
 		// Tie-break (see tickChessPresence): the side with the higher identity
 		// waits until this time for the other side to open the tunnel first.
 		time_t yieldUntil = 0;
+		// No tunnel was opened yet in this session: wait only briefly.
+		bool firstDial = true;
+		// Our identity for this contact changed. It cannot know that, so do
+		// not wait for it to open the tunnel.
+		bool dialNow = false;
 		QString status = "unknown";
 		QString nonce;
 		RsGxsTunnelId probeTunnel;
